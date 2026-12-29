@@ -1,0 +1,409 @@
+[
+  {
+    "track_id": "ds-foundations",
+    "order": 1,
+    "title": "Data Science Foundations",
+    "short_title": "Foundations",
+    "description": "Mathematical bedrock, statistical inference, SQL, Python data stacks, visualization, and controlled experimentation.",
+    "prerequisites": [],
+    "subtopics": [
+      {
+        "id": "statistics",
+        "name": "Statistics",
+        "description": "Descriptive stats, distributions, and estimators"
+      },
+      {
+        "id": "probability",
+        "name": "Probability",
+        "description": "Bayes' theorem, random variables, and expectation"
+      },
+      {
+        "id": "linear-algebra",
+        "name": "Linear Algebra",
+        "description": "Vectors, matrices, eigenvalues, and SVD"
+      },
+      {
+        "id": "calculus-for-ml",
+        "name": "Calculus for ML",
+        "description": "Derivatives, chain rule, Jacobians, and gradients"
+      },
+      {
+        "id": "eda",
+        "name": "Exploratory Data Analysis",
+        "description": "Data profiling, missingness, and anomaly detection"
+      },
+      {
+        "id": "sql",
+        "name": "SQL",
+        "description": "Joins, window functions, CTEs, and query plans"
+      },
+      {
+        "id": "python-numpy-pandas",
+        "name": "Python / NumPy / Pandas",
+        "description": "Vectorized array ops and tabular pipelines"
+      },
+      {
+        "id": "data-visualization",
+        "name": "Data Visualization",
+        "description": "Clear statistical graphics and perception"
+      },
+      {
+        "id": "experimentation-ab-testing",
+        "name": "Experimentation & A/B Testing",
+        "description": "Hypothesis testing, power analysis, and peeking"
+      },
+      {
+        "id": "causal-inference",
+        "name": "Causal Inference",
+        "description": "DAGs, confounder control, and uplift estimation"
+      },
+      {
+        "id": "statistical-inference",
+        "name": "Statistical Inference",
+        "description": "MLE, confidence intervals, and p-values"
+      }
+    ]
+  },
+  {
+    "track_id": "supervised-unsupervised-ml",
+    "order": 2,
+    "title": "Supervised & Unsupervised ML",
+    "short_title": "Classical ML",
+    "description": "Regression, trees, gradient boosting, SVMs, clustering, manifold projection, feature engineering, and evaluation metrics.",
+    "prerequisites": [
+      "ds-foundations"
+    ],
+    "subtopics": [
+      {
+        "id": "linear-regression",
+        "name": "Linear Regression",
+        "description": "OLS, ridge/lasso regularization, and residuals"
+      },
+      {
+        "id": "logistic-regression",
+        "name": "Logistic Regression",
+        "description": "Odds ratios, cross-entropy, and calibration"
+      },
+      {
+        "id": "decision-trees",
+        "name": "Decision Trees",
+        "description": "Entropy, Gini impurity, and pruning"
+      },
+      {
+        "id": "ensembles-boosting",
+        "name": "Ensembles & Boosting",
+        "description": "Random Forests, XGBoost, LightGBM, and GBDTs"
+      },
+      {
+        "id": "svms",
+        "name": "Support Vector Machines",
+        "description": "Margins, hinge loss, and kernel tricks"
+      },
+      {
+        "id": "clustering-kmeans",
+        "name": "Clustering (K-Means)",
+        "description": "Centroids, elbow heuristics, and initialization"
+      },
+      {
+        "id": "dbscan-gmm",
+        "name": "DBSCAN & GMM",
+        "description": "Density clustering and expectation-maximization"
+      },
+      {
+        "id": "dimensionality-reduction",
+        "name": "Dimensionality Reduction",
+        "description": "PCA, t-SNE, UMAP, and spectral embeddings"
+      },
+      {
+        "id": "feature-engineering",
+        "name": "Feature Engineering",
+        "description": "Encodings, leakage prevention, and interactions"
+      },
+      {
+        "id": "evaluation-metrics",
+        "name": "Evaluation Metrics",
+        "description": "ROC-AUC, PR curves, F1, and calibration error"
+      },
+      {
+        "id": "bias-variance",
+        "name": "Bias-Variance Tradeoff",
+        "description": "Generalization, cross-validation, and overfitting"
+      }
+    ]
+  },
+  {
+    "track_id": "deep-learning",
+    "order": 3,
+    "title": "Deep Learning & Neural Networks",
+    "short_title": "Deep Learning",
+    "description": "Autograd, backpropagation, optimization, CNNs, sequence models, GNNs, diffusion models, and PyTorch/JAX from scratch.",
+    "prerequisites": [
+      "ds-foundations",
+      "supervised-unsupervised-ml"
+    ],
+    "subtopics": [
+      {
+        "id": "backpropagation",
+        "name": "Backpropagation",
+        "description": "Reverse-mode autodiff and gradient flow"
+      },
+      {
+        "id": "optimization-sgd-adamw",
+        "name": "Optimization (SGD, AdamW)",
+        "description": "Momentum, adaptive rates, and LR schedules"
+      },
+      {
+        "id": "regularization",
+        "name": "Regularization",
+        "description": "Dropout, weight decay, and label smoothing"
+      },
+      {
+        "id": "cnns",
+        "name": "CNNs & Vision",
+        "description": "Convolutions, ResNets, and inductive biases"
+      },
+      {
+        "id": "rnns-lstms",
+        "name": "RNNs & LSTMs",
+        "description": "Recurrence, gating, and vanishing gradients"
+      },
+      {
+        "id": "graph-neural-networks",
+        "name": "Graph Neural Networks",
+        "description": "Message passing, GCN, and GAT"
+      },
+      {
+        "id": "diffusion-models",
+        "name": "Diffusion Models",
+        "description": "DDPMs, score matching, and flow matching"
+      },
+      {
+        "id": "pytorch-from-scratch",
+        "name": "PyTorch from Scratch",
+        "description": "Tensors, autograd, modules, and training loops"
+      },
+      {
+        "id": "jax-from-scratch",
+        "name": "JAX from Scratch",
+        "description": "Functional transforms, grad, jit, and vmap"
+      },
+      {
+        "id": "normalization-layers",
+        "name": "Normalization Layers",
+        "description": "BatchNorm, LayerNorm, and RMSNorm"
+      },
+      {
+        "id": "representation-learning",
+        "name": "Representation Learning",
+        "description": "Contrastive learning, autoencoders, and embeddings"
+      }
+    ]
+  },
+  {
+    "track_id": "reinforcement-learning",
+    "order": 4,
+    "title": "Reinforcement Learning & Deep RL",
+    "short_title": "RL & Deep RL",
+    "description": "From MDPs and Bellman backups to DQN, PPO, model-based RL, multi-agent coordination, and LLM post-training via RLHF/GRPO.",
+    "prerequisites": [
+      "ds-foundations",
+      "deep-learning"
+    ],
+    "subtopics": [
+      {
+        "id": "mdps",
+        "name": "MDPs",
+        "description": "States, actions, rewards, and Bellman equations"
+      },
+      {
+        "id": "dynamic-programming",
+        "name": "Dynamic Programming",
+        "description": "Policy evaluation, policy iteration, value iteration"
+      },
+      {
+        "id": "monte-carlo",
+        "name": "Monte Carlo Methods",
+        "description": "Episode sampling and variance-bias tradeoffs"
+      },
+      {
+        "id": "td-learning",
+        "name": "TD Learning",
+        "description": "Bootstrapping, TD(0), SARSA, and eligibility traces"
+      },
+      {
+        "id": "q-learning",
+        "name": "Q-Learning",
+        "description": "Off-policy tabular control and exploration"
+      },
+      {
+        "id": "dqn",
+        "name": "DQN",
+        "description": "Replay buffers, target networks, and stability"
+      },
+      {
+        "id": "policy-gradients",
+        "name": "Policy Gradients",
+        "description": "REINFORCE, baselines, and score-function estimators"
+      },
+      {
+        "id": "actor-critic",
+        "name": "Actor-Critic",
+        "description": "Advantage estimation, GAE, and A2C/A3C"
+      },
+      {
+        "id": "ppo",
+        "name": "PPO",
+        "description": "Clipped surrogate objectives and trust regions"
+      },
+      {
+        "id": "model-based-rl",
+        "name": "Model-Based RL",
+        "description": "World models, Dyna, MCTS, and MuZero"
+      },
+      {
+        "id": "multi-agent-rl",
+        "name": "Multi-Agent RL",
+        "description": "Self-play, equilibrium, and cooperative MARL"
+      },
+      {
+        "id": "rlhf-grpo",
+        "name": "RLHF & GRPO",
+        "description": "Reward modeling, KL penalties, and reasoning RL"
+      }
+    ]
+  },
+  {
+    "track_id": "llms-transformers",
+    "order": 5,
+    "title": "LLMs, Transformers & Fine-Tuning",
+    "short_title": "LLMs & FT",
+    "description": "Attention mechanics, tokenization, pretraining, scaling laws, post-training (SFT/LoRA/DPO), quantization, KV caching, and fast inference.",
+    "prerequisites": [
+      "deep-learning"
+    ],
+    "subtopics": [
+      {
+        "id": "attention-mechanism",
+        "name": "Attention Mechanism",
+        "description": "Scaled dot-product, causal masking, and FlashAttention"
+      },
+      {
+        "id": "transformer-architecture",
+        "name": "Transformer Architecture",
+        "description": "Multi-head projections, RoPE, SwiGLU, and GQA"
+      },
+      {
+        "id": "tokenization",
+        "name": "Tokenization",
+        "description": "BPE, WordPiece, edge cases, and vocab scaling"
+      },
+      {
+        "id": "pretraining",
+        "name": "Pretraining",
+        "description": "Data curation, next-token loss, and training stability"
+      },
+      {
+        "id": "scaling-laws",
+        "name": "Scaling Laws",
+        "description": "Compute-optimal Chinchilla frontiers and emergence"
+      },
+      {
+        "id": "lora-qlora",
+        "name": "LoRA & QLoRA",
+        "description": "Low-rank adapters and 4-bit NormalFloat tuning"
+      },
+      {
+        "id": "sft",
+        "name": "SFT",
+        "description": "Supervised instruction tuning and chat templates"
+      },
+      {
+        "id": "dpo",
+        "name": "DPO",
+        "description": "Direct preference optimization without reward models"
+      },
+      {
+        "id": "quantization",
+        "name": "Quantization",
+        "description": "PTQ, QAT, INT8/FP8/INT4, and AWQ/GPTQ"
+      },
+      {
+        "id": "kv-caching",
+        "name": "KV Caching",
+        "description": "Prefill vs decode memory bounds and PagedAttention"
+      },
+      {
+        "id": "inference-optimization",
+        "name": "Inference Optimization",
+        "description": "Speculative decoding, batching, and serving engines"
+      },
+      {
+        "id": "llm-evaluation",
+        "name": "LLM Evaluation",
+        "description": "Benchmarks, contamination, and judge calibration"
+      }
+    ]
+  },
+  {
+    "track_id": "agentic-ai-systems",
+    "order": 6,
+    "title": "Agentic AI & ML Systems",
+    "short_title": "Agents & Systems",
+    "description": "Tool use, ReAct planning loops, RAG architectures, agent memory, multi-agent orchestration, evals, guardrails, and production MLOps.",
+    "prerequisites": [
+      "llms-transformers"
+    ],
+    "subtopics": [
+      {
+        "id": "tool-use-function-calling",
+        "name": "Tool Use & Function Calling",
+        "description": "Structured schemas, sandboxes, and MCP"
+      },
+      {
+        "id": "react-planning-loops",
+        "name": "ReAct & Planning Loops",
+        "description": "Interleaved reasoning, acting, and error recovery"
+      },
+      {
+        "id": "rag-retrieval",
+        "name": "RAG & Retrieval Systems",
+        "description": "Chunking, hybrid BM25+vector search, and reranking"
+      },
+      {
+        "id": "memory-architectures",
+        "name": "Memory Architectures",
+        "description": "Working context, episodic logs, and state graphs"
+      },
+      {
+        "id": "multi-agent-orchestration",
+        "name": "Multi-Agent Orchestration",
+        "description": "Routing, handoffs, parallelism, and bounded loops"
+      },
+      {
+        "id": "agent-evals",
+        "name": "Agent Evals",
+        "description": "Trace error analysis, task suites, and LLM judges"
+      },
+      {
+        "id": "guardrails",
+        "name": "Guardrails & Security",
+        "description": "Prompt injection defense, validation, and policy gates"
+      },
+      {
+        "id": "mlops-deployment",
+        "name": "MLOps & Deployment",
+        "description": "Model serving, feature stores, CI/CD, and monitoring"
+      },
+      {
+        "id": "distributed-training",
+        "name": "Distributed Training",
+        "description": "DDP, FSDP, tensor/pipeline parallelism, and NCCL"
+      },
+      {
+        "id": "llm-observability",
+        "name": "LLM Observability",
+        "description": "Tracing, latency percentiles, cost tracking, and drift"
+      }
+    ]
+  }
+]

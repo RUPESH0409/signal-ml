@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python pipeline artifacts & caches
+pipeline/*.sqlite3
+pipeline/*.sqlite3-journal
+.pytest_cache/
+.pytest_tmp/
+__pycache__/
+*.py[cod]
+.ruff_cache/

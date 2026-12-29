@@ -1,0 +1,172 @@
+[
+  {
+    "course_id": "3b1b-linear-algebra",
+    "title": "Essence of Linear Algebra (Core Selection)",
+    "institution": "3Blue1Brown",
+    "year": 2016,
+    "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+    "video_ids": [
+      "fNk_zzaMoSs",
+      "k7RM-ot2NWY",
+      "XkY2DOUCWMU",
+      "Ip3X9LOh2dk",
+      "PFDu9oVAE-g"
+    ]
+  },
+  {
+    "course_id": "mit-18-06",
+    "title": "MIT 18.06: Linear Algebra (Selected Lectures)",
+    "institution": "MIT OpenCourseWare · Gilbert Strang",
+    "year": 2009,
+    "url": "https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8",
+    "video_ids": [
+      "J7DzL2_Na80",
+      "QVKj3LADCnA",
+      "MsIvs_6vC38",
+      "Y_Ac6KiQ1t0",
+      "cdZnhQjJu4I",
+      "lGGDIGizcQ0",
+      "TX_vooSnhm8"
+    ]
+  },
+  {
+    "course_id": "stanford-cs229",
+    "title": "Stanford CS229: Machine Learning (Foundations)",
+    "institution": "Stanford · Andrew Ng",
+    "year": 2008,
+    "url": "",
+    "video_ids": [
+      "UzxYlbK2c7E",
+      "5u4G23_OohI",
+      "nLKOQfKLUks"
+    ]
+  },
+  {
+    "course_id": "statquest-core-ml",
+    "title": "StatQuest: Core ML Algorithms & Boosting",
+    "institution": "StatQuest with Josh Starmer",
+    "year": 2019,
+    "url": "",
+    "video_ids": [
+      "nk2CQITm_eo",
+      "yIYKR4sgzI8",
+      "EuBBz3bI-aA",
+      "fSytzGwwBVw",
+      "4jRBRDbJemM",
+      "O2L2Uv9pdDA",
+      "7VeUPuFGJHk",
+      "J4Wdy0Wc_xQ",
+      "3CC4N4z3GJc",
+      "jxuNLH5dXCs",
+      "OtD8wVaFm6E",
+      "8b1JEDvenQU"
+    ]
+  },
+  {
+    "course_id": "3b1b-deep-learning",
+    "title": "3Blue1Brown: Deep Learning & Transformers",
+    "institution": "3Blue1Brown",
+    "year": 2024,
+    "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+    "video_ids": [
+      "aircAruvnKk",
+      "IHZwWFHWa-w",
+      "Ilg3gGewQ5U",
+      "tIeHLnjs5U8",
+      "wjZofJX0v4M",
+      "eMlx5fFNoYc",
+      "9-Jl0dxWQs8"
+    ]
+  },
+  {
+    "course_id": "stanford-cs231n",
+    "title": "Stanford CS231n: CNNs & Visual Recognition",
+    "institution": "Stanford University",
+    "year": 2017,
+    "url": "",
+    "video_ids": [
+      "vT1JzLTH4G4",
+      "OoUX-nOEjG0",
+      "d14TUNcbn1k",
+      "bNb2fEVKeEo"
+    ]
+  },
+  {
+    "course_id": "fastai-2022",
+    "title": "Practical Deep Learning for Coders (2022)",
+    "institution": "fast.ai · Jeremy Howard",
+    "year": 2022,
+    "url": "",
+    "video_ids": [
+      "8SF_h3xF3cE",
+      "F4tvM4Vb3A0",
+      "hBBOjCiFcuo",
+      "toUgBQv1BT8"
+    ]
+  },
+  {
+    "course_id": "david-silver-rl",
+    "title": "Introduction to Reinforcement Learning (Full 10 Lectures)",
+    "institution": "Google DeepMind / UCL · David Silver",
+    "year": 2015,
+    "url": "https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ",
+    "video_ids": [
+      "2pWv7GOvuf0",
+      "lfHX2hHRMVQ",
+      "Nd1-UUMVfz4",
+      "PnHCvfgC_ZA",
+      "0g4j2k_Ggc4",
+      "UoPei5o4fps",
+      "KHZVXao4qXs",
+      "ItMutbeOHtc",
+      "sGuiWX07sKw",
+      "kZ_AUmFcZtk"
+    ]
+  },
+  {
+    "course_id": "karpathy-zero-to-hero",
+    "title": "Neural Networks: Zero to Hero (Full Series)",
+    "institution": "Andrej Karpathy",
+    "year": 2024,
+    "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+    "video_ids": [
+      "VMj-3S1tku0",
+      "PaCmpygFfXo",
+      "TCH_1BHY58I",
+      "P6sfmUTpUmc",
+      "q8SA3rM6ckI",
+      "t3YJ5hKiMQ0",
+      "kCc8FmEb1nY",
+      "zduSFxRajkE",
+      "l8pRSuU81PU"
+    ]
+  },
+  {
+    "course_id": "umar-jamil-llms",
+    "title": "Modern LLM Architectures & Alignment in Code",
+    "institution": "Umar Jamil",
+    "year": 2024,
+    "url": "",
+    "video_ids": [
+      "bCz4OMemCcA",
+      "Mn_9W1nCFLo",
+      "PXWYUTMt-AU",
+      "0VdNflU08yA"
+    ]
+  },
+  {
+    "course_id": "stanford-cs329z-agents",
+    "title": "Agentic AI Systems: Patterns, Memory, MCP & Multi-Agent",
+    "institution": "Stanford CS329Z · Anthropic · Arize · Sequoia",
+    "year": 2026,
+    "url": "",
+    "video_ids": [
+      "sal78ACtGTc",
+      "h8gMhXYAv1k",
+      "QX-p-vsDoiQ",
+      "kQmXtrmQ5Zg",
+      "qh5tP6PBZ6U",
+      "TlX_ft_PQIM"
+    ]
+  }
+]

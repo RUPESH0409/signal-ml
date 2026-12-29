@@ -1,0 +1,14 @@
+# Portability headers for hosts that support _headers (Cloudflare Pages, Netlify).
+# Note: One9x Pages does not process _headers and applies its own immutable edge caching.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/data/dataset-open.zip
+  Content-Disposition: attachment; filename="dataset-open.zip"
+  Cache-Control: public, max-age=3600
+
+/data/*.json
+  Cache-Control: public, max-age=3600

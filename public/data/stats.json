@@ -1,0 +1,39 @@
+{
+  "total_videos": 122,
+  "total_courses": 11,
+  "total_tracks": 6,
+  "total_subtopics": 67,
+  "total_mentions_analyzed": 3901,
+  "total_recommendations": 3779,
+  "year_span_min": 2020,
+  "year_span_max": 2026,
+  "mode": "demo_seed",
+  "generated_at": "2026-12-29T17:53:51Z",
+  "videos_per_track": {
+    "supervised-unsupervised-ml": 21,
+    "ds-foundations": 26,
+    "reinforcement-learning": 15,
+    "llms-transformers": 27,
+    "deep-learning": 19,
+    "agentic-ai-systems": 14
+  },
+  "videos_per_format": {
+    "conceptual_explainer": 45,
+    "university_lecture": 34,
+    "code_along": 27,
+    "full_course": 4,
+    "paper_breakdown": 6,
+    "talk": 6
+  },
+  "videos_per_difficulty": {
+    "intermediate": 55,
+    "foundations": 49,
+    "research": 18
+  },
+  "sources_breakdown": {
+    "practitioner_list": 298,
+    "hacker_news": 1431,
+    "reddit": 1271,
+    "course_registry": 901
+  }
+}

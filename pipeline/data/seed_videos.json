@@ -1,0 +1,4143 @@
+[
+  {
+    "candidate": {
+      "video_id": "fNk_zzaMoSs",
+      "title": "Vectors | Chapter 1, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "duration_sec": 591,
+      "published_year": 2016,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-linear-algebra",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Reconciles the physics, computer science, and pure-math views of vectors as arrows, coordinate lists, and abstract elements. Establishes visual intuition for vector addition and scalar scaling used throughout machine learning.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Watch this before opening any ML textbook; geometric vector intuition pays dividends for years."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Still the clearest visual foundation for anyone coming to linear algebra from software engineering."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "k7RM-ot2NWY",
+      "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "duration_sec": 599,
+      "published_year": 2016,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-linear-algebra",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Builds geometric intuition for basis vectors, linear combinations, span, and linear independence. Clarifies why low-rank subspaces govern regression, PCA, and neural feature spaces.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Finally made span and linear independence click instead of feeling like arbitrary exam definitions."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "XkY2DOUCWMU",
+      "title": "Matrix multiplication as composition | Chapter 4, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "duration_sec": 603,
+      "published_year": 2016,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-linear-algebra",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Explains matrix multiplication as sequential composition of linear transformations rather than a rote dot-product grid rule. Makes non-commutativity and layer chaining in deep networks immediately obvious.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Seeing matrices as composed space warps completely demystified multi-layer neural network math."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Ip3X9LOh2dk",
+      "title": "The determinant | Chapter 6, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "duration_sec": 603,
+      "published_year": 2016,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-linear-algebra",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Defines the determinant geometrically as the signed area or volume scaling factor of a linear transformation. Connects zero determinants directly to collapsed rank and non-invertible systems.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "One of the best 10-minute math videos on YouTube for replacing formula memorization with geometry."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "PFDu9oVAE-g",
+      "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1035,
+      "published_year": 2016,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-linear-algebra",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra",
+        "dimensionality-reduction"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Visualizes eigenvectors as invariant directions stretched by scalar eigenvalues under a matrix transformation. Forms the exact conceptual bridge needed for spectral clustering, covariance analysis, and PCA.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Mandatory prerequisite before studying PCA or Markov chains in earnest."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Pairs remarkably well with Gilbert Strang's algebraic treatment of eigenvalues."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "J7DzL2_Na80",
+      "title": "1. The Geometry of Linear Equations",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 2389,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Contrasts the row picture (intersecting planes) and column picture (linear combinations of vectors) for solving Ax = b. Sets up the entire geometric and computational perspective of MIT 18.06.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Strang's column picture is the single biggest aha moment in applied linear algebra."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Recommended on HN every single year whenever someone asks how to learn math for ML."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "QVKj3LADCnA",
+      "title": "2. Elimination with Matrices.",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 2861,
+      "published_year": 2009,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Develops Gaussian elimination systematically as a sequence of elementary matrix multiplications transforming A into upper-triangular U. Connects row operations to matrix inverses and numerical stability.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Turns mechanical high-school row reduction into structured matrix factorization."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "MsIvs_6vC38",
+      "title": "4. Factorization into A = LU",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 2885,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Derives A = LU factorization and explains why separating elimination into triangular factors dominates scientific linear solvers. Covers permutation matrices and operation counts for large systems.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Essential grounding for understanding what SciPy and LAPACK actually run under the hood."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Y_Ac6KiQ1t0",
+      "title": "15. Projections onto Subspaces",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 2931,
+      "published_year": 2009,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra",
+        "linear-regression"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Derives orthogonal projection matrices onto subspaces and proves the normal equations A^T A x_hat = A^T b. Gives the cleanest algebraic derivation of ordinary least squares linear regression.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "If you only watch one lecture linking linear algebra directly to least squares ML, pick this one."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Every line of the normal equations follows effortlessly from orthogonal error vectors."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "cdZnhQjJu4I",
+      "title": "21. Eigenvalues and Eigenvectors",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 3082,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Introduces eigenvalues, eigenvectors, characteristic polynomials, and trace/determinant checks for linear systems. Highlights geometric cases where eigenvectors exist, repeat, or rotate in the complex plane.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Strang's pacing keeps algebraic rigor intact while staying intensely readable."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "lGGDIGizcQ0",
+      "title": "24. Markov Matrices; Fourier Series",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 3071,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra",
+        "probability"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra",
+        "probability"
+      ],
+      "summary": "Connects stochastic Markov matrices, steady-state eigenvectors with eigenvalue 1, and orthogonal Fourier basis expansions. Shows how spectral tools unify probability transitions and signal decomposition.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "A great bridge between pure linear algebra, stationary distributions, and classical signal processing."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "TX_vooSnhm8",
+      "title": "29. Singular Value Decomposition",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 2428,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "mit-18-06",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra",
+        "dimensionality-reduction"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Derives the Singular Value Decomposition A = U Sigma V^T via symmetric A^T A and A A^T eigendecompositions. Explains SVD's central role in low-rank approximation, compression, recommender systems, and LoRA.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Arguably the single most important matrix factorization in modern ML and data science."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Directly unlocks intuition for PCA, pseudoinverses, and low-rank adaptation."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "WUvTyaaNkzM",
+      "title": "The essence of calculus",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1024,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "calculus-for-ml"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Builds derivatives and integrals from geometric first principles using shrinking step sizes and area-under-curve duality. Establishes the intuition behind rates of change needed for optimization and backpropagation.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best zero-intimidation refresher on calculus before diving into gradient-based optimization."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "HZGCoVF3YvM",
+      "title": "Bayes theorem, the geometry of changing beliefs",
+      "channel": "3Blue1Brown",
+      "duration_sec": 911,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "probability",
+        "statistical-inference"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Visualizes Bayes' theorem as proportional slicing of probability space rather than raw algebraic symbol manipulation. Clarifies prior updates, false positives, and likelihood ratios with memorable spatial diagrams.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Permanently cures base-rate neglect and makes Bayesian updates feel intuitive at a glance."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Frequently linked across r/datascience and HN whenever base-rate traps come up."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "zeJD6dqJ5lo",
+      "title": "But what is the Central Limit Theorem?",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1874,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "statistics",
+        "probability",
+        "statistical-inference"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "probability"
+      ],
+      "summary": "Explains why sums of independent random variables converge to Gaussian distributions regardless of underlying shape. Grounds standard errors, confidence intervals, and A/B test assumptions visually.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Shows the actual convolution mechanism behind the Central Limit Theorem instead of hand-waving."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "qBigTkBLU6g",
+      "title": "StatQuest: Histograms, Clearly Explained",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 222,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "statistics",
+        "eda",
+        "data-visualization"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Walks through histogram binning tradeoffs, distribution skewness, and how bin width alters apparent shape during exploratory analysis. Short, rigorous visual refresher for interpreting numeric features.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Simple, clear, and genuinely helpful when teaching stakeholders why bin choices matter."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "vemZtEM63GY",
+      "title": "p-values: What they are and how to interpret them",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 681,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "statistics",
+        "statistical-inference",
+        "experimentation-ab-testing"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "probability"
+      ],
+      "summary": "Unpacks exact p-value semantics as the probability of seeing data at least as extreme under the null hypothesis. Debunks common misinterpretations around effect sizes and statistical significance.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Should be required onboarding for anyone reading or running product experiments."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Most concise antidote to p-value confusion on YouTube."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "YtebGVx-Fxw",
+      "title": "Entropy (for data science) Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 994,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "statistics",
+        "probability",
+        "decision-trees"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "probability"
+      ],
+      "summary": "Derives Shannon entropy step-by-step from surprise and log probabilities using concrete data-science examples. Bridges information theory directly to cross-entropy loss and decision tree splits.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Finally ties surprise, bits, entropy, and ML loss functions together without academic bloat."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "HXV3zeQKqGY",
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "duration_sec": 15639,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "sql"
+      ],
+      "format": "full_course",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Covers relational schema design, primary/foreign keys, aggregations, nested queries, joins, and union patterns in a structured four-hour course. Provides thorough hands-on SQL fluency for data analysis roles.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The go-to free SQL foundation referenced constantly on r/datascience for practical fluency."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "QUT1VHiLmmI",
+      "title": "Python NumPy Tutorial for Beginners",
+      "channel": "freeCodeCamp.org",
+      "duration_sec": 3489,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "python-numpy-pandas"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Demonstrates NumPy ndarray memory layout, broadcasting, fancy indexing, reshaping, and vectorized linear algebra operations. Clarifies why vectorized code dramatically outperforms Python loops in numerical pipelines.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Eliminates slow loop habits and teaches array broadcasting cleanly in under an hour."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "GPVsHOlRBBI",
+      "title": "Data Analysis with Python Course - Numpy, Pandas, Data Visualization",
+      "channel": "freeCodeCamp.org",
+      "duration_sec": 35782,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "python-numpy-pandas",
+        "eda",
+        "data-visualization"
+      ],
+      "format": "full_course",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Teaches end-to-end tabular data analysis in Python covering NumPy, Pandas DataFrames, cleaning pipelines, Matplotlib, and Seaborn. Designed around practical notebooks and realistic exploratory workflows.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Complete, zero-fluff Python data stack curriculum ideal for transitioning from spreadsheets to code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "vmEHCJofslg",
+      "title": "Complete Python Pandas Data Science Tutorial! (Reading CSV/Excel files, Sorting, Filtering, Groupby)",
+      "channel": "Keith Galli",
+      "duration_sec": 3626,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "python-numpy-pandas",
+        "eda"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Walks through real-world Pandas loading, filtering, regex matching, conditional transforms, groupby aggregations, and chunked reads. Focuses on idioms data scientists reach for daily.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Compact, pragmatic Pandas walkthrough with zero filler; easy to code alongside."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Liv6eeb1VfE",
+      "title": "Exploratory Data Analysis in Pandas | Python Pandas Tutorials",
+      "channel": "Alex The Analyst",
+      "duration_sec": 1933,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "eda",
+        "python-numpy-pandas",
+        "data-visualization"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "python-numpy-pandas"
+      ],
+      "summary": "Demonstrates a systematic exploratory data analysis pass in Pandas: missing-value profiling, correlation inspection, outlier checks, and grouped summaries. Models disciplined hypothesis generation before modeling.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Great practical blueprint for the first 30 minutes on any unfamiliar tabular dataset."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "C5JjMP8m-4E",
+      "title": "Lecture 23: Visualizing Data",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 4922,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "data-visualization",
+        "eda"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Examines perceptual encoding, chart selection, misleading axes, visual hierarchy, and statistical storytelling in an MIT lecture. Teaches how to communicate uncertainty and quantitative findings accurately.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Refreshingly principled university treatment of visualization rather than tool-click tutorials."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "gRkUhg9Wb-I",
+      "title": "14. Causal Inference, Part 1",
+      "channel": "MIT OpenCourseWare",
+      "duration_sec": 4723,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "causal-inference",
+        "experimentation-ab-testing",
+        "statistical-inference"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "probability",
+        "statistics"
+      ],
+      "summary": "Introduces potential outcomes, confounding, causal graphs, and randomized vs. observational identification strategies from MIT OpenCourseWare. Essential for distinguishing correlation from actionable intervention.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "One of the clearest free introductions to causal inference and DAG thinking from MIT."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Saves data scientists from naive correlation traps in product analytics."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "zFMgpxG-chM",
+      "title": "What is A/B Testing? | Data Science in Minutes",
+      "channel": "Data Science Dojo",
+      "duration_sec": 222,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "experimentation-ab-testing",
+        "statistical-inference"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Summarizes controlled online A/B test setup, null vs. alternative hypotheses, sample splitting, and practical conversion lift evaluation. Serves as a fast conceptual primer prior to studying power and sequential testing.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Crisp short overview for aligning product and engineering teams on experimentation basics."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "UzxYlbK2c7E",
+      "title": "Lecture 1 | Machine Learning (Stanford)",
+      "channel": "Stanford",
+      "duration_sec": 4120,
+      "published_year": 2008,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs229",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "linear-regression",
+        "bias-variance"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra",
+        "probability"
+      ],
+      "summary": "Opens Stanford CS229 with problem framing across supervised, unsupervised, and reinforcement learning plus course mathematical conventions. Sets the rigorous modeling foundation that underpins classical and modern ML.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Historic, crystal-clear framing of the entire ML landscape that still holds up remarkably well."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "5u4G23_OohI",
+      "title": "Lecture 2 | Machine Learning (Stanford)",
+      "channel": "Stanford",
+      "duration_sec": 4575,
+      "published_year": 2008,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs229",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "linear-regression",
+        "optimization-sgd-adamw"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra",
+        "calculus-for-ml"
+      ],
+      "summary": "Derives batch gradient descent, stochastic gradient descent, and the closed-form normal equations for linear regression using matrix derivatives. Establishes the template for writing and minimizing empirical risk.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Andrew Ng's derivation of matrix gradients for least squares remains a gold-standard lecture."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Watch this to bridge intuitive regression diagrams with rigorous math."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "nLKOQfKLUks",
+      "title": "Lecture 4 | Machine Learning (Stanford)",
+      "channel": "Stanford",
+      "duration_sec": 4386,
+      "published_year": 2008,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs229",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "logistic-regression",
+        "optimization-sgd-adamw"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-regression",
+        "probability"
+      ],
+      "summary": "Derives Newton's method for logistic regression, connects linear models to exponential families, and introduces Generalized Linear Models (GLMs). Explains why softmax and sigmoid losses emerge naturally from maximum likelihood.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The GLM perspective makes half a dozen seemingly unrelated algorithms snap into one unified frame."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "nk2CQITm_eo",
+      "title": "Linear Regression, Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1646,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "linear-regression",
+        "evaluation-metrics"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Breaks down ordinary least squares fitting, residual sums of squares, R-squared, and p-value significance for linear regression. Visually builds every term so linear modeling is transparent before adding regularization.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Ideal companion to textbook OLS derivations when you want zero ambiguity on R-squared."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "yIYKR4sgzI8",
+      "title": "StatQuest: Logistic Regression",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 527,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "logistic-regression"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-regression",
+        "probability"
+      ],
+      "summary": "Contrasts linear regression against logistic regression's S-curve probability output, log-odds linearity, and maximum likelihood fitting. Clarifies why classification coefficients operate in log-odds space.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Clear explanation of why logistic regression uses MLE instead of squared residuals."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "EuBBz3bI-aA",
+      "title": "Machine Learning Fundamentals: Bias and Variance",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 396,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "bias-variance",
+        "evaluation-metrics"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-regression"
+      ],
+      "summary": "Illustrates underfitting (high bias) versus overfitting (high variance) and why flexible models fail on unseen test sets. Establishes the core generalization vocabulary used across all supervised learning.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The crispest 7-minute explanation of the bias-variance tradeoff you can send a teammate."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "fSytzGwwBVw",
+      "title": "Machine Learning Fundamentals: Cross Validation",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 364,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "evaluation-metrics",
+        "bias-variance"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "bias-variance"
+      ],
+      "summary": "Demonstrates k-fold and leave-one-out cross-validation for estimating out-of-sample error and selecting model hyperparameters safely. Explains why tuning directly on the test set leaks generalization signal.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Eliminates the classic beginner mistake of evaluating model choices on training data."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "4jRBRDbJemM",
+      "title": "ROC and AUC, Clearly Explained!",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 977,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "evaluation-metrics",
+        "logistic-regression"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "logistic-regression"
+      ],
+      "summary": "Builds confusion matrices, true/false positive rates, ROC curves across thresholds, and AUC interpretation step-by-step. Clarifies how threshold selection decouples probability ranking from discrete class decisions.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Made ROC curves and AUC intuition stick immediately without hand-waving."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "O2L2Uv9pdDA",
+      "title": "Naive Bayes, Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 912,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "probability",
+        "evaluation-metrics"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "probability"
+      ],
+      "summary": "Derives multinomial Naive Bayes spam filtering with Laplace smoothing and log-probability computation to avoid underflow. Highlights the conditional independence assumption and why it still performs well on text.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Shows practical details like zero-count smoothing and underflow that many tutorials skip."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "7VeUPuFGJHk",
+      "title": "StatQuest: Decision Trees",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1042,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "decision-trees"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "bias-variance"
+      ],
+      "summary": "Walks through building classification trees via Gini impurity, evaluating candidate feature splits, and preventing overfitting via leaf constraints. Covers mixed numeric and categorical features clearly.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best starting point before tackling Random Forests or gradient-boosted trees."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "J4Wdy0Wc_xQ",
+      "title": "StatQuest: Random Forests Part 1 - Building, Using and Evaluating",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 594,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 8
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting",
+        "decision-trees"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "decision-trees"
+      ],
+      "summary": "Explains bagging, bootstrapped sampling, random feature subsets, and out-of-bag error estimation in Random Forests. Shows why averaging decorrelated trees reduces variance sharply.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Still the most widely recommended Random Forest walkthrough for interviews and practice."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "3CC4N4z3GJc",
+      "title": "Gradient Boost Part 1 (of 4): Regression Main Ideas",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 952,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 9
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting",
+        "decision-trees"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "decision-trees"
+      ],
+      "summary": "Builds Gradient Boosting for regression sequentially by fitting each shallow tree to the pseudo-residuals of prior predictions. Explains learning rate shrinkage and additive stage-wise optimization.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Makes residual-fitting intuition concrete before jumping into XGBoost second-order terms."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "jxuNLH5dXCs",
+      "title": "Gradient Boost Part 3 (of 4): Classification",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1022,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 10
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting",
+        "logistic-regression"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "ensembles-boosting",
+        "logistic-regression"
+      ],
+      "summary": "Extends gradient boosting to binary classification using log-odds initialization, probability residuals, and leaf output transformations. Reveals the exact arithmetic that powers tree-based classifiers.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Clears up the confusing leaf-value formula for classification GBDTs completely."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "OtD8wVaFm6E",
+      "title": "XGBoost Part 1 (of 4): Regression",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1546,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 11
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting",
+        "regularization"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "ensembles-boosting"
+      ],
+      "summary": "Walks through XGBoost's similarity score, regularization parameter lambda, split gain pruning, and cover thresholds for regression. Demystifies why XGBoost dominates tabular benchmarks.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "One of the clearest paper-to-arithmetic walkthroughs for XGBoost's objective function."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Practitioners constantly link this series when reviewing GBDT theory for production systems."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "8b1JEDvenQU",
+      "title": "XGBoost Part 2 (of 4): Classification",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1517,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "statquest-core-ml",
+      "course_order": 12
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting",
+        "regularization"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "ensembles-boosting"
+      ],
+      "summary": "Derives XGBoost classification leaf weights using gradient and Hessian second-order Taylor approximations in log-odds space. Explains regularization, pruning, and probability output updates cleanly.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Demystifies Hessians inside XGBoost better than reading the original paper alone."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "efR1C6CvhmE",
+      "title": "Support Vector Machines Part 1 (of 3): Main Ideas!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1232,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "svms",
+        "bias-variance"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra",
+        "bias-variance"
+      ],
+      "summary": "Progresses from maximal margin classifiers to soft margins and non-linear kernel transformations in Support Vector Machines. Explains how cross-validation balances margin width against misclassifications.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Intuitively separates support vectors, slack variables, and kernel projections."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "4b5d3muPQmA",
+      "title": "StatQuest: K-means clustering",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 510,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "clustering-kmeans"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Demonstrates iterative centroid assignment, variance minimization, random restarts, and choosing K via total within-cluster variation. Covers failure modes when clusters are non-spherical.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Fast, crystal-clear visual introduction to unsupervised partitioning."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "wT2yLNUfyoM",
+      "title": "Gaussian Mixture Models (GMM) Explained",
+      "channel": "DataMListic",
+      "duration_sec": 289,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "dbscan-gmm",
+        "clustering-kmeans",
+        "probability"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "clustering-kmeans",
+        "probability"
+      ],
+      "summary": "Explains Gaussian Mixture Models as soft probabilistic clustering trained via Expectation-Maximization (E-step responsibilities and M-step parameter updates). Contrasts elliptical densities against hard K-Means boundaries.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Compact visual refresher on EM and soft cluster assignments."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "FgakZw6K1QQ",
+      "title": "StatQuest: Principal Component Analysis (PCA), Step-by-Step",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1317,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "dimensionality-reduction",
+        "linear-algebra"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Walks step-by-step through centering data, fitting Principal Component 1 via variance maximization, orthogonal PC2, eigenvalues, and scree plots. Makes loading scores and explained variance immediately practical.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Every single step from raw scatter plot to SVD-backed scree plot is spelled out clearly."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "NEaUSP4YerM",
+      "title": "StatQuest: t-SNE, Clearly Explained",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 707,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "dimensionality-reduction"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "dimensionality-reduction",
+        "probability"
+      ],
+      "summary": "Explains how t-SNE preserves local neighborhood similarities using Gaussian affinities in high dimensions and heavy-tailed Student-t distributions in 2D. Highlights perplexity sensitivity and why global distances mislead.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Essential viewing before misinterpreting cluster gaps on a t-SNE plot."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "eN0wFzBA4Sc",
+      "title": "UMAP Dimension Reduction, Main Ideas!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "duration_sec": 1131,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "dimensionality-reduction"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "dimensionality-reduction"
+      ],
+      "summary": "Breaks down UMAP's high-dimensional neighborhood graph construction, asymmetric edge symmetrization, and low-dimensional cross-entropy layout optimization. Contrasts UMAP's speed and global preservation against t-SNE.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Demystifies UMAP hyperparameters like n_neighbors without drowning in algebraic topology."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "aircAruvnKk",
+      "title": "But what is a neural network? | Deep learning chapter 1",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1120,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "backpropagation",
+        "representation-learning"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Introduces multilayer perceptrons as compositions of weighted sums, biases, and nonlinear activations learning hierarchical edge-to-digit features. Grounds neural network capacity visually on MNIST.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The single most recommended entry point into deep learning on Hacker News."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Flawless visual pacing with zero unnecessary jargon."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "IHZwWFHWa-w",
+      "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1233,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "optimization-sgd-adamw",
+        "calculus-for-ml"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "calculus-for-ml"
+      ],
+      "summary": "Frames training as minimizing a high-dimensional loss surface by stepping opposite the negative gradient vector. Explains local minima, stochastic mini-batches, and why naive memorization fails to generalize.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Makes high-dimensional cost surfaces and gradient vectors immediately intuitive."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Ilg3gGewQ5U",
+      "title": "Backpropagation, intuitively | Deep Learning Chapter 3",
+      "channel": "3Blue1Brown",
+      "duration_sec": 767,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "backpropagation",
+        "calculus-for-ml"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "optimization-sgd-adamw"
+      ],
+      "summary": "Builds intuitive credit assignment for backpropagation by tracing how desired output changes nudge weights, biases, and previous-layer activations backward. Clarifies stochastic gradient averaging across training batches.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Watch this before looking at a single Jacobian matrix—saves hours of confusion."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "tIeHLnjs5U8",
+      "title": "Backpropagation calculus | Deep Learning Chapter 4",
+      "channel": "3Blue1Brown",
+      "duration_sec": 617,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "backpropagation",
+        "calculus-for-ml"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Derives the exact scalar and vector chain-rule partial derivatives underlying backpropagation in a multi-layer network. Directly bridges visual intuition to matrix autodiff implementations.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Cleanest 10-minute calculus bridge from intuition to writing autograd yourself."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "vT1JzLTH4G4",
+      "title": "Lecture 1 | Introduction to Convolutional Neural Networks for Visual Recognition",
+      "channel": "Stanford University School of Engineering",
+      "duration_sec": 3476,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs231n",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "cnns",
+        "representation-learning"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra",
+        "calculus-for-ml"
+      ],
+      "summary": "Traces the evolution of computer vision from biological perception and hand-crafted descriptors to ImageNet-era deep CNNs. Explains why labeled scale and GPU compute unlocked deep visual learning.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Classic Stanford CS231n opener that puts modern deep vision benchmarks in sharp historical context."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "OoUX-nOEjG0",
+      "title": "Lecture 2 | Image Classification",
+      "channel": "Stanford University School of Engineering",
+      "duration_sec": 3571,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs231n",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "cnns",
+        "evaluation-metrics",
+        "regularization"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cnns"
+      ],
+      "summary": "Introduces the data-driven image classification pipeline using k-NN baselines, hyperparameter cross-validation splits, and linear scoring functions. Highlights distance-metric pitfalls in raw pixel space.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Teaches disciplined ML validation habits early before adding neural complexity."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "d14TUNcbn1k",
+      "title": "Lecture 4 | Introduction to Neural Networks",
+      "channel": "Stanford University School of Engineering",
+      "duration_sec": 4439,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs231n",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "backpropagation",
+        "cnns"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "calculus-for-ml"
+      ],
+      "summary": "Presents computational graphs, local upstream-times-local gradient rules, and vectorized matrix backpropagation for neural layers. Connects modular forward/backward APIs directly to modern autograd frameworks.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The upstream-gradient gate perspective is the single cleanest way to debug backprop by hand."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Rewatched by practitioners every time they implement custom CUDA or PyTorch backward passes."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "bNb2fEVKeEo",
+      "title": "Lecture 5 | Convolutional Neural Networks",
+      "channel": "Stanford University School of Engineering",
+      "duration_sec": 4136,
+      "published_year": 2017,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs231n",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "cnns",
+        "normalization-layers"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Covers 2D convolutional filter geometry, spatial stride/padding output shapes, receptive fields, and pooling layers. Explains parameter sharing and translation equivariance compared to fully connected layers.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Crystal-clear arithmetic for conv shapes, receptive fields, and parameter counts."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "8SF_h3xF3cE",
+      "title": "Practical Deep Learning for Coders: Lesson 1",
+      "channel": "Jeremy Howard",
+      "duration_sec": 4975,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "fastai-2022",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "pytorch-from-scratch",
+        "cnns"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "python-numpy-pandas"
+      ],
+      "summary": "Takes a pragmatic top-down approach, training and deploying an image classifier with transfer learning in the very first lesson. Shows what modern PyTorch and fastai achieve before peeling back internal abstractions.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best antidote to math-paralysis—gets you training real models on day one."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "F4tvM4Vb3A0",
+      "title": "Lesson 2: Practical Deep Learning for Coders 2022",
+      "channel": "Jeremy Howard",
+      "duration_sec": 4602,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "fastai-2022",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "pytorch-from-scratch",
+        "mlops-deployment"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "pytorch-from-scratch"
+      ],
+      "summary": "Demonstrates data cleaning via model loss inspection, augmentation, Gradio prototyping, and lightweight deployment. Highlights the iterative data-centric loop that actually lifts real-world accuracy.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Jeremy Howard's data-centric debugging loop is pure production wisdom."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "hBBOjCiFcuo",
+      "title": "Lesson 3: Practical Deep Learning for Coders 2022",
+      "channel": "Jeremy Howard",
+      "duration_sec": 5424,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "fastai-2022",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "optimization-sgd-adamw",
+        "pytorch-from-scratch"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "pytorch-from-scratch"
+      ],
+      "summary": "Demystifies SGD, ReLU linear combinations, universal approximation, and matrix multiplication inside PyTorch notebooks. Shows how to build core deep learning mechanics from plain spreadsheet logic to tensors.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The spreadsheet-to-gradient-descent walkthrough makes optimization permanently tangible."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "toUgBQv1BT8",
+      "title": "Lesson 4: Practical Deep Learning for Coders 2022",
+      "channel": "Jeremy Howard",
+      "duration_sec": 5677,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "fastai-2022",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "pytorch-from-scratch",
+        "transformer-architecture"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "pytorch-from-scratch"
+      ],
+      "summary": "Walks through fine-tuning a Hugging Face pretrained NLP transformer on a Kaggle similarity task using validation splits aligned to the test metric. Teaches leakage checks and practical experimentation discipline.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Gold standard advice on setting up trustworthy validation sets in NLP fine-tuning."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "V_xro1bcAuA",
+      "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+      "channel": "freeCodeCamp.org",
+      "duration_sec": 92245,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "pytorch-from-scratch",
+        "cnns",
+        "regularization"
+      ],
+      "format": "full_course",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "python-numpy-pandas"
+      ],
+      "summary": "Teaches PyTorch tensors, device management, nn.Module design, custom Datasets/DataLoaders, training loops, vision architectures, and transfer learning over 25 hands-on hours. Emphasizes reproducible experiment scaffolding.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Thorough, code-first PyTorch reference that eliminates boilerplate confusion permanently."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "ySEx_Bqxvvo",
+      "title": "MIT 6.S191 (2023): Recurrent Neural Networks, Transformers, and Attention",
+      "channel": "Alexander Amini",
+      "duration_sec": 3770,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "rnns-lstms",
+        "attention-mechanism",
+        "transformer-architecture"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "MIT 6.S191 lecture progressing from sequence modeling and RNN backpropagation-through-time to gated LSTMs and self-attention. Explains why parallelizable attention supplanted recurrence for long sequences.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Tightly edited, high-density university lecture connecting RNN limitations directly to Transformers."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "HoKDTa5jHvg",
+      "title": "Diffusion Models | Paper Explanation | Math Explained",
+      "channel": "Outlier",
+      "duration_sec": 2006,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "diffusion-models",
+        "representation-learning"
+      ],
+      "format": "paper_breakdown",
+      "difficulty": "research",
+      "prerequisites": [
+        "probability",
+        "backpropagation"
+      ],
+      "summary": "Derives the forward noising process, variational lower bound (ELBO), reparameterization, and noise-prediction objective from the DDPM paper. Explains every symbol cleanly so denoising diffusion math feels cohesive.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best mathematical walkthrough of the original DDPM paper without skipping steps."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Turns intimidating variational bounds into straightforward Gaussian algebra."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "ZBKpAp_6TGI",
+      "title": "Coding Stable Diffusion from scratch in PyTorch",
+      "channel": "Umar Jamil",
+      "duration_sec": 18211,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "diffusion-models",
+        "pytorch-from-scratch",
+        "attention-mechanism"
+      ],
+      "format": "code_along",
+      "difficulty": "research",
+      "prerequisites": [
+        "diffusion-models",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Implements Stable Diffusion end-to-end in PyTorch from scratch: CLIP text encoder, VAE encoder/decoder, U-Net cross-attention blocks, and DDPM sampling schedule. Loads real weights to verify numerical equivalence.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Five hours of pure engineering clarity; you understand every tensor shape inside latent diffusion."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "uF53xsT7mjc",
+      "title": "Theoretical Foundations of Graph Neural Networks",
+      "channel": "Petar Veličković",
+      "duration_sec": 4340,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "graph-neural-networks",
+        "representation-learning"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "deep-learning",
+        "linear-algebra"
+      ],
+      "summary": "Presents the geometric deep learning blueprint for graphs: permutation equivariance, message passing neural networks, convolutional/attentional GNN flavors, and expressivity bounds. Rigorous yet deeply intuitive.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Petar Velickovic is unmatched at explaining GNN message passing from first principles."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "J7Iq5ZNlwVc",
+      "title": "JAX in Python: Complete Guide to Autodiff, jit, vmap and Neural Networks from Scratch",
+      "channel": "SAJAL GHOSH",
+      "duration_sec": 2849,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "jax-from-scratch",
+        "optimization-sgd-adamw"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "python-numpy-pandas",
+        "backpropagation"
+      ],
+      "summary": "Introduces JAX's pure functional array programming model covering grad, jit compilation, automatic vectorization via vmap, and PRNG key handling. Implements neural network training loops from scratch without opaque frameworks.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2026,
+          "quote": "Great practical ramp into JAX's functional transform mindset for research prototyping."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "P47gCFEV_YE",
+      "title": "Adam vs AdamW Optimizer",
+      "channel": "Data Science in your pocket",
+      "duration_sec": 516,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "optimization-sgd-adamw",
+        "regularization"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "optimization-sgd-adamw"
+      ],
+      "summary": "Contrasts standard Adam with L2 regularization against AdamW's decoupled weight decay update step. Explains why coupling L2 into adaptive second moments distorts shrinkage and why AdamW dominates LLM pretraining.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2026,
+          "quote": "Clear, focused fix for one of the most common misconceptions about adaptive optimizers."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "2pWv7GOvuf0",
+      "title": "RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning",
+      "channel": "Google DeepMind",
+      "duration_sec": 5292,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "mdps"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "probability"
+      ],
+      "summary": "Defines the agent-environment loop, reward hypothesis, sequential decision framing, exploration vs. exploitation, and core RL agent components (policy, value function, model). Opens the landmark UCL/DeepMind course.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The undisputed canonical RL course on the internet; every lecture ages like textbook gold."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Still recommended first on r/reinforcementlearning nearly a decade later."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "lfHX2hHRMVQ",
+      "title": "RL Course by David Silver - Lecture 2: Markov Decision Process",
+      "channel": "Google DeepMind",
+      "duration_sec": 6124,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "mdps",
+        "dynamic-programming"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "mdps"
+      ],
+      "summary": "Formalizes Markov chains, Markov reward processes, MDPs, optimal value functions, and the Bellman expectation and optimality equations. Provides the rigorous algebraic skeleton of all RL algorithms.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Master this single lecture and Sutton & Barto reads twice as fast."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Nd1-UUMVfz4",
+      "title": "RL Course by David Silver - Lecture 3: Planning by Dynamic Programming",
+      "channel": "Google DeepMind",
+      "duration_sec": 5949,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "dynamic-programming",
+        "mdps"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "mdps"
+      ],
+      "summary": "Derives iterative policy evaluation, policy iteration, value iteration, and asynchronous dynamic programming backups when full environment dynamics are known. Analyzes convergence guarantees cleanly.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Crystal-clear separation between planning with a model and model-free learning."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "PnHCvfgC_ZA",
+      "title": "RL Course by David Silver - Lecture 4: Model-Free Prediction",
+      "channel": "Google DeepMind",
+      "duration_sec": 5821,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "monte-carlo",
+        "td-learning"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "dynamic-programming"
+      ],
+      "summary": "Contrasts Monte Carlo episode sampling against Temporal-Difference bootstrapping (TD(0), TD(lambda), eligibility traces) for model-free prediction. Illuminates exact bias-variance tradeoffs across backup depths.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The side-by-side MC vs. TD backup diagrams are permanently etched in every RL engineer's memory."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "0g4j2k_Ggc4",
+      "title": "RL Course by David Silver - Lecture 5: Model Free Control",
+      "channel": "Google DeepMind",
+      "duration_sec": 5790,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "q-learning",
+        "td-learning",
+        "monte-carlo"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "td-learning"
+      ],
+      "summary": "Develops epsilon-greedy GLIE Monte Carlo control, on-policy SARSA, and off-policy Q-learning with importance sampling considerations. Shows how control combines policy evaluation and greedy improvement.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Clearly contrasts SARSA's cautious on-policy path against Q-learning's optimistic Bellman max."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "UoPei5o4fps",
+      "title": "RL Course by David Silver - Lecture 6: Value Function Approximation",
+      "channel": "Google DeepMind",
+      "duration_sec": 5805,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "dqn",
+        "q-learning",
+        "deep-learning"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "q-learning",
+        "backpropagation"
+      ],
+      "summary": "Scales tabular value estimates to large state spaces via linear/neural function approximation, analyzing the deadly triad, experience replay, and fixed target networks in DQN. Explains convergence stability rigorously.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Explains why naive neural Q-learning diverges and exactly how DQN tamed it."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "KHZVXao4qXs",
+      "title": "RL Course by David Silver - Lecture 7: Policy Gradient Methods",
+      "channel": "Google DeepMind",
+      "duration_sec": 5638,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "policy-gradients",
+        "actor-critic"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "q-learning",
+        "calculus-for-ml"
+      ],
+      "summary": "Derives the policy gradient theorem, REINFORCE Monte Carlo updates, variance-reducing baselines, and actor-critic temporal-difference critics. Explains why parameterized stochastic policies excel in continuous actions.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Unlocks the exact math behind PPO, A2C, and modern LLM policy-gradient post-training."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "ItMutbeOHtc",
+      "title": "RL Course by David Silver - Lecture 8: Integrating Learning and Planning",
+      "channel": "Google DeepMind",
+      "duration_sec": 6012,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 8
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "model-based-rl"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "q-learning"
+      ],
+      "summary": "Integrates learned transition models with direct RL via Dyna, forward simulation search, and Monte Carlo Tree Search (MCTS). Explains sample-efficiency advantages and compounding model-error hazards.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Direct conceptual precursor to AlphaGo, AlphaZero, and modern search-augmented agents."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "sGuiWX07sKw",
+      "title": "RL Course by David Silver - Lecture 9: Exploration and Exploitation",
+      "channel": "Google DeepMind",
+      "duration_sec": 5958,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 9
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "mdps",
+        "q-learning"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "probability",
+        "q-learning"
+      ],
+      "summary": "Formalizes exploration-exploitation via multi-armed bandits, regret bounds, UCB optimism under uncertainty, Thompson sampling, and contextual bandits. Connects principled exploration to production recommender systems.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Surprisingly practical for A/B testing alternatives and bandit optimization in industry."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "kZ_AUmFcZtk",
+      "title": "RL Course by David Silver - Lecture 10: Classic Games",
+      "channel": "Google DeepMind",
+      "duration_sec": 6684,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "david-silver-rl",
+      "course_order": 10
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "multi-agent-rl",
+        "model-based-rl"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "model-based-rl"
+      ],
+      "summary": "Covers minimax game trees, alpha-beta pruning, temporal-difference self-play in TD-Gammon, and scalable simulation search in board games. Synthesizes all nine preceding lectures into landmark self-play systems.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "A masterclass finale showing how classical RL theory powered modern superhuman game play."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "dV80NAlEins",
+      "title": "Deep Learning Lecture 16: Reinforcement learning and neuro-dynamic programming",
+      "channel": "Nando de Freitas",
+      "duration_sec": 3364,
+      "published_year": 2015,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "mdps",
+        "dynamic-programming",
+        "q-learning"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "probability"
+      ],
+      "summary": "Oxford lecture by Nando de Freitas deriving value functions, Bellman equations, and neuro-dynamic programming with brisk mathematical precision. Serves as a compact one-lecture synthesis of core RL ideas.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Dense, energetic single-lecture overview that complements David Silver's longer pace."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "5P7I-xPq8u8",
+      "title": "An introduction to Policy Gradient methods - Deep Reinforcement Learning",
+      "channel": "Arxiv Insights",
+      "duration_sec": 1190,
+      "published_year": 2018,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "policy-gradients",
+        "actor-critic"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation",
+        "mdps"
+      ],
+      "summary": "Illustrates policy gradient objectives, log-probability trick intuition, return weighting, and baseline subtraction visually. Breaks down why high-reward trajectories get reinforced more strongly over batches.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best concise intuition video before implementing REINFORCE or PPO from scratch."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "x83WmvbRa2I",
+      "title": "Deep Q-Networks Explained!",
+      "channel": "CodeEmporium",
+      "duration_sec": 651,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "dqn",
+        "q-learning"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "q-learning",
+        "cnns"
+      ],
+      "summary": "Walks through Deep Q-Networks from Bellman targets to CNN state encoders, replay buffer sampling, and target-network freezing. Clarifies each architectural stabilization piece cleanly.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Tight visual refresher on how DeepMind bridged Q-learning and raw pixels."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "qGyFrqc34yc",
+      "title": "Reinforcement Learning from Human Feedback explained with math derivations and the PyTorch code.",
+      "channel": "Umar Jamil",
+      "duration_sec": 8113,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "rlhf-grpo",
+        "ppo",
+        "policy-gradients"
+      ],
+      "format": "paper_breakdown",
+      "difficulty": "research",
+      "prerequisites": [
+        "policy-gradients",
+        "transformer-architecture"
+      ],
+      "summary": "Derives Reinforcement Learning from Human Feedback end-to-end with math and PyTorch: SFT, Bradley-Terry reward modeling, KL-regularized PPO objective, and generalized advantage estimation (GAE). Leaves zero black boxes.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Complete, line-by-line RLHF and PPO derivation that makes alignment papers far less opaque."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "xT4jxQUl0X8",
+      "title": "DeepSeek's GRPO (Group Relative Policy Optimization) | Reinforcement Learning for LLMs",
+      "channel": "Julia Turc",
+      "duration_sec": 1396,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "rlhf-grpo",
+        "ppo",
+        "llm-evaluation"
+      ],
+      "format": "paper_breakdown",
+      "difficulty": "research",
+      "prerequisites": [
+        "ppo",
+        "rlhf-grpo"
+      ],
+      "summary": "Explains DeepSeek's Group Relative Policy Optimization (GRPO): removing the learned critic network by normalizing verifiable rewards across sampled rollout groups. Contrasts memory overhead and stability directly against PPO.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Cleanest visual breakdown of why GRPO unlocked compute-efficient reasoning model RL."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "VMj-3S1tku0",
+      "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 8752,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "backpropagation",
+        "pytorch-from-scratch"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "calculus-for-ml"
+      ],
+      "summary": "Builds micrograd, a tiny scalar-valued reverse-mode autograd engine, and trains a simple MLP from zero dependencies. Demystifies gradient graphs and backpropagation permanently before touching PyTorch.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Hands-down the highest-ROI two-hour coding exercise in modern machine learning."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Recommended in virtually every HN thread on learning deep learning from scratch."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "PaCmpygFfXo",
+      "title": "The spelled-out intro to language modeling: building makemore",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 7065,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "pytorch-from-scratch"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Implements a character-level bigram language model first via count tables and then via a single-layer neural network trained with negative log-likelihood. Establishes PyTorch tensor broadcasting and sampling fundamentals.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Turns cross-entropy language modeling from theory into 40 lines of transparent tensor code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "TCH_1BHY58I",
+      "title": "Building makemore Part 2: MLP",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 4539,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "representation-learning"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "pretraining"
+      ],
+      "summary": "Implements Bengio et al. (2003) character MLP language model with learned embedding tables, hidden tanh layers, learning-rate range tests, and train/dev/test splits. Highlights practical hyperparameter diagnostics.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Models real ML debugging—checking initial loss, overfitting a tiny batch, and tuning LR."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "P6sfmUTpUmc",
+      "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 6957,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "normalization-layers",
+        "optimization-sgd-adamw",
+        "regularization"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Diagnoses dead neurons, saturated activations, Kaiming initialization, BatchNorm statistics, and gradient histograms in deep MLPs. Builds genuine intuition for why modern neural networks train smoothly or blow up.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Every deep learning engineer should watch the activation and gradient diagnostics segment."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "q8SA3rM6ckI",
+      "title": "Building makemore Part 4: Becoming a Backprop Ninja",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 6924,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "backpropagation",
+        "normalization-layers"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation",
+        "normalization-layers"
+      ],
+      "summary": "Manually derives and verifies exact analytical backward passes through cross-entropy, BatchNorm, matmuls, and tanh without calling loss.backward(). Builds bulletproof debugging fluency for tensor gradients.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "After completing this exercise, PyTorch autograd stops feeling like magic forever."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "t3YJ5hKiMQ0",
+      "title": "Building makemore Part 5: Building a WaveNet",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 3381,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "cnns",
+        "pretraining"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cnns",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Refactors the MLP into a hierarchical dilated causal convolutional tree inspired by WaveNet, assembling clean PyTorch-style container modules. Teaches tensor reshaping and architectural refactoring discipline.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Bridges flat MLPs cleanly toward multi-layer residual architectures and GPT."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "kCc8FmEb1nY",
+      "title": "Let's build GPT: from scratch, in code, spelled out.",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 6980,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "attention-mechanism",
+        "transformer-architecture",
+        "pretraining",
+        "pytorch-from-scratch"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Builds a character-level Generative Pre-trained Transformer from scratch in PyTorch, walking line-by-line through causal self-attention, multi-head projections, residual connections, LayerNorm, and training.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best single resource for understanding what actually happens inside a Transformer block without hand-waving."
+        },
+        {
+          "source": "reddit",
+          "year": 2023,
+          "quote": "Every single line of nanoGPT makes sense once you type along with this lecture."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "zduSFxRajkE",
+      "title": "Let's build the GPT Tokenizer",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 8014,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 8
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "tokenization",
+        "pretraining"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "transformer-architecture"
+      ],
+      "summary": "Implements Byte Pair Encoding (BPE) from scratch in Python and traces how regex pre-tokenization, special tokens, and vocab size cause classic LLM quirks (arithmetic, spelling, multilingual costs, trailing spaces).",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Completely reframed how I debug prompt failures and token-limit edge cases."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "l8pRSuU81PU",
+      "title": "Let's reproduce GPT-2 (124M)",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 14486,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "karpathy-zero-to-hero",
+      "course_order": 9
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "distributed-training",
+        "inference-optimization"
+      ],
+      "format": "code_along",
+      "difficulty": "research",
+      "prerequisites": [
+        "transformer-architecture",
+        "optimization-sgd-adamw"
+      ],
+      "summary": "Reproduces GPT-2 (124M) from scratch with FlashAttention, bf16 mixed precision, fused AdamW, cosine LR schedules, DDP multi-GPU scaling, and HellaSwag evaluation. Shows real training-throughput profiling.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Unmatched tour of real LLM systems engineering—going from naive PyTorch to production-grade GPU utilization."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "wjZofJX0v4M",
+      "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1634,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "transformer-architecture",
+        "attention-mechanism"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra",
+        "backpropagation"
+      ],
+      "summary": "Visualizes token embeddings, contextual residual streams, unembedding softmax, and temperature sampling inside autoregressive Transformers. Sets up the clearest spatial mental model for how next-token prediction operates.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Unbeatable geometric intuition for the Transformer residual stream and logits."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "eMlx5fFNoYc",
+      "title": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1569,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "attention-mechanism",
+        "transformer-architecture"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "transformer-architecture"
+      ],
+      "summary": "Animates query, key, and value projections, causal masking, scaled dot-product softmax, and parallel multi-head attention step-by-step. Clarifies how tokens route contextual updates through the residual stream.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "If Q/K/V matrices ever felt arbitrary, this single video clears it up forever."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "9-Jl0dxWQs8",
+      "title": "How might LLMs store facts | Deep Learning Chapter 7",
+      "channel": "3Blue1Brown",
+      "duration_sec": 1362,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "3b1b-deep-learning",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "transformer-architecture",
+        "pretraining"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "attention-mechanism"
+      ],
+      "summary": "Explores mechanistic interpretability findings showing how Transformer MLP blocks act as associative key-value memories via superposition. Clarifies what happens between attention routing layers.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Fascinating, grounded look inside MLP layers rather than hand-waving them as 'feedforward magic'."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "LPZh9BOjkQs",
+      "title": "Large Language Models explained briefly",
+      "channel": "3Blue1Brown",
+      "duration_sec": 478,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "transformer-architecture",
+        "pretraining",
+        "rlhf-grpo"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Concise, jargon-free visual summary of next-token pretraining, massive parallel matrix compute, and reinforcement-learning post-training behind modern assistants. Ideal high-signal briefing for technical newcomers.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "The cleanest 8-minute mental model of LLMs to share with non-ML engineers."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "zjkBMFhNj_g",
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 3588,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "sft",
+        "guardrails"
+      ],
+      "format": "talk",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "One-hour architectural overview of LLMs covering pretraining compression, assistant fine-tuning, tool-using LLM OS framing, and key security vulnerabilities like prompt injection and jailbreaks.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Best single introductory talk to orient engineers entering the LLM systems space."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "7xTGNNLPyMI",
+      "title": "Deep Dive into LLMs like ChatGPT",
+      "channel": "Andrej Karpathy",
+      "duration_sec": 12683,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "sft",
+        "rlhf-grpo",
+        "tokenization"
+      ],
+      "format": "full_course",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "tokenization"
+      ],
+      "summary": "Three-and-a-half-hour walkthrough of the entire modern LLM lifecycle: internet data filtering, tokenization, pretraining, SFT conversations, hallucinations, tool use, and RL on verifiable reasoning tasks.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Comprehensive, honest, zero-hype map of how frontier chat and reasoning models are actually built."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "bZQun8Y4L2A",
+      "title": "State of GPT | BRK216HFS",
+      "channel": "Microsoft Developer",
+      "duration_sec": 2560,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "sft",
+        "rlhf-grpo",
+        "react-planning-loops"
+      ],
+      "format": "talk",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "transformer-architecture"
+      ],
+      "summary": "Maps the four-stage GPT training pipeline (pretraining, SFT, reward modeling, RL) alongside practical prompting guidance grounded in autoregressive compute limits. Highlights retrieval and System 2 style reasoning.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Famous Microsoft Build talk whose training-pipeline framing became industry standard."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "bCz4OMemCcA",
+      "title": "Attention is all you need (Transformer) - Model explanation (including math), Inference and Training",
+      "channel": "Umar Jamil",
+      "duration_sec": 3484,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "umar-jamil-llms",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "attention-mechanism",
+        "transformer-architecture",
+        "pytorch-from-scratch"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Walks through the complete encoder-decoder Attention Is All You Need paper—positional encodings, causal masking, tensor shapes, and label smoothing—then implements every module from scratch in PyTorch.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Bridges the original Vaswani paper equations directly to clean runnable PyTorch tensor shapes."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Mn_9W1nCFLo",
+      "title": "LLaMA explained: KV-Cache, Rotary Positional Embedding, RMS Norm, Grouped Query Attention, SwiGLU",
+      "channel": "Umar Jamil",
+      "duration_sec": 4254,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "umar-jamil-llms",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "kv-caching",
+        "transformer-architecture",
+        "inference-optimization"
+      ],
+      "format": "code_along",
+      "difficulty": "research",
+      "prerequisites": [
+        "transformer-architecture",
+        "attention-mechanism"
+      ],
+      "summary": "Explains and codes modern decoder-only upgrades from LLaMA: RMSNorm, rotary positional embeddings (RoPE), SwiGLU activations, grouped-query attention (GQA), and KV-cache inference mechanics.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Every architectural delta between GPT-2 and modern open-weight LLMs covered rigorously in one sitting."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "PXWYUTMt-AU",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models - Explained visually + PyTorch code from scratch",
+      "channel": "Umar Jamil",
+      "duration_sec": 1614,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "umar-jamil-llms",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "lora-qlora",
+        "sft",
+        "linear-algebra"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Derives Low-Rank Adaptation (LoRA) matrix decomposition W + BA, scaling factor alpha/r, and frozen base weight optimization, followed by a clean PyTorch implementation showing VRAM savings.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Removes all guesswork around rank selection, alpha scaling, and which projections to adapt."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "0VdNflU08yA",
+      "title": "Quantization explained with PyTorch - Post-Training Quantization, Quantization-Aware Training",
+      "channel": "Umar Jamil",
+      "duration_sec": 3054,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "umar-jamil-llms",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "quantization",
+        "inference-optimization"
+      ],
+      "format": "code_along",
+      "difficulty": "research",
+      "prerequisites": [
+        "pytorch-from-scratch",
+        "transformer-architecture"
+      ],
+      "summary": "Covers affine vs. symmetric quantization math, zero-point/scale calibration, Post-Training Quantization (PTQ), and Quantization-Aware Training (QAT) straight-through estimators with PyTorch code.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Crucial for understanding INT8/INT4 inference memory reductions without waving away accuracy loss."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "XZLc09hkMwA",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model | DPO paper explained",
+      "channel": "AI Coffee Break with Letitia",
+      "duration_sec": 535,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "dpo",
+        "sft",
+        "rlhf-grpo"
+      ],
+      "format": "paper_breakdown",
+      "difficulty": "research",
+      "prerequisites": [
+        "sft",
+        "probability"
+      ],
+      "summary": "Breaks down how Direct Preference Optimization reparameterizes the KL-constrained RLHF objective into a closed-form classification loss over chosen/rejected pairs, removing separate reward and critic training.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Crisp, intuitive explanation of the DPO loss derivative and implicit reward margin."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "TYCw8QSNT9w",
+      "title": "Understanding LLM Chinchilla Scaling Laws - Why Bigger Isn't Always Better!",
+      "channel": "Cloudvala ",
+      "duration_sec": 338,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "scaling-laws",
+        "pretraining"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "pretraining"
+      ],
+      "summary": "Explains DeepMind's Chinchilla compute-optimal scaling frontier (roughly 20 training tokens per parameter), contrasting Kaplan et al. assumptions against modern inference-aware over-training recipes.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Helpful concise reference on compute allocation tradeoffs between model size and dataset tokens."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "zT-rwQRiP3I",
+      "title": "PagedAttention: How vLLM Serves LLMs Efficiently | Paper Walkthrough",
+      "channel": "AIPapersTLDR",
+      "duration_sec": 579,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "kv-caching",
+        "inference-optimization"
+      ],
+      "format": "paper_breakdown",
+      "difficulty": "research",
+      "prerequisites": [
+        "kv-caching"
+      ],
+      "summary": "Walks through vLLM's PagedAttention paper showing how OS-style virtual memory block tables eliminate KV-cache fragmentation, enable prefix sharing, and boost continuous-batching serving throughput.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2026,
+          "quote": "Makes KV-cache memory bottlenecks and block-table scheduling crystal clear."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "VPslgC9piIw",
+      "title": "Lecture 80: How FlashAttention 4 Works",
+      "channel": "GPU MODE",
+      "duration_sec": 4509,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "attention-mechanism",
+        "inference-optimization"
+      ],
+      "format": "talk",
+      "difficulty": "research",
+      "prerequisites": [
+        "attention-mechanism",
+        "kv-caching"
+      ],
+      "summary": "GPU MODE deep-dive lecture dissecting hardware memory hierarchies, async tensor-core pipelines, online softmax rescaling, and warp-level kernel scheduling optimizations in FlashAttention 4.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Unfiltered systems-level kernel engineering rarely taught outside frontier labs."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "SQ3fZ1sAqXI",
+      "title": "Stanford CS336 Language Modeling from Scratch | Spring 2025 | Lecture 1: Overview and Tokenization",
+      "channel": "Stanford Online",
+      "duration_sec": 4739,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "pretraining",
+        "tokenization",
+        "scaling-laws"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "transformer-architecture",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Opens Stanford CS336 (Spring 2025) by outlining the end-to-end systems, data, parallelism, and alignment stack for language modeling from scratch, diving deeply into Unicode and BPE tokenization tradeoffs.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "CS336 is already becoming the modern successor to CS224N for hands-on LLM engineering."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "rmVRLeJRkl4",
+      "title": "Stanford CS224N: NLP with Deep Learning | Winter 2021 | Lecture 1 - Intro & Word Vectors",
+      "channel": "Stanford Online",
+      "duration_sec": 5067,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "representation-learning",
+        "tokenization"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra",
+        "probability"
+      ],
+      "summary": "Stanford CS224N lecture framing classical statistical NLP limitations, distributional semantics, and the derivation of Word2Vec skip-gram negative sampling embeddings.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Essential historical foundation showing where dense semantic vector spaces came from."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "j13jT2iQKOw",
+      "title": "Fine-tuning LLMs with Hugging Face SFT 🚀 | QLoRA | LLMOps",
+      "channel": "LLMOps Space",
+      "duration_sec": 3235,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "sft",
+        "lora-qlora",
+        "quantization"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "lora-qlora",
+        "pytorch-from-scratch"
+      ],
+      "summary": "Demonstrates end-to-end supervised instruction fine-tuning with QLoRA 4-bit quantization, chat templates, packing, and Hugging Face TRL pipelines on practical consumer GPUs.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Clear practical bridge from LoRA theory to runnable fine-tuning scripts."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "sal78ACtGTc",
+      "title": "What's next for AI agentic workflows ft. Andrew Ng of AI Fund",
+      "channel": "Sequoia Capital",
+      "duration_sec": 820,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs329z-agents",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "react-planning-loops",
+        "multi-agent-orchestration"
+      ],
+      "format": "talk",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "llm-evaluation"
+      ],
+      "summary": "Outlines the four foundational agentic design patterns—reflection, tool use, planning, and multi-agent collaboration—showing how iterative workflows around smaller models often outperform zero-shot frontier calls.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Concise, clear taxonomy that frames production agent workflows without hype."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "h8gMhXYAv1k",
+      "title": "What is Tool Calling? Connecting LLMs to Your Data",
+      "channel": "IBM Technology",
+      "duration_sec": 296,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs329z-agents",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "tool-use-function-calling"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "transformer-architecture"
+      ],
+      "summary": "Explains structured function calling mechanics: JSON tool schemas, model parameter emission, host-side execution boundaries, and returning tool observations back into the context window.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Clean starting mental model before debugging multi-step tool loops."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "QX-p-vsDoiQ",
+      "title": "Keys to Understanding ReAct: Synergizing Reasoning and Acting in Language Models",
+      "channel": "Arize AI",
+      "duration_sec": 2594,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs329z-agents",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "react-planning-loops",
+        "tool-use-function-calling"
+      ],
+      "format": "paper_breakdown",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tool-use-function-calling"
+      ],
+      "summary": "Walks through the ReAct paper's interleaved Thought–Action–Observation trajectory loop, contrasting grounded tool interaction against ungrounded chain-of-thought reasoning to curb hallucination propagation.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Great explanation of why interleaving observations beats open-loop planning in noisy environments."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "kQmXtrmQ5Zg",
+      "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+      "channel": "AI Engineer",
+      "duration_sec": 6251,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs329z-agents",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "tool-use-function-calling",
+        "guardrails"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tool-use-function-calling"
+      ],
+      "summary": "Anthropic workshop building real tool-using agents over the Model Context Protocol (MCP): client-server transports, capability discovery, resources/tools/prompts primitives, and practical security boundaries.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Hands-on, deeply technical reference straight from the MCP team rather than marketing fluff."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "qh5tP6PBZ6U",
+      "title": "How AI Agent Memory Works: MemGPT & Memory Types | Stanford CS329Z Lecture 7 with Michael Ryan",
+      "channel": "Stanford Online",
+      "duration_sec": 4734,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs329z-agents",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "memory-architectures",
+        "rag-retrieval"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "react-planning-loops",
+        "rag-retrieval"
+      ],
+      "summary": "Stanford CS329Z lecture examining agent memory hierarchies—in-context working buffers, OS-inspired MemGPT paging, episodic summaries, and semantic vector stores—along with forgetting and staleness tradeoffs.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2026,
+          "quote": "Rare university-grade taxonomy of what actually belongs in context vs. external memory."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "TlX_ft_PQIM",
+      "title": "Multi-Agent Systems: When More Agents Help or Hurt | Stanford CS329Z Lecture 8 with Michael Ryan",
+      "channel": "Stanford Online",
+      "duration_sec": 4735,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "stanford-cs329z-agents",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "multi-agent-orchestration",
+        "agent-evals"
+      ],
+      "format": "university_lecture",
+      "difficulty": "research",
+      "prerequisites": [
+        "react-planning-loops",
+        "memory-architectures"
+      ],
+      "summary": "Stanford CS329Z lecture analyzing empirical evidence for when multi-agent topologies improve accuracy versus amplifying coordination overhead, context loss, and cascading errors. Emphasizes disciplined decomposition.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2026,
+          "quote": "Refreshing counterbalance to multi-agent hype—focuses on measurable failure modes and ablations."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "sVcwVQRHIc8",
+      "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
+      "channel": "freeCodeCamp.org",
+      "duration_sec": 9191,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "rag-retrieval",
+        "representation-learning"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tool-use-function-calling"
+      ],
+      "summary": "Deep-dive engineering walkthrough implementing indexing, chunking, semantic retrieval, query translation (HyDE/RAG-Fusion), routing, and adaptive self-correcting RAG loops in Python.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Covers nearly every real-world retrieval failure mode and how to test beyond naive top-k similarity."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "T-D1OfcDW1M",
+      "title": "What is Retrieval-Augmented Generation (RAG)?",
+      "channel": "IBM Technology",
+      "duration_sec": 395,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "rag-retrieval"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Clear conceptual breakdown of Retrieval-Augmented Generation, illustrating how grounding prompts in external knowledge bases curbs hallucinations and avoids expensive continual fine-tuning for volatile facts.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Fastest crisp explanation of RAG architecture for cross-functional engineering reviews."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "qAF1NjEVHhY",
+      "title": "LangChain vs LangGraph: A Tale of Two Frameworks",
+      "channel": "IBM Technology",
+      "duration_sec": 594,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "multi-agent-orchestration",
+        "memory-architectures"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "react-planning-loops"
+      ],
+      "summary": "Contrasts linear DAG chains against stateful cyclic graphs with conditional routing, persistent checkpoints, and human-in-the-loop interrupts for reliable agent orchestration.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Clarifies why production agents need explicit state machines and bounded retries."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "uiza7wp1KrE",
+      "title": "AI Evaluations Clearly Explained in 50 Minutes (Real Example) | Hamel Husain",
+      "channel": "Peter Yang",
+      "duration_sec": 3150,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "agent-evals",
+        "llm-evaluation"
+      ],
+      "format": "talk",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "react-planning-loops"
+      ],
+      "summary": "Walks through real production trace error analysis, open/axial failure coding, calibrating binary LLM-as-a-judge metrics against human labels, and building eval suites that genuinely guide product iteration.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2025,
+          "quote": "Most actionable hour on LLM and agent evaluation on YouTube—zero generic leaderboard fluff."
+        },
+        {
+          "source": "reddit",
+          "year": 2025,
+          "quote": "Replaced our entire team's vague prompt-tweaking loop with concrete error analysis."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "FgxwCaL6UTA",
+      "title": "Prompt Injection, explained",
+      "channel": "Simon Willison",
+      "duration_sec": 736,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "guardrails",
+        "tool-use-function-calling"
+      ],
+      "format": "talk",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tool-use-function-calling"
+      ],
+      "summary": "Dissects direct and indirect prompt injection as a fundamental boundary problem between trusted instructions and untrusted data in LLMs. Outlines practical least-privilege isolation for tool-using agents.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Simon Willison frames prompt injection with the clarity every security engineer needs."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "NgWujOrCZFo",
+      "title": "#1 Machine Learning Engineering for Production (MLOps) Specialization [Course 1, Week 1, Lesson 1]",
+      "channel": "DeepLearningAI",
+      "duration_sec": 584,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "mlops-deployment",
+        "evaluation-metrics"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "evaluation-metrics"
+      ],
+      "summary": "Maps the full production ML lifecycle—scoping, data drift, deployment latency, baseline monitoring, and iterative retraining—highlighting why modeling is only a small fraction of real ML engineering.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Grounds students quickly in the unglamorous systems realities that break models after launch."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "gXDsVcY8TXQ",
+      "title": "Multi GPU Fine tuning with DDP and FSDP",
+      "channel": "Trelis Research",
+      "duration_sec": 4060,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "distributed-training",
+        "mlops-deployment"
+      ],
+      "format": "code_along",
+      "difficulty": "research",
+      "prerequisites": [
+        "pytorch-from-scratch",
+        "pretraining"
+      ],
+      "summary": "Explains and demonstrates multi-GPU training with DistributedDataParallel (DDP) versus Fully Sharded Data Parallel (FSDP), breaking down optimizer/gradient/parameter sharding, all-gather comms, and VRAM scaling.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2024,
+          "quote": "Practical hands-on clarity for moving beyond single-GPU OOM errors."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "iF25CqJv4tA",
+      "title": "Triaging Agent Errors with Phoenix and PXI",
+      "channel": "Arize AI",
+      "duration_sec": 583,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "llm-observability",
+        "agent-evals"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "agent-evals"
+      ],
+      "summary": "Demonstrates OpenTelemetry-style trace inspection, span latency profiling, failure clustering, and systematic root-cause triage for multi-step agent runs in production observability tooling.",
+      "endorsements": [
+        {
+          "source": "hacker_news",
+          "year": 2026,
+          "quote": "Concrete example of turning raw nested agent traces into debuggable engineering issues."
+        }
+      ]
+    }
+  }
+]

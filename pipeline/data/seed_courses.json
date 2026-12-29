@@ -1,0 +1,245 @@
+[
+  {
+    "course_id": "3b1b-linear-algebra",
+    "title": "Essence of Linear Algebra (Core Selection)",
+    "institution_or_creator": "3Blue1Brown",
+    "track_id": "ds-foundations",
+    "difficulty": "foundations",
+    "year": 2016,
+    "description": "Geometric intuition for vectors, span, matrix composition, determinants, and eigenvectors—the visual prerequisite to MIT 18.06 and machine learning.",
+    "prerequisites": [],
+    "video_ids": [
+      "fNk_zzaMoSs",
+      "k7RM-ot2NWY",
+      "XkY2DOUCWMU",
+      "Ip3X9LOh2dk",
+      "PFDu9oVAE-g"
+    ],
+    "playlist_url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"
+  },
+  {
+    "course_id": "mit-18-06",
+    "title": "MIT 18.06: Linear Algebra (Selected Lectures)",
+    "institution_or_creator": "MIT OpenCourseWare · Gilbert Strang",
+    "track_id": "ds-foundations",
+    "difficulty": "intermediate",
+    "year": 2009,
+    "description": "Gilbert Strang's canonical matrix-methods sequence progressing from column-space geometry and LU factorization to projections, eigenvalues, Markov matrices, and SVD.",
+    "prerequisites": [
+      "linear-algebra"
+    ],
+    "video_ids": [
+      "J7DzL2_Na80",
+      "QVKj3LADCnA",
+      "MsIvs_6vC38",
+      "Y_Ac6KiQ1t0",
+      "cdZnhQjJu4I",
+      "lGGDIGizcQ0",
+      "TX_vooSnhm8"
+    ],
+    "playlist_url": "https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8"
+  },
+  {
+    "course_id": "stanford-cs229",
+    "title": "Stanford CS229: Machine Learning (Foundations)",
+    "institution_or_creator": "Stanford · Andrew Ng",
+    "track_id": "supervised-unsupervised-ml",
+    "difficulty": "intermediate",
+    "year": 2008,
+    "description": "Rigorous mathematical formulation of supervised learning, matrix-derivative least squares, gradient descent, Newton's method, and generalized linear models.",
+    "prerequisites": [
+      "linear-algebra",
+      "calculus-for-ml",
+      "probability"
+    ],
+    "video_ids": [
+      "UzxYlbK2c7E",
+      "5u4G23_OohI",
+      "nLKOQfKLUks"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "statquest-core-ml",
+    "title": "StatQuest: Core ML Algorithms & Boosting",
+    "institution_or_creator": "StatQuest with Josh Starmer",
+    "track_id": "supervised-unsupervised-ml",
+    "difficulty": "foundations",
+    "year": 2019,
+    "description": "Step-by-step arithmetic and visual explanations covering regression, bias-variance, ROC-AUC, Naive Bayes, trees, Random Forests, Gradient Boost, and XGBoost.",
+    "prerequisites": [
+      "statistics",
+      "probability"
+    ],
+    "video_ids": [
+      "nk2CQITm_eo",
+      "yIYKR4sgzI8",
+      "EuBBz3bI-aA",
+      "fSytzGwwBVw",
+      "4jRBRDbJemM",
+      "O2L2Uv9pdDA",
+      "7VeUPuFGJHk",
+      "J4Wdy0Wc_xQ",
+      "3CC4N4z3GJc",
+      "jxuNLH5dXCs",
+      "OtD8wVaFm6E",
+      "8b1JEDvenQU"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "3b1b-deep-learning",
+    "title": "3Blue1Brown: Deep Learning & Transformers",
+    "institution_or_creator": "3Blue1Brown",
+    "track_id": "deep-learning",
+    "difficulty": "foundations",
+    "year": 2024,
+    "description": "Seven-part visual journey spanning neural networks, gradient descent, backpropagation calculus, Transformer residual streams, multi-head attention, and MLP fact storage.",
+    "prerequisites": [
+      "linear-algebra",
+      "calculus-for-ml"
+    ],
+    "video_ids": [
+      "aircAruvnKk",
+      "IHZwWFHWa-w",
+      "Ilg3gGewQ5U",
+      "tIeHLnjs5U8",
+      "wjZofJX0v4M",
+      "eMlx5fFNoYc",
+      "9-Jl0dxWQs8"
+    ],
+    "playlist_url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi"
+  },
+  {
+    "course_id": "stanford-cs231n",
+    "title": "Stanford CS231n: CNNs & Visual Recognition",
+    "institution_or_creator": "Stanford University",
+    "track_id": "deep-learning",
+    "difficulty": "intermediate",
+    "year": 2017,
+    "description": "Foundational deep vision lectures spanning image classification baselines, computational graph backpropagation, and convolutional architectures.",
+    "prerequisites": [
+      "linear-algebra",
+      "calculus-for-ml",
+      "backpropagation"
+    ],
+    "video_ids": [
+      "vT1JzLTH4G4",
+      "OoUX-nOEjG0",
+      "d14TUNcbn1k",
+      "bNb2fEVKeEo"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "fastai-2022",
+    "title": "Practical Deep Learning for Coders (2022)",
+    "institution_or_creator": "fast.ai · Jeremy Howard",
+    "track_id": "deep-learning",
+    "difficulty": "foundations",
+    "year": 2022,
+    "description": "Code-first, top-down deep learning curriculum moving rapidly from deployed vision models and data cleaning to SGD internals and Hugging Face NLP fine-tuning.",
+    "prerequisites": [
+      "python-numpy-pandas"
+    ],
+    "video_ids": [
+      "8SF_h3xF3cE",
+      "F4tvM4Vb3A0",
+      "hBBOjCiFcuo",
+      "toUgBQv1BT8"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "david-silver-rl",
+    "title": "Introduction to Reinforcement Learning (Full 10 Lectures)",
+    "institution_or_creator": "Google DeepMind / UCL · David Silver",
+    "track_id": "reinforcement-learning",
+    "difficulty": "intermediate",
+    "year": 2015,
+    "description": "The complete landmark 10-lecture RL course: MDPs, Bellman backups, dynamic programming, MC/TD prediction & control, DQN function approximation, policy gradients, Dyna/MCTS, bandits, and self-play games.",
+    "prerequisites": [
+      "probability",
+      "linear-algebra"
+    ],
+    "video_ids": [
+      "2pWv7GOvuf0",
+      "lfHX2hHRMVQ",
+      "Nd1-UUMVfz4",
+      "PnHCvfgC_ZA",
+      "0g4j2k_Ggc4",
+      "UoPei5o4fps",
+      "KHZVXao4qXs",
+      "ItMutbeOHtc",
+      "sGuiWX07sKw",
+      "kZ_AUmFcZtk"
+    ],
+    "playlist_url": "https://www.youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ"
+  },
+  {
+    "course_id": "karpathy-zero-to-hero",
+    "title": "Neural Networks: Zero to Hero (Full Series)",
+    "institution_or_creator": "Andrej Karpathy",
+    "track_id": "llms-transformers",
+    "difficulty": "intermediate",
+    "year": 2024,
+    "description": "Nine build-from-scratch coding lectures taking you from a scalar autograd engine (micrograd) through MLP/WaveNet diagnostics, GPT, BPE tokenization, and full GPT-2 (124M) reproduction.",
+    "prerequisites": [
+      "python-numpy-pandas",
+      "calculus-for-ml"
+    ],
+    "video_ids": [
+      "VMj-3S1tku0",
+      "PaCmpygFfXo",
+      "TCH_1BHY58I",
+      "P6sfmUTpUmc",
+      "q8SA3rM6ckI",
+      "t3YJ5hKiMQ0",
+      "kCc8FmEb1nY",
+      "zduSFxRajkE",
+      "l8pRSuU81PU"
+    ],
+    "playlist_url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ"
+  },
+  {
+    "course_id": "umar-jamil-llms",
+    "title": "Modern LLM Architectures & Alignment in Code",
+    "institution_or_creator": "Umar Jamil",
+    "track_id": "llms-transformers",
+    "difficulty": "research",
+    "year": 2024,
+    "description": "Math-and-PyTorch paper implementations covering Attention Is All You Need, LLaMA (RoPE/GQA/KV-cache), LoRA, PTQ/QAT quantization, and RLHF/PPO.",
+    "prerequisites": [
+      "transformer-architecture",
+      "pytorch-from-scratch"
+    ],
+    "video_ids": [
+      "bCz4OMemCcA",
+      "Mn_9W1nCFLo",
+      "PXWYUTMt-AU",
+      "0VdNflU08yA"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "stanford-cs329z-agents",
+    "title": "Agentic AI Systems: Patterns, Memory, MCP & Multi-Agent",
+    "institution_or_creator": "Stanford CS329Z · Anthropic · Arize · Sequoia",
+    "track_id": "agentic-ai-systems",
+    "difficulty": "intermediate",
+    "year": 2026,
+    "description": "Curated engineering track spanning agentic workflow design, tool calling, ReAct trajectories, Model Context Protocol (MCP) workshops, memory hierarchies, and multi-agent failure modes.",
+    "prerequisites": [
+      "transformer-architecture"
+    ],
+    "video_ids": [
+      "sal78ACtGTc",
+      "h8gMhXYAv1k",
+      "QX-p-vsDoiQ",
+      "kQmXtrmQ5Zg",
+      "qh5tP6PBZ6U",
+      "TlX_ft_PQIM"
+    ],
+    "playlist_url": null
+  }
+]
