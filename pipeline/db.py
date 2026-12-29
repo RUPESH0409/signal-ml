@@ -1,4 +1,4 @@
-"""SQLite persistence and resumable cache layer for NYAxML pipeline."""
+"""SQLite persistence and resumable cache layer for SignalML pipeline."""
 
 from __future__ import annotations
 

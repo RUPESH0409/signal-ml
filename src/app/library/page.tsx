@@ -3,7 +3,7 @@ import { LibraryClient } from "@/components/LibraryClient";
 import { getBooks, getPapers, getTracks } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Open Books & Research Papers — NYAxML",
+  title: "Open Books & Research Papers — SignalML",
   description:
     "Curated legally free Data Science & AI textbooks and seminal arXiv papers across all 6 curriculum tracks.",
 };

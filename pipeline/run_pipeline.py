@@ -1,4 +1,4 @@
-"""CLI orchestrator for the 4-stage NYAxML curation pipeline."""
+"""CLI orchestrator for the 4-stage SignalML curation pipeline."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from .ingest import run_ingest
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run NYAxML curation pipeline.")
+    parser = argparse.ArgumentParser(description="Run SignalML curation pipeline.")
     parser.add_argument(
         "--demo-seed",
         action="store_true",

@@ -15,7 +15,7 @@ export default function NotFound() {
       </span>
       <h1 className="text-xl font-semibold tracking-tight">Page not found</h1>
       <p className="text-xs leading-relaxed" style={{ color: "var(--fg-muted)" }}>
-        The video, course, or route you requested does not exist in this NYAxML index.
+        The video, course, or route you requested does not exist in this SignalML index.
       </p>
       <div className="flex items-center gap-2 pt-2 font-mono text-xs">
         <Link

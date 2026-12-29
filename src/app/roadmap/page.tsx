@@ -3,7 +3,7 @@ import { RoadmapClient } from "@/components/RoadmapClient";
 import { getCatalog, getCourses, getTracks } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Curriculum Roadmap — NYAxML",
+  title: "Curriculum Roadmap — SignalML",
   description:
     "Prerequisite-ordered progression across 6 Data Science and AI tracks with local completion tracking.",
 };

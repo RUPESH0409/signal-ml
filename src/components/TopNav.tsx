@@ -89,7 +89,7 @@ export function TopNav() {
               style={{ backgroundColor: "var(--fg)" }}
               aria-hidden
             />
-            <span>NYAxML</span>
+            <span>SignalML</span>
           </Link>
 
           <nav className="flex items-center gap-1 text-xs font-medium">

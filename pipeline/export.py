@@ -79,7 +79,7 @@ def enrich_via_youtube_api(db: PipelineDB, api_key: str) -> int:
 
 
 ENRICH_SCRIPT_TEMPLATE = '''#!/usr/bin/env python3
-"""Fetch fresh YouTube metadata for NYAxML's ToS-safe open dataset using your own key.
+"""Fetch fresh YouTube metadata for SignalML's ToS-safe open dataset using your own key.
 
 Usage:
   export YOUTUBE_API_KEY="YOUR_KEY"
@@ -142,7 +142,7 @@ def render_data_md(stats: DatasetStats) -> str:
         f"| `{track_id}` | {count} |"
         for track_id, count in sorted(stats.videos_per_track.items())
     )
-    return f"""# NYAxML Open Signal Dataset (`DATA.md`)
+    return f"""# SignalML Open Signal Dataset (`DATA.md`)
 
 A high-signal, ToS-compliant community recommendation index for Data Science and AI videos, lectures, and structured university courses.
 
@@ -212,7 +212,7 @@ It **never** redistributes raw YouTube descriptions, exact view counts, like cou
 
 ## Longevity Scoring Methodology
 
-NYAxML ranks resources by **multi-year community persistence** rather than YouTube's engagement algorithm:
+SignalML ranks resources by **multi-year community persistence** rather than YouTube's engagement algorithm:
 
 - **Volume (20 pts):** Log-scaled positive recommendation count
 - **Unique Recommenders (20 pts):** Log-scaled distinct anonymized authors
@@ -240,7 +240,7 @@ python -m pipeline.run_pipeline --stages ingest,filter,classify,export
 
 ## License
 
-NYAxML curation taxonomy, scoring metadata, and helper scripts are released under MIT. Referenced videos remain the property of their respective creators and universities on YouTube.
+SignalML curation taxonomy, scoring metadata, and helper scripts are released under MIT. Referenced videos remain the property of their respective creators and universities on YouTube.
 """
 
 
@@ -409,7 +409,7 @@ def run_export(
         zf.writestr("DATA.md", data_md)
         zf.writestr(
             "LICENSE-DATA.md",
-            "NYAxML curation metadata is MIT licensed. YouTube videos remain owned by their creators.\n",
+            "SignalML curation metadata is MIT licensed. YouTube videos remain owned by their creators.\n",
         )
 
     db.record_run(mode=mode, stages=["export"], stats=stats.model_dump())

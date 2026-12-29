@@ -13,7 +13,7 @@ import {
 } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Watch & Practice — NYAxML",
+  title: "Watch & Practice — SignalML",
   description:
     "Distraction-free privacy YouTube player with split-screen Pyodide/Colab notebook workbench, community endorsements, and companion papers.",
 };

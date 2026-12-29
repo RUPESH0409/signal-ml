@@ -82,7 +82,7 @@ export function CoursePlayerClient({
 
       <SplitWorkbenchLayout
         videoId={activeVideo.video_id}
-        notebookTitle={starterNotebooks[activeVideo.video_id]?.title ?? "NYAxML Scratchpad"}
+        notebookTitle={starterNotebooks[activeVideo.video_id]?.title ?? "SignalML Scratchpad"}
         starterCells={starterNotebooks[activeVideo.video_id]?.cells ?? []}
         leftContent={(wbOpen) => (
       <div className={wbOpen ? "flex flex-col gap-4" : "grid grid-cols-1 gap-4 lg:grid-cols-12"}>

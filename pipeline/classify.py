@@ -93,7 +93,7 @@ async def classify_video_metadata(
         f"- [{m.source}, {m.year}] {m.text[:350]}" for m in positive_mentions[:12]
     )
     prompt = (
-        f"You are curating NYAxML, a high-signal Data Science & AI lecture index.\n"
+        f"You are curating SignalML, a high-signal Data Science & AI lecture index.\n"
         f"{taxonomy_context}\n\n"
         f"Video title: {video.title}\n"
         f"Channel: {video.channel}\n"

@@ -1,6 +1,6 @@
-# Deploying NYAxML to Production (One9x Pages)
+# Deploying SignalML to Production (One9x Pages)
 
-NYAxML builds to a pure static bundle in `out/` (139+ prerendered HTML pages + `/data/*.json` + `/data/dataset-open.zip`), requiring zero backend runtime or database.
+SignalML builds to a pure static bundle in `out/` (139+ prerendered HTML pages + `/data/*.json` + `/data/dataset-open.zip`), requiring zero backend runtime or database.
 
 ## Option 1: One9x CLI (Direct from Windows PowerShell)
 

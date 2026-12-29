@@ -175,12 +175,12 @@
   },
   "default": {
     "video_id": "default",
-    "title": "NYAxML ML Scratchpad",
+    "title": "SignalML ML Scratchpad",
     "cells": [
       {
         "id": "cell-1",
         "cell_type": "markdown",
-        "source": "# NYAxML Practice Scratchpad\nRun Python right alongside the lecture (**Shift+Enter**). Pre-loaded with `numpy`, `pandas`, `matplotlib`, and `scikit-learn` in Pyodide — or connect Google Colab for GPU libraries (`torch`, `transformers`, `jax`).",
+        "source": "# SignalML Practice Scratchpad\nRun Python right alongside the lecture (**Shift+Enter**). Pre-loaded with `numpy`, `pandas`, `matplotlib`, and `scikit-learn` in Pyodide — or connect Google Colab for GPU libraries (`torch`, `transformers`, `jax`).",
         "execution_count": null,
         "outputs": []
       },
