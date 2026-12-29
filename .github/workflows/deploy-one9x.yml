@@ -20,12 +20,18 @@ jobs:
 
       - name: Build static export (out/)
         env:
-          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://signalml.example.com' }}
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://signalml.one9x.app' }}
         run: npm run build
+
+      - name: Prune redundant RSC .txt payloads for One9x file limit (keep robots.txt)
+        run: |
+          rm -f out/_headers
+          find out -type f -name '*.txt' ! -path 'out/robots.txt' -delete
 
       - name: Deploy to One9x Pages
         uses: one9x/pages-deploy@v1
         with:
           site: ${{ vars.ONE9X_SITE || 'signalml' }}
           dir: out
+          deploy: true
           token: ${{ secrets.ONE9X_TOKEN }}

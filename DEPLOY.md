@@ -14,12 +14,14 @@ SignalML builds to a pure static bundle in `out/` (139+ prerendered HTML pages +
    ```
 3. Build the production static export (set your real domain for `sitemap.xml` / `robots.txt`):
    ```powershell
-   $env:NEXT_PUBLIC_SITE_URL="https://your-domain.com"
+   $env:NEXT_PUBLIC_SITE_URL="https://signalml.one9x.app"
    npm.cmd run build
    ```
-4. Release and deploy `out/` atomically:
+4. Prune Next.js RSC `.txt` segment files (preserving `robots.txt` and keeping total files ~182, well under One9x's 500-file free-plan limit), then release and deploy atomically:
    ```powershell
-   one9x pages release ./out --site signalml --deploy
+   Remove-Item -Force "out\_headers" -ErrorAction SilentlyContinue
+   Get-ChildItem "out" -Recurse -File -Filter "*.txt" | Where-Object { $_.Name -ne "robots.txt" } | Remove-Item -Force
+   one9x pages release ./out --site signalml --error 404:/404.html --tag v1.0.0 --deploy
    ```
 
 ## Option 2: One9x Web Dashboard (Zero CLI)
