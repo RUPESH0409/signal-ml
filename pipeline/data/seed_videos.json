@@ -4139,5 +4139,1256 @@
         }
       ]
     }
+  },
+  {
+    "candidate": {
+      "video_id": "Uv3Blie7F3g",
+      "title": "Session 38 - Descriptive Statistics Part 1 | DSMP 2023",
+      "channel": "CampusX",
+      "duration_sec": 6746,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "statistics",
+        "eda"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Covers descriptive statistics fundamentals—central tendency, variance, standard deviation, quartiles, and distribution shape—with practical tabular examples. Ideal accessible foundation for data analysis.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down statistics with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "-WmJDYBor7c",
+      "title": "Session 43 - Central Limit Theorem | DSMP 2023",
+      "channel": "CampusX",
+      "duration_sec": 6694,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "probability",
+        "statistics",
+        "statistical-inference"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Walks through sampling distributions, standard error, and the Central Limit Theorem with step-by-step intuition and simulations. Grounds hypothesis testing and confidence intervals cleanly.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down probability with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Ty7knppVo9E",
+      "title": "Naive Bayes Classifier | Part 1 | Conditional Probability",
+      "channel": "CampusX",
+      "duration_sec": 566,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "probability"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Builds conditional probability and Bayes' theorem intuitively as the foundation for Naive Bayes classification and probabilistic modeling.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down probability with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "PPEHpg2RixQ",
+      "title": "Session 29 - Exploratory Data Analysis | Data Analysis Process | DSMP 2022-23",
+      "channel": "CampusX",
+      "duration_sec": 9009,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "eda",
+        "python-numpy-pandas",
+        "data-visualization"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "python-numpy-pandas"
+      ],
+      "summary": "Deep 2.5-hour session demonstrating end-to-end univariate, bivariate, and multivariate exploratory data analysis in Pandas with structured feature-inspection checklists.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down eda with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "3LJ-yWBQBGs",
+      "title": "Session 36 - Window Functions in SQL | DSMP 2023",
+      "channel": "CampusX",
+      "duration_sec": 6004,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "sql"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "sql"
+      ],
+      "summary": "Teaches SQL window functions—OVER, PARTITION BY, RANK, DENSE_RANK, LAG/LEAD, and running aggregations—for analytical queries without collapsing rows.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down sql with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "XF6DCrNTzug",
+      "title": "Session 13 - Numpy Fundamentals | Data Science Mentorship Program (DSMP) 2022-23 | Free Session",
+      "channel": "CampusX",
+      "duration_sec": 7312,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "python-numpy-pandas"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Comprehensive NumPy fundamentals lecture covering ndarray internals, indexing, slicing, broadcasting, and vectorized numerical computing for ML pipelines.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down python numpy pandas with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "kq9Vmg5d7Sk",
+      "title": "Pandas Part 1 - Introduction to Pandas",
+      "channel": "CampusX",
+      "duration_sec": 336,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "python-numpy-pandas"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Introduces Pandas Series and DataFrames, tabular indexing, and core data-wrangling primitives that underpin Python data science workflows.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down python numpy pandas with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "10e-b8AgdVA",
+      "title": "Equation of a Hyper-plane in N dimensions",
+      "channel": "CampusX",
+      "duration_sec": 917,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "ds-foundations",
+      "subtopics": [
+        "linear-algebra"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Derives the vector equation of a hyperplane in N dimensions and distance-to-plane geometry used directly in logistic regression and SVMs.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down linear algebra with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "3xXInc1Bf0w",
+      "title": "Linear Regression Part 1 - Introduction",
+      "channel": "CampusX",
+      "duration_sec": 325,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "linear-regression"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Introduces simple linear regression geometric intuition, best-fit line framing, and error minimization before diving into OLS and gradient descent derivations.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down linear regression with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "XNXzVfItWGY",
+      "title": "Logistic Regression Part 1 | Perceptron Trick",
+      "channel": "CampusX",
+      "duration_sec": 2826,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "logistic-regression"
+      ],
+      "format": "university_lecture",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-regression"
+      ],
+      "summary": "Develops the perceptron trick and geometric separating-hyperplane intuition leading directly to sigmoid probabilities and logistic regression.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down logistic regression with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "gwgmSSTdiXs",
+      "title": "Decision Trees - Introduction and Geometric Intuition",
+      "channel": "CampusX",
+      "duration_sec": 1320,
+      "published_year": 2019,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 10
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "decision-trees"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "bias-variance"
+      ],
+      "summary": "Builds geometric intuition for axis-aligned decision tree splits, recursive partitioning, and leaf purity rules for classification and regression.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down decision trees with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "bHK1fE_BUms",
+      "title": "Introduction to Ensemble Learning | Ensemble Techniques in Machine Learning",
+      "channel": "CampusX",
+      "duration_sec": 2262,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 11
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "decision-trees"
+      ],
+      "summary": "Surveys bagging, boosting, stacking, and voting ensembles, explaining why combining diverse weak learners reduces variance or bias.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down ensembles boosting with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "fbKz7N92mhQ",
+      "title": "Gradient Boosting Explained | How Gradient Boosting Works?",
+      "channel": "CampusX",
+      "duration_sec": 1968,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 12
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "decision-trees"
+      ],
+      "summary": "Walks step-by-step through Gradient Boosting additive residual fitting, learning-rate shrinkage, and weak-learner summation arithmetic.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down ensembles boosting with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "C6aDw4y8qJ0",
+      "title": "Introduction to XGBOOST | Machine Learning | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 4776,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 13
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "ensembles-boosting",
+        "regularization"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "ensembles-boosting"
+      ],
+      "summary": "Comprehensive lecture on XGBoost covering similarity scores, regularized split gain, gamma pruning, and practical tabular training behavior.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down ensembles boosting with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "ugTxMLjLS8M",
+      "title": "Support Vector Machines | Geometric Intuition",
+      "channel": "CampusX",
+      "duration_sec": 705,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "svms"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Develops geometric intuition for maximum-margin separating hyperplanes, support vectors, and soft-margin slack tradeoffs in SVMs.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down svms with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "5shTLzwAdEc",
+      "title": "K-Means Clustering Algorithm | Geometric Intuition | Clustering | Unsupervised Learning",
+      "channel": "CampusX",
+      "duration_sec": 1438,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "clustering-kmeans"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "statistics"
+      ],
+      "summary": "Explains K-Means clustering geometry, iterative centroid updates, WCSS inertia, and elbow-method heuristics for choosing K.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down clustering kmeans with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "1_bLnsNmhCI",
+      "title": "DBSCAN Clustering Algorithms | Density Based Clustering | How DBSCAN Works | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 2056,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "dbscan-gmm"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "clustering-kmeans"
+      ],
+      "summary": "Explains density-based clustering (DBSCAN) via epsilon neighborhoods, min_samples core/border/noise points, and handling non-spherical shapes and outliers.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down dbscan gmm with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "iRbsBi5W0-c",
+      "title": "Principle Component Analysis  (PCA) | Part 1 | Geometric Intuition",
+      "channel": "CampusX",
+      "duration_sec": 2034,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "dimensionality-reduction",
+        "linear-algebra"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "linear-algebra"
+      ],
+      "summary": "Builds geometric intuition for Principal Component Analysis (PCA) as variance-maximizing orthogonal axis rotation and low-rank projection.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down dimensionality reduction with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "5TVj6iEBR4I",
+      "title": "Column Transformer in Machine Learning | How to use ColumnTransformer in Sklearn",
+      "channel": "CampusX",
+      "duration_sec": 941,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 8
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "feature-engineering"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "python-numpy-pandas"
+      ],
+      "summary": "Demonstrates leak-free feature preprocessing using scikit-learn's ColumnTransformer to combine imputation, scaling, and encoding across mixed tabular columns.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down feature engineering with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "c09drtuCS3c",
+      "title": "Accuracy and Confusion Matrix | Type 1 and Type 2 Errors | Classification Metrics Part 1",
+      "channel": "CampusX",
+      "duration_sec": 2047,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 9
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "evaluation-metrics"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "logistic-regression"
+      ],
+      "summary": "Breaks down confusion matrices, accuracy traps on imbalanced datasets, and Type 1 vs. Type 2 error tradeoffs in classification evaluation.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down evaluation metrics with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "74DU02Fyrhk",
+      "title": "Bias Variance Trade-off | Overfitting and Underfitting in Machine Learning",
+      "channel": "CampusX",
+      "duration_sec": 485,
+      "published_year": 2020,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "bias-variance",
+        "evaluation-metrics"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "linear-regression"
+      ],
+      "summary": "Illustrates underfitting vs. overfitting and the bias-variance decomposition with clean visual decision boundaries and regularization motivation.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down bias variance with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "iCTTnQJn50E",
+      "title": "Optimizers in Deep Learning | Part 1 | Complete Deep Learning Course",
+      "channel": "CampusX",
+      "duration_sec": 1354,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-deep-learning",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "optimization-sgd-adamw"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Surveys deep learning optimizer challenges—saddle points, ravines, and learning-rate tuning—setting up momentum, RMSProp, and Adam.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down optimization sgd adamw with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "2AscwXePInA",
+      "title": "Batch Normalization in Deep Learning | Batch Learning in Keras",
+      "channel": "CampusX",
+      "duration_sec": 2618,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-deep-learning",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "normalization-layers",
+        "regularization"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Explains internal covariate shift intuition, BatchNorm train vs. inference statistics, and Keras implementation tradeoffs.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down normalization layers with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "uCrevbBh0zM",
+      "title": "Vanishing Gradient Problem in ANN | Exploding Gradient Problem | Code Example",
+      "channel": "CampusX",
+      "duration_sec": 1935,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-deep-learning",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "backpropagation",
+        "regularization"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Diagnoses vanishing and exploding gradients in deep sigmoid/tanh MLPs with live runnable code examples and mitigation strategies.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down backpropagation with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "zdIQkjtFX_I",
+      "title": "What is Reinforcement Learning? | Reinforcement Learning Part-1 in Hindi | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 890,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "mdps"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Introduces reinforcement learning agents, environments, rewards, states, and sequential decision intuition in Hindi/English mix for beginners.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down mdps with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "bX2QwpjsmuA",
+      "title": "What is Multi-head Attention in Transformers | Multi-head Attention v Self Attention | Deep Learning",
+      "channel": "CampusX",
+      "duration_sec": 2307,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 3
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "attention-mechanism",
+        "transformer-architecture"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "transformer-architecture"
+      ],
+      "summary": "Contrasts single-head self-attention against multi-head projections, clarifying how parallel attention heads capture distinct syntactic and semantic subspaces.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down attention mechanism with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "KiL74WsgxoA",
+      "title": "Encoder Decoder | Sequence-to-Sequence Architecture | Deep Learning | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 4421,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 1
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "transformer-architecture",
+        "rnns-lstms"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rnns-lstms"
+      ],
+      "summary": "Traces encoder-decoder sequence-to-sequence architectures, context-vector bottlenecks, and teacher forcing leading directly to attention.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down transformer architecture with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "GeoQBNNqIbM",
+      "title": "Positional Encoding in Transformers | Deep Learning | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 4395,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 2
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "transformer-architecture",
+        "attention-mechanism"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "attention-mechanism"
+      ],
+      "summary": "Derives sinusoidal positional encodings in Transformers and visualizes why relative phase shifts let self-attention track token order.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down transformer architecture with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "nlyxlKD5cvU",
+      "title": "Mastering G-Eval: The Deterministic LLM-as-a-Judge Framework Explained | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 5212,
+      "published_year": 2026,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "llms-transformers",
+      "subtopics": [
+        "llm-evaluation",
+        "agent-evals"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "llm-evaluation"
+      ],
+      "summary": "Explains the G-Eval LLM-as-a-judge rubric framework using chain-of-thought criteria and token-probability weighted scoring for deterministic evaluations.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2026,
+          "quote": "CampusX breaks down llm evaluation with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "pSVk-5WemQ0",
+      "title": "GenAI Roadmap for Beginners | End-to-End GenAI Course 2025 | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 3014,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "rag-retrieval",
+        "tool-use-function-calling"
+      ],
+      "format": "talk",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Maps a structured end-to-end generative AI engineering roadmap spanning LLMs, embeddings, vector databases, RAG, evaluation, and agentic systems.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2025,
+          "quote": "CampusX breaks down rag retrieval with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "yC36gN-rqjo",
+      "title": "Agentic AI using LangGraph | New Playlist | LangGraph Tutorial",
+      "channel": "CampusX",
+      "duration_sec": 1018,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 8
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "multi-agent-orchestration",
+        "react-planning-loops"
+      ],
+      "format": "talk",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tool-use-function-calling"
+      ],
+      "summary": "Introduces stateful cyclic agent workflows with LangGraph, explaining conditional edges, persistence, and human-in-the-loop control beyond linear chains.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2025,
+          "quote": "CampusX breaks down multi agent orchestration with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "EzYaFF7ahKw",
+      "title": "Tool Calling in LangChain | Generative AI using LangChain | Video 17 | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 3526,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 7
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "tool-use-function-calling"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rag-retrieval"
+      ],
+      "summary": "Implements structured tool binding, argument emission, host-side tool execution, and message-history feedback loops in Python.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2025,
+          "quote": "CampusX breaks down tool use function calling with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "Zmy439spZB4",
+      "title": "Model Context Protocol - The Why | MCP Trilogy | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 3121,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 9
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "tool-use-function-calling",
+        "guardrails"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tool-use-function-calling"
+      ],
+      "summary": "Explains why N×M custom agent-tool integrations break down and how the Model Context Protocol (MCP) standardizes tools, resources, and host boundaries.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2025,
+          "quote": "CampusX breaks down tool use function calling with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "eCjuoqUy8Is",
+      "title": "How to build a ML project using MLOps | MLOps for Beginners | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 4871,
+      "published_year": 2024,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "mlops-deployment"
+      ],
+      "format": "code_along",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "evaluation-metrics"
+      ],
+      "summary": "Walks through scaffolding a reproducible MLOps project with modular pipelines, experiment tracking, data versioning, and deployment readiness.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down mlops deployment with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "ZftI2fEz0Fw",
+      "title": "What is Machine Learning? | 100 Days of Machine Learning",
+      "channel": "CampusX",
+      "duration_sec": 1200,
+      "published_year": 2021,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-ds-ml",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "supervised-unsupervised-ml",
+      "subtopics": [
+        "bias-variance",
+        "evaluation-metrics"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Opens CampusX's 100 Days of Machine Learning series, contrasting rule-based software against supervised, unsupervised, and reinforcement learning paradigms.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down bias variance with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "hDVFXf74P-U",
+      "title": "What is Convolutional Neural Network (CNN) | CNN Intution",
+      "channel": "CampusX",
+      "duration_sec": 1629,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-deep-learning",
+      "course_order": 4
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "cnns"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Develops visual intuition for convolutional filters, edge/texture hierarchies, spatial parameter sharing, and feature maps in CNNs.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down cnns with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "z7IPBg6MyrU",
+      "title": "LSTM | Long Short Term Memory | Part 1 | The What? | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 2538,
+      "published_year": 2023,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-deep-learning",
+      "course_order": 5
+    },
+    "classification": {
+      "track_id": "deep-learning",
+      "subtopics": [
+        "rnns-lstms"
+      ],
+      "format": "university_lecture",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "backpropagation"
+      ],
+      "summary": "Unpacks why vanilla RNNs forget long-range context and how LSTM cell states and forget/input/output gates preserve gradient highways.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down rnns lstms with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "bL92ALSZ2Cg",
+      "title": "Document Loaders in LangChain |  Generative AI using LangChain | Video 10 | CampusX",
+      "channel": "CampusX",
+      "duration_sec": 3404,
+      "published_year": 2025,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": "campusx-genai-agents",
+      "course_order": 6
+    },
+    "classification": {
+      "track_id": "agentic-ai-systems",
+      "subtopics": [
+        "rag-retrieval"
+      ],
+      "format": "code_along",
+      "difficulty": "foundations",
+      "prerequisites": [],
+      "summary": "Walks through document ingestion pipelines for RAG—loaders for PDFs/web/CSV, metadata extraction, and lazy streaming—using LangChain in Python.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2025,
+          "quote": "CampusX breaks down rag retrieval with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
+  },
+  {
+    "candidate": {
+      "video_id": "DLcBjo5gIxs",
+      "title": "How do RL agents really learn? | Reinforcement Learning Part-2",
+      "channel": "CampusX",
+      "duration_sec": 1505,
+      "published_year": 2022,
+      "is_math_explainer": false,
+      "is_shorts_url": false,
+      "course_id": null,
+      "course_order": null
+    },
+    "classification": {
+      "track_id": "reinforcement-learning",
+      "subtopics": [
+        "mdps",
+        "q-learning"
+      ],
+      "format": "conceptual_explainer",
+      "difficulty": "foundations",
+      "prerequisites": [
+        "mdps"
+      ],
+      "summary": "Explains how RL agents balance exploration and exploitation to update policies and action-value estimates from delayed scalar rewards.",
+      "endorsements": [
+        {
+          "source": "reddit",
+          "year": 2024,
+          "quote": "CampusX breaks down mdps with clear geometric intuition and step-by-step code."
+        }
+      ]
+    }
   }
 ]

@@ -12,6 +12,8 @@ const SHORTCUTS = [
   { key: "m", desc: "Toggle watched status on focused video" },
   { key: "f", desc: "Switch to For You personalized ranking" },
   { key: "r", desc: "Open Curriculum Roadmap" },
+  { key: "c", desc: "Toggle split-screen Practice Workbench" },
+  { key: "Shift+Enter", desc: "Run active notebook cell" },
   { key: "?", desc: "Open this shortcuts reference" },
   { key: "Esc", desc: "Close modal or blur search" },
 ];

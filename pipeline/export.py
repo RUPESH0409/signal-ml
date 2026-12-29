@@ -384,6 +384,14 @@ def run_export(
     )
     (out_dir / "DATA.md").write_text(data_md, encoding="utf-8")
 
+    # Export books.json and papers.json if curated in pipeline/data/
+    books_path = data_dir / "books.json"
+    papers_path = data_dir / "papers.json"
+    books_text = books_path.read_text(encoding="utf-8") if books_path.exists() else "[]"
+    papers_text = papers_path.read_text(encoding="utf-8") if papers_path.exists() else "[]"
+    (out_dir / "books.json").write_text(books_text, encoding="utf-8")
+    (out_dir / "papers.json").write_text(papers_text, encoding="utf-8")
+
     zip_path = out_dir / "dataset-open.zip"
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         zf.writestr("catalog-signal.json", json.dumps(open_payload, indent=2, ensure_ascii=False))
@@ -395,6 +403,8 @@ def run_export(
             "tracks.json",
             json.dumps([t.model_dump() for t in tracks], indent=2, ensure_ascii=False),
         )
+        zf.writestr("books.json", books_text)
+        zf.writestr("papers.json", papers_text)
         zf.writestr("enrich_youtube.py", ENRICH_SCRIPT_TEMPLATE)
         zf.writestr("DATA.md", data_md)
         zf.writestr(

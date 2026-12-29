@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1.0 },
     { url: `${SITE_URL}/roadmap/`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/library/`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/data/`, changeFrequency: "weekly", priority: 0.8 },
   ];
 

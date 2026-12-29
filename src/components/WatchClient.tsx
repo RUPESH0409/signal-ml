@@ -18,10 +18,12 @@ import {
   subtopicLabel,
 } from "@/lib/format";
 import { toggleBookmark, toggleMuteChannel, toggleWatched } from "@/lib/storage";
-import type { CatalogVideo, Course, Track } from "@/lib/types";
+import type { NotebookCell } from "@/lib/jupyter-parser";
+import type { CatalogVideo, Course, OpenBook, ResearchPaper, Track } from "@/lib/types";
 import { NotesEditor } from "./NotesEditor";
 import { useProfile } from "./ProfileProvider";
 import { ResumeTimestampBar } from "./ResumeTimestampBar";
+import { SplitWorkbenchLayout } from "./SplitWorkbenchLayout";
 import { ThumbnailImg } from "./ThumbnailImg";
 
 interface WatchClientProps {
@@ -30,6 +32,9 @@ interface WatchClientProps {
   course?: Course;
   prereqVideos: CatalogVideo[];
   nextUpVideos: CatalogVideo[];
+  starterNotebook: { title: string; cells: NotebookCell[] };
+  companionBooks: OpenBook[];
+  companionPapers: ResearchPaper[];
 }
 
 export function WatchClient({
@@ -38,6 +43,9 @@ export function WatchClient({
   course,
   prereqVideos,
   nextUpVideos,
+  starterNotebook,
+  companionBooks,
+  companionPapers,
 }: WatchClientProps) {
   const { profile, updateProfile } = useProfile();
   const [seekSec, setSeekSec] = useState(0);
@@ -75,6 +83,11 @@ export function WatchClient({
         )}
       </div>
 
+      <SplitWorkbenchLayout
+        videoId={video.video_id}
+        notebookTitle={starterNotebook.title}
+        starterCells={starterNotebook.cells}
+        leftContent={
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
         {/* Main distraction-free player + endorsements + notes */}
         <div className="lg:col-span-8 space-y-4">
@@ -240,6 +253,54 @@ export function WatchClient({
           </section>
 
           <NotesEditor videoId={video.video_id} />
+
+          {(companionBooks.length > 0 || companionPapers.length > 0) && (
+            <section
+              className="rounded-md border p-4 space-y-3"
+              style={{ backgroundColor: "var(--surface)", borderColor: "var(--border)" }}
+            >
+              <div className="flex items-center justify-between">
+                <h2 className="font-mono text-xs font-semibold uppercase tracking-wider">
+                  Companion Reading (Books &amp; Papers)
+                </h2>
+                <Link href="/library/" prefetch={false} className="font-mono text-[10px] hover:underline" style={{ color: "var(--fg-muted)" }}>
+                  Browse Library →
+                </Link>
+              </div>
+              <div className="space-y-2 text-xs">
+                {companionBooks.map((b) => (
+                  <a
+                    key={b.book_id}
+                    href={b.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block rounded border px-3 py-2 hover:opacity-90"
+                    style={{ borderColor: "var(--border)", backgroundColor: "var(--bg)" }}
+                  >
+                    <div className="font-medium">{b.title}</div>
+                    <div className="font-mono text-[10px]" style={{ color: "var(--fg-subtle)" }}>
+                      Book · {b.authors} · {b.license}
+                    </div>
+                  </a>
+                ))}
+                {companionPapers.map((p) => (
+                  <a
+                    key={p.paper_id}
+                    href={p.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block rounded border px-3 py-2 hover:opacity-90"
+                    style={{ borderColor: "var(--border)", backgroundColor: "var(--bg)" }}
+                  >
+                    <div className="font-medium">{p.title}</div>
+                    <div className="font-mono text-[10px]" style={{ color: "var(--fg-subtle)" }}>
+                      arXiv:{p.arxiv_id} · {p.year} · {p.authors}
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
         </div>
 
         {/* Right rail: Prerequisites & Graph-based Next-Up (zero engagement bait) */}
@@ -362,6 +423,8 @@ export function WatchClient({
           </section>
         </aside>
       </div>
+        }
+      />
     </div>
   );
 }

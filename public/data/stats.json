@@ -1,39 +1,39 @@
 {
-  "total_videos": 122,
-  "total_courses": 11,
+  "total_videos": 161,
+  "total_courses": 14,
   "total_tracks": 6,
   "total_subtopics": 67,
-  "total_mentions_analyzed": 3901,
-  "total_recommendations": 3779,
+  "total_mentions_analyzed": 4702,
+  "total_recommendations": 4580,
   "year_span_min": 2020,
   "year_span_max": 2026,
   "mode": "demo_seed",
-  "generated_at": "2026-12-29T17:53:51Z",
+  "generated_at": "2026-12-29T18:36:09Z",
   "videos_per_track": {
-    "supervised-unsupervised-ml": 21,
-    "ds-foundations": 26,
-    "reinforcement-learning": 15,
-    "llms-transformers": 27,
-    "deep-learning": 19,
-    "agentic-ai-systems": 14
+    "supervised-unsupervised-ml": 35,
+    "ds-foundations": 34,
+    "reinforcement-learning": 17,
+    "llms-transformers": 31,
+    "deep-learning": 24,
+    "agentic-ai-systems": 20
   },
   "videos_per_format": {
-    "conceptual_explainer": 45,
-    "university_lecture": 34,
-    "code_along": 27,
+    "conceptual_explainer": 61,
+    "university_lecture": 46,
+    "code_along": 36,
     "full_course": 4,
     "paper_breakdown": 6,
-    "talk": 6
+    "talk": 8
   },
   "videos_per_difficulty": {
-    "intermediate": 55,
-    "foundations": 49,
+    "intermediate": 75,
+    "foundations": 68,
     "research": 18
   },
   "sources_breakdown": {
-    "practitioner_list": 298,
-    "hacker_news": 1431,
-    "reddit": 1271,
+    "reddit": 1549,
+    "practitioner_list": 568,
+    "hacker_news": 1684,
     "course_registry": 901
   }
 }

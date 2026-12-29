@@ -18,17 +18,24 @@ import {
   subtopicLabel,
 } from "@/lib/format";
 import { toggleWatched } from "@/lib/storage";
+import type { NotebookCell } from "@/lib/jupyter-parser";
 import type { CatalogVideo, Course } from "@/lib/types";
 import { NotesEditor } from "./NotesEditor";
 import { useProfile } from "./ProfileProvider";
 import { ResumeTimestampBar } from "./ResumeTimestampBar";
+import { SplitWorkbenchLayout } from "./SplitWorkbenchLayout";
 
 interface CoursePlayerClientProps {
   course: Course;
   lectures: CatalogVideo[];
+  starterNotebooks: Record<string, { title: string; cells: NotebookCell[] }>;
 }
 
-export function CoursePlayerClient({ course, lectures }: CoursePlayerClientProps) {
+export function CoursePlayerClient({
+  course,
+  lectures,
+  starterNotebooks,
+}: CoursePlayerClientProps) {
   const { profile, updateProfile } = useProfile();
   const [activeIndex, setActiveIndex] = useState(0);
   const [seekSec, setSeekSec] = useState(0);
@@ -73,6 +80,11 @@ export function CoursePlayerClient({ course, lectures }: CoursePlayerClientProps
         </div>
       </div>
 
+      <SplitWorkbenchLayout
+        videoId={activeVideo.video_id}
+        notebookTitle={starterNotebooks[activeVideo.video_id]?.title ?? "SignalML Scratchpad"}
+        starterCells={starterNotebooks[activeVideo.video_id]?.cells ?? []}
+        leftContent={
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
         {/* Main Player */}
         <div className="lg:col-span-8 space-y-4">
@@ -314,6 +326,8 @@ export function CoursePlayerClient({ course, lectures }: CoursePlayerClientProps
           </div>
         </aside>
       </div>
+        }
+      />
     </div>
   );
 }

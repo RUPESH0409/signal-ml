@@ -191,12 +191,14 @@ export function DataPageClient({ stats, tracks, dataMarkdown }: DataPageClientPr
       </div>
 
       {/* Direct static JSON downloads */}
-      <section className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4 font-mono text-xs">
+      <section className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 font-mono text-xs">
         {[
           { file: "dataset-open.zip", label: "ToS-Safe Bundle (.zip)" },
           { file: "catalog.json", label: "catalog.json" },
           { file: "courses.json", label: "courses.json" },
           { file: "tracks.json", label: "tracks.json" },
+          { file: "books.json", label: "books.json (Open Books)" },
+          { file: "papers.json", label: "papers.json (arXiv Papers)" },
         ].map((item) => (
           <a
             key={item.file}

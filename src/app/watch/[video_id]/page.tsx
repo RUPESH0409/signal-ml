@@ -1,7 +1,15 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { WatchClient } from "@/components/WatchClient";
-import { getCatalog, getCourseById, getTracks, getVideoById } from "@/lib/data";
+import {
+  getBooks,
+  getCatalog,
+  getCourseById,
+  getPapers,
+  getStarterNotebook,
+  getTracks,
+  getVideoById,
+} from "@/lib/data";
 import { getNextUpVideos, getPrerequisiteVideos } from "@/lib/graph";
 
 export function generateStaticParams() {
@@ -37,6 +45,14 @@ export default async function WatchPage({
   const course = video.course_id ? getCourseById(video.course_id) : undefined;
   const prereqVideos = getPrerequisiteVideos(video, catalog, 4);
   const nextUpVideos = getNextUpVideos(video, catalog, 6);
+  const starterNotebook = getStarterNotebook(video.video_id);
+  const topicSet = new Set(video.subtopics);
+  const companionBooks = getBooks()
+    .filter((b) => b.track_id === video.track_id || b.subtopics.some((s) => topicSet.has(s)))
+    .slice(0, 3);
+  const companionPapers = getPapers()
+    .filter((p) => p.subtopics.some((s) => topicSet.has(s)))
+    .slice(0, 4);
 
   return (
     <WatchClient
@@ -45,6 +61,9 @@ export default async function WatchPage({
       course={course}
       prereqVideos={prereqVideos}
       nextUpVideos={nextUpVideos}
+      starterNotebook={starterNotebook}
+      companionBooks={companionBooks}
+      companionPapers={companionPapers}
     />
   );
 }

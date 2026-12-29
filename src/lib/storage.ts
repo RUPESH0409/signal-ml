@@ -12,6 +12,8 @@ export function createDefaultProfile(): UserProfile {
     bookmarks: [],
     mutedChannels: [],
     notes: {},
+    libraryRead: [],
+    libraryBookmarks: [],
     skillLevel: "all",
     showCreatorThumbnails: false,
     theme: "dark",
@@ -52,6 +54,12 @@ export function normalizeProfile(parsed: Partial<UserProfile>): UserProfile {
       ? Array.from(new Set(parsed.mutedChannels.filter((v): v is string => typeof v === "string")))
       : [],
     notes: parsed.notes && typeof parsed.notes === "object" ? parsed.notes : {},
+    libraryRead: Array.isArray(parsed.libraryRead)
+      ? Array.from(new Set(parsed.libraryRead.filter((v): v is string => typeof v === "string")))
+      : [],
+    libraryBookmarks: Array.isArray(parsed.libraryBookmarks)
+      ? Array.from(new Set(parsed.libraryBookmarks.filter((v): v is string => typeof v === "string")))
+      : [],
     skillLevel: validSkill,
     showCreatorThumbnails: Boolean(parsed.showCreatorThumbnails),
     theme: parsed.theme === "light" ? "light" : "dark",
@@ -179,6 +187,20 @@ export function saveVideoNote(profile: UserProfile, videoId: string, text: strin
   if (text.trim().length === 0) delete notes[videoId];
   else notes[videoId] = text;
   return saveProfile({ ...profile, notes });
+}
+
+export function toggleLibraryRead(profile: UserProfile, itemId: string): UserProfile {
+  const list = profile.libraryRead ?? [];
+  const exists = list.includes(itemId);
+  const libraryRead = exists ? list.filter((id) => id !== itemId) : [...list, itemId];
+  return saveProfile({ ...profile, libraryRead });
+}
+
+export function toggleLibraryBookmark(profile: UserProfile, itemId: string): UserProfile {
+  const list = profile.libraryBookmarks ?? [];
+  const exists = list.includes(itemId);
+  const libraryBookmarks = exists ? list.filter((id) => id !== itemId) : [...list, itemId];
+  return saveProfile({ ...profile, libraryBookmarks });
 }
 
 export function validateImportedProfileJson(raw: string): UserProfile {

@@ -1,0 +1,526 @@
+[
+  {
+    "book_id": "think-stats-2",
+    "title": "Think Stats (2nd Edition)",
+    "authors": "Allen B. Downey",
+    "year": 2014,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "statistics",
+      "probability",
+      "eda"
+    ],
+    "difficulty": "foundations",
+    "license": "Green Tea Press (CC BY-NC-SA)",
+    "url": "https://greenteapress.com/wp/think-stats-2e/",
+    "summary": "Hands-on probability and exploratory statistics taught directly in Python using real survey datasets rather than dry formulas."
+  },
+  {
+    "book_id": "think-bayes-2",
+    "title": "Think Bayes (2nd Edition)",
+    "authors": "Allen B. Downey",
+    "year": 2021,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "probability",
+      "statistical-inference"
+    ],
+    "difficulty": "intermediate",
+    "license": "Green Tea Press (CC BY-NC-SA)",
+    "url": "https://greenteapress.com/wp/think-bayes/",
+    "summary": "Grid-based Bayesian inference implemented cleanly in Python, covering priors, likelihoods, conjugate updates, and decision analysis."
+  },
+  {
+    "book_id": "mml-book",
+    "title": "Mathematics for Machine Learning",
+    "authors": "Deisenroth, Faisal & Ong",
+    "year": 2020,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "linear-algebra",
+      "calculus-for-ml",
+      "probability"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free PDF (Cambridge)",
+    "url": "https://mml-book.github.io/",
+    "summary": "Unified textbook covering linear algebra, analytic geometry, matrix decompositions, vector calculus, probability, and core ML derivations."
+  },
+  {
+    "book_id": "python-ds-handbook",
+    "title": "Python Data Science Handbook",
+    "authors": "Jake VanderPlas",
+    "year": 2022,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "python-numpy-pandas",
+      "data-visualization",
+      "eda"
+    ],
+    "difficulty": "foundations",
+    "license": "Free Online (MIT/CC)",
+    "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+    "summary": "Definitive practitioner guide to IPython, NumPy, Pandas, Matplotlib, and scikit-learn idioms with runnable Jupyter notebooks."
+  },
+  {
+    "book_id": "r4ds-2e",
+    "title": "R for Data Science (2nd Edition)",
+    "authors": "Wickham, Cetinkaya-Rundel & Grolemund",
+    "year": 2023,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "eda",
+      "data-visualization"
+    ],
+    "difficulty": "foundations",
+    "license": "Free Online (CC BY-NC-ND)",
+    "url": "https://r4ds.hadley.nz/",
+    "summary": "Tidyverse workflow for importing, tidying, transforming, visualizing, and communicating tabular data cleanly."
+  },
+  {
+    "book_id": "causality-mixtape",
+    "title": "Causal Inference: The Mixtape",
+    "authors": "Scott Cunningham",
+    "year": 2021,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "causal-inference",
+      "experimentation-ab-testing"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Online (Yale)",
+    "url": "https://mixtape.scunning.com/",
+    "summary": "Accessible applied econometrics guide covering DAGs, matching, instrumental variables, regression discontinuity, and diff-in-diff."
+  },
+  {
+    "book_id": "effect-book",
+    "title": "The Effect: An Introduction to Research Design and Causality",
+    "authors": "Nick Huntington-Klein",
+    "year": 2021,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "causal-inference",
+      "experimentation-ab-testing"
+    ],
+    "difficulty": "foundations",
+    "license": "Free Online",
+    "url": "https://theeffectbook.net/",
+    "summary": "Intuition-first introduction to causal identification, confounding, fixed effects, and research design with R and Python code."
+  },
+  {
+    "book_id": "seeing-theory",
+    "title": "Seeing Theory: A Visual Introduction to Probability and Statistics",
+    "authors": "Daniel Kunin et al. (Brown)",
+    "year": 2018,
+    "track_id": "ds-foundations",
+    "subtopics": [
+      "probability",
+      "statistics",
+      "statistical-inference"
+    ],
+    "difficulty": "foundations",
+    "license": "Open Interactive Web",
+    "url": "https://seeing-theory.brown.edu/",
+    "summary": "Interactive visual explanations for basic probability, compound events, distributions, frequentist inference, and regression."
+  },
+  {
+    "book_id": "islp",
+    "title": "An Introduction to Statistical Learning (Python)",
+    "authors": "James, Witten, Hastie, Tibshirani & Taylor",
+    "year": 2023,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "linear-regression",
+      "decision-trees",
+      "ensembles-boosting",
+      "svms",
+      "clustering-kmeans"
+    ],
+    "difficulty": "foundations",
+    "license": "Free PDF (Springer)",
+    "url": "https://www.statlearning.com/",
+    "summary": "The canonical approachable ML textbook updated with Python labs covering regression, resampling, trees, boosting, SVMs, and unsupervised learning."
+  },
+  {
+    "book_id": "esl",
+    "title": "The Elements of Statistical Learning (2nd Edition)",
+    "authors": "Hastie, Tibshirani & Friedman",
+    "year": 2009,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "bias-variance",
+      "ensembles-boosting",
+      "svms",
+      "dimensionality-reduction"
+    ],
+    "difficulty": "research",
+    "license": "Free PDF (Stanford)",
+    "url": "https://hastie.su.domains/ElemStatLearn/",
+    "summary": "Rigorous mathematical bible of statistical learning, covering regularization, additive trees, kernel methods, and high-dimensional inference."
+  },
+  {
+    "book_id": "pml-intro",
+    "title": "Probabilistic Machine Learning: An Introduction",
+    "authors": "Kevin P. Murphy",
+    "year": 2022,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "probability",
+      "logistic-regression",
+      "bias-variance",
+      "clustering-kmeans"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free PDF (MIT Press)",
+    "url": "https://probml.github.io/pml-book/book1.html",
+    "summary": "Modern encyclopedic probabilistic view of ML connecting Bayesian statistics, optimization, deep nets, and decision theory."
+  },
+  {
+    "book_id": "pml-adv",
+    "title": "Probabilistic Machine Learning: Advanced Topics",
+    "authors": "Kevin P. Murphy",
+    "year": 2023,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "dbscan-gmm",
+      "causal-inference",
+      "diffusion-models"
+    ],
+    "difficulty": "research",
+    "license": "Free PDF (MIT Press)",
+    "url": "https://probml.github.io/pml-book/book2.html",
+    "summary": "Graduate-level sequel covering generative models, latent variables, variational inference, causality, and modern Bayesian deep learning."
+  },
+  {
+    "book_id": "interpretable-ml",
+    "title": "Interpretable Machine Learning",
+    "authors": "Christoph Molnar",
+    "year": 2024,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "evaluation-metrics",
+      "feature-engineering"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Online",
+    "url": "https://christophm.github.io/interpretable-ml-book/",
+    "summary": "Practical handbook for debugging black-box models via permutation importance, PDPs, ICE plots, LIME, and SHAP values."
+  },
+  {
+    "book_id": "understanding-ml",
+    "title": "Understanding Machine Learning: From Theory to Algorithms",
+    "authors": "Shalev-Shwartz & Ben-David",
+    "year": 2014,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "bias-variance",
+      "svms",
+      "linear-regression"
+    ],
+    "difficulty": "research",
+    "license": "Free PDF (Cambridge)",
+    "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/",
+    "summary": "Foundational statistical learning theory covering PAC learnability, VC dimension, Rademacher complexity, boosting, and convex optimization."
+  },
+  {
+    "book_id": "goodfellow-dl",
+    "title": "Deep Learning",
+    "authors": "Goodfellow, Bengio & Courville",
+    "year": 2016,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "backpropagation",
+      "optimization-sgd-adamw",
+      "cnns",
+      "rnns-lstms",
+      "regularization"
+    ],
+    "difficulty": "research",
+    "license": "Free Online (MIT Press)",
+    "url": "https://www.deeplearningbook.org/",
+    "summary": "Classic theoretical textbook covering deep feedforward networks, optimization, convnets, sequence modeling, and generative methods."
+  },
+  {
+    "book_id": "d2l",
+    "title": "Dive into Deep Learning (d2l.ai)",
+    "authors": "Zhang, Lipton, Li & Smola",
+    "year": 2023,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "pytorch-from-scratch",
+      "jax-from-scratch",
+      "cnns",
+      "rnns-lstms",
+      "attention-mechanism"
+    ],
+    "difficulty": "intermediate",
+    "license": "Open Interactive (Apache-2.0)",
+    "url": "https://d2l.ai/",
+    "summary": "Executable textbook with runnable PyTorch, JAX, and TensorFlow code adopted at 500+ universities worldwide."
+  },
+  {
+    "book_id": "udl-prince",
+    "title": "Understanding Deep Learning",
+    "authors": "Simon J. D. Prince",
+    "year": 2023,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "backpropagation",
+      "normalization-layers",
+      "diffusion-models",
+      "transformer-architecture"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free PDF (MIT Press)",
+    "url": "https://udlbook.github.io/udlbook/",
+    "summary": "Crisply illustrated modern textbook covering double descent, transformers, diffusion models, graph networks, and RL with companion Colab notebooks."
+  },
+  {
+    "book_id": "nn-and-dl",
+    "title": "Neural Networks and Deep Learning",
+    "authors": "Michael Nielsen",
+    "year": 2015,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "backpropagation",
+      "cnns",
+      "regularization"
+    ],
+    "difficulty": "foundations",
+    "license": "Free Online (CC BY-NC)",
+    "url": "http://neuralnetworksanddeeplearning.com/",
+    "summary": "Crystal-clear first-principles introduction deriving backpropagation, cross-entropy, and digit recognition with clean Python code."
+  },
+  {
+    "book_id": "deep-learning-foundations",
+    "title": "The Little Book of Deep Learning",
+    "authors": "François Fleuret",
+    "year": 2023,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "backpropagation",
+      "cnns",
+      "transformer-architecture"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free PDF",
+    "url": "https://fleuret.org/francois/lbdl.html",
+    "summary": "Dense, beautifully typeset pocket monograph distilling modern neural architectures, normalization, attention, and generative models."
+  },
+  {
+    "book_id": "sutton-barto",
+    "title": "Reinforcement Learning: An Introduction (2nd Ed.)",
+    "authors": "Richard S. Sutton & Andrew G. Barto",
+    "year": 2018,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "mdps",
+      "dynamic-programming",
+      "monte-carlo",
+      "td-learning",
+      "q-learning",
+      "policy-gradients"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free PDF (MIT Press)",
+    "url": "http://incompleteideas.net/book/the-book-2nd.html",
+    "summary": "The foundational textbook of reinforcement learning spanning tabular bandits, Bellman backups, TD learning, eligibility traces, and policy gradients."
+  },
+  {
+    "book_id": "spinning-up",
+    "title": "Spinning Up in Deep RL",
+    "authors": "OpenAI Education",
+    "year": 2018,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "policy-gradients",
+      "actor-critic",
+      "ppo",
+      "dqn"
+    ],
+    "difficulty": "intermediate",
+    "license": "Open Source (MIT)",
+    "url": "https://spinningup.openai.com/",
+    "summary": "Concise practitioner guide to core Deep RL theory paired with minimal PyTorch implementations of VPG, TRPO, PPO, DDPG, TD3, and SAC."
+  },
+  {
+    "book_id": "rlhf-book",
+    "title": "RLHF Book (Post-Training & Alignment)",
+    "authors": "Nathan Lambert",
+    "year": 2025,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "rlhf-grpo",
+      "ppo",
+      "dpo",
+      "sft"
+    ],
+    "difficulty": "research",
+    "license": "Open Source Web/PDF",
+    "url": "https://rlhfbook.com/",
+    "summary": "Comprehensive modern reference covering preference datasets, reward modeling, PPO/GRPO policy optimization, DPO, and reasoning post-training."
+  },
+  {
+    "book_id": "slp3",
+    "title": "Speech and Language Processing (3rd Ed. Draft)",
+    "authors": "Daniel Jurafsky & James H. Martin",
+    "year": 2025,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "tokenization",
+      "transformer-architecture",
+      "attention-mechanism",
+      "pretraining"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Draft PDF (Stanford)",
+    "url": "https://web.stanford.edu/~jurafsky/slp3/",
+    "summary": "Gold-standard NLP textbook continuously updated with transformers, large language models, instruction tuning, and alignment."
+  },
+  {
+    "book_id": "hf-llm-course",
+    "title": "Hugging Face LLM Course",
+    "authors": "Hugging Face Team",
+    "year": 2025,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "transformer-architecture",
+      "tokenization",
+      "sft",
+      "lora-qlora",
+      "llm-evaluation"
+    ],
+    "difficulty": "foundations",
+    "license": "Open Source (Apache-2.0)",
+    "url": "https://huggingface.co/learn/llm-course",
+    "summary": "Hands-on curriculum teaching transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and evaluation with runnable notebooks."
+  },
+  {
+    "book_id": "nlp-with-transformers-hf",
+    "title": "Hugging Face NLP Course",
+    "authors": "Hugging Face Team",
+    "year": 2022,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "tokenization",
+      "transformer-architecture",
+      "sft"
+    ],
+    "difficulty": "foundations",
+    "license": "Open Source (Apache-2.0)",
+    "url": "https://huggingface.co/learn/nlp-course",
+    "summary": "Practical guide to fine-tuning, sharing, and deploying open-weight transformer models for classification, NER, QA, and translation."
+  },
+  {
+    "book_id": "karpathy-nn-guide",
+    "title": "A Recipe for Training Neural Networks",
+    "authors": "Andrej Karpathy",
+    "year": 2019,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "pretraining",
+      "regularization",
+      "optimization-sgd-adamw"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Web Essay",
+    "url": "https://karpathy.github.io/neuralnets/",
+    "summary": "Battle-tested engineering checklist for training deep nets: inspect data, overfit one batch, verify init loss, regularize, and tune carefully."
+  },
+  {
+    "book_id": "made-with-ml",
+    "title": "Made With ML (MLOps Production Course)",
+    "authors": "Goku Mohandas",
+    "year": 2024,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "mlops-deployment",
+      "evaluation-metrics",
+      "distributed-training"
+    ],
+    "difficulty": "intermediate",
+    "license": "Open Source (Apache-2.0)",
+    "url": "https://madewithml.com/",
+    "summary": "End-to-end production ML engineering guide covering design, distributed training, experiment tracking, testing, CI/CD, and serving."
+  },
+  {
+    "book_id": "fsdl",
+    "title": "Full Stack Deep Learning",
+    "authors": "Josh Tobin, Sergey Karayev & Pieter Abbeel",
+    "year": 2022,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "mlops-deployment",
+      "llm-observability",
+      "agent-evals"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Online",
+    "url": "https://fullstackdeeplearning.com/",
+    "summary": "Practical course book on data management, testing, deployment, monitoring, and LLM app engineering beyond Jupyter prototypes."
+  },
+  {
+    "book_id": "chip-huyen-ml-systems",
+    "title": "ML Systems Design & Interviews",
+    "authors": "Chip Huyen",
+    "year": 2021,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "mlops-deployment",
+      "evaluation-metrics",
+      "feature-engineering"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Online",
+    "url": "https://huyenchip.com/ml-interviews-book/",
+    "summary": "Pragmatic guide to framing real ML systems problems, offline/online metrics, data drift, latency budgets, and deployment architecture."
+  },
+  {
+    "book_id": "google-ml-rules",
+    "title": "Rules of Machine Learning",
+    "authors": "Martin Zinkevich (Google)",
+    "year": 2018,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "mlops-deployment",
+      "feature-engineering",
+      "evaluation-metrics"
+    ],
+    "difficulty": "foundations",
+    "license": "Free Web Guide",
+    "url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+    "summary": "43 timeless engineering rules from Google production teams emphasizing simple baselines, feature hygiene, and monitoring before model complexity."
+  },
+  {
+    "book_id": "anthropic-effective-agents",
+    "title": "Building Effective Agents",
+    "authors": "Anthropic Engineering",
+    "year": 2024,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "react-planning-loops",
+      "multi-agent-orchestration",
+      "tool-use-function-calling"
+    ],
+    "difficulty": "intermediate",
+    "license": "Free Engineering Guide",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "summary": "Concise blueprint favoring composable workflows—chaining, routing, parallelization, evaluator-optimizer—before autonomous multi-step agents."
+  },
+  {
+    "book_id": "anthropic-prompt-eng",
+    "title": "Prompt Engineering & Structured Tool Design Guide",
+    "authors": "Anthropic Documentation",
+    "year": 2025,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "tool-use-function-calling",
+      "guardrails",
+      "agent-evals"
+    ],
+    "difficulty": "foundations",
+    "license": "Free Online Docs",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+    "summary": "Practical reference on explicit instructions, structured XML/JSON schemas, few-shot grounding, and systematic evaluation habits."
+  }
+]

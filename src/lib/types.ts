@@ -100,12 +100,41 @@ export interface WatchedEntry {
   updatedAt: string;
 }
 
+export interface OpenBook {
+  book_id: string;
+  title: string;
+  authors: string;
+  year: number;
+  track_id: TrackId;
+  subtopics: string[];
+  difficulty: DifficultyLevel;
+  license: string;
+  url: string;
+  summary: string;
+}
+
+export interface ResearchPaper {
+  paper_id: string;
+  arxiv_id: string;
+  title: string;
+  authors: string;
+  year: number;
+  track_id: TrackId;
+  subtopics: string[];
+  difficulty: DifficultyLevel;
+  url: string;
+  pdf_url: string;
+  summary: string;
+}
+
 export interface UserProfile {
   version: 1;
   watched: Record<string, WatchedEntry>;
   bookmarks: string[];
   mutedChannels: string[];
   notes: Record<string, string>;
+  libraryRead?: string[];
+  libraryBookmarks?: string[];
   skillLevel: DifficultyLevel | "all";
   showCreatorThumbnails: boolean;
   theme: "dark" | "light";

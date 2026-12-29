@@ -1,0 +1,772 @@
+[
+  {
+    "paper_id": "arxiv-1603.02754",
+    "arxiv_id": "1603.02754",
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "authors": "Tianqi Chen, Carlos Guestrin",
+    "year": 2016,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "ensembles-boosting",
+      "regularization"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1603.02754",
+    "pdf_url": "https://arxiv.org/pdf/1603.02754",
+    "summary": "Introduces regularized gradient tree boosting with second-order Taylor objectives, sparsity-aware split finding, and cache-aware column blocks."
+  },
+  {
+    "paper_id": "arxiv-1802.03426",
+    "arxiv_id": "1802.03426",
+    "title": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+    "authors": "Leland McInnes, John Healy, James Melville",
+    "year": 2018,
+    "track_id": "supervised-unsupervised-ml",
+    "subtopics": [
+      "dimensionality-reduction"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1802.03426",
+    "pdf_url": "https://arxiv.org/pdf/1802.03426",
+    "summary": "Formulates Uniform Manifold Approximation and Projection (UMAP) via fuzzy simplicial sets and cross-entropy graph layout optimization."
+  },
+  {
+    "paper_id": "arxiv-1207.0580",
+    "arxiv_id": "1207.0580",
+    "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+    "authors": "Geoffrey E. Hinton, Nitish Srivastava, Alex Krizhevsky, Ilya Sutskever, et al.",
+    "year": 2012,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "regularization"
+    ],
+    "difficulty": "foundations",
+    "url": "https://arxiv.org/abs/1207.0580",
+    "pdf_url": "https://arxiv.org/pdf/1207.0580",
+    "summary": "Introduces random hidden-unit dropout during training to prevent feature co-adaptation and approximate bagging across neural subnetworks."
+  },
+  {
+    "paper_id": "arxiv-1412.6980",
+    "arxiv_id": "1412.6980",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": "Diederik P. Kingma, Jimmy Ba",
+    "year": 2014,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "optimization-sgd-adamw"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1412.6980",
+    "pdf_url": "https://arxiv.org/pdf/1412.6980",
+    "summary": "Proposes Adam, combining bias-corrected first and second gradient moment estimates for robust adaptive stochastic optimization."
+  },
+  {
+    "paper_id": "arxiv-1711.05101",
+    "arxiv_id": "1711.05101",
+    "title": "Decoupled Weight Decay Regularization",
+    "authors": "Ilya Loshchilov, Frank Hutter",
+    "year": 2017,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "optimization-sgd-adamw",
+      "regularization"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1711.05101",
+    "pdf_url": "https://arxiv.org/pdf/1711.05101",
+    "summary": "Shows L2 regularization differs from weight decay inside adaptive optimizers and introduces AdamW for cleaner generalization."
+  },
+  {
+    "paper_id": "arxiv-1502.03167",
+    "arxiv_id": "1502.03167",
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "authors": "Sergey Ioffe, Christian Szegedy",
+    "year": 2015,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "normalization-layers"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1502.03167",
+    "pdf_url": "https://arxiv.org/pdf/1502.03167",
+    "summary": "Stabilizes deep network training by normalizing mini-batch layer activations with learnable scale and shift parameters."
+  },
+  {
+    "paper_id": "arxiv-1512.03385",
+    "arxiv_id": "1512.03385",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun",
+    "year": 2015,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "cnns"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1512.03385",
+    "pdf_url": "https://arxiv.org/pdf/1512.03385",
+    "summary": "Introduces identity skip connections enabling optimization of ultra-deep networks (ResNets) without degradation."
+  },
+  {
+    "paper_id": "arxiv-1609.02907",
+    "arxiv_id": "1609.02907",
+    "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+    "authors": "Thomas N. Kipf, Max Welling",
+    "year": 2016,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "graph-neural-networks"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1609.02907",
+    "pdf_url": "https://arxiv.org/pdf/1609.02907",
+    "summary": "Derives spectral-motivated Graph Convolutional Networks (GCN) aggregating normalized 1-hop neighborhood features for graph tasks."
+  },
+  {
+    "paper_id": "arxiv-1710.10903",
+    "arxiv_id": "1710.10903",
+    "title": "Graph Attention Networks",
+    "authors": "Petar Veličković, Guillem Cucurull, Arantxa Casanova, Adriana Romero, et al.",
+    "year": 2017,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "graph-neural-networks",
+      "attention-mechanism"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1710.10903",
+    "pdf_url": "https://arxiv.org/pdf/1710.10903",
+    "summary": "Applies masked self-attention over graph neighbors (GAT), learning anisotropic node importance weights without eigendecompositions."
+  },
+  {
+    "paper_id": "arxiv-2006.11239",
+    "arxiv_id": "2006.11239",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "authors": "Jonathan Ho, Ajay Jain, Pieter Abbeel",
+    "year": 2020,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "diffusion-models"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2006.11239",
+    "pdf_url": "https://arxiv.org/pdf/2006.11239",
+    "summary": "Establishes Denoising Diffusion Probabilistic Models (DDPM), linking score matching and noise prediction to high-fidelity generation."
+  },
+  {
+    "paper_id": "arxiv-2112.10752",
+    "arxiv_id": "2112.10752",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "authors": "Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, et al.",
+    "year": 2021,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "diffusion-models",
+      "representation-learning"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2112.10752",
+    "pdf_url": "https://arxiv.org/pdf/2112.10752",
+    "summary": "Moves diffusion into compressed autoencoder latent space with cross-attention conditioning, powering Stable Diffusion."
+  },
+  {
+    "paper_id": "arxiv-2002.05709",
+    "arxiv_id": "2002.05709",
+    "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "authors": "Ting Chen, Simon Kornblith, Mohammad Norouzi, Geoffrey Hinton",
+    "year": 2020,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "representation-learning"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2002.05709",
+    "pdf_url": "https://arxiv.org/pdf/2002.05709",
+    "summary": "Introduces SimCLR contrastive visual representation learning via strong augmentations, nonlinear projection heads, and InfoNCE loss."
+  },
+  {
+    "paper_id": "arxiv-1807.03748",
+    "arxiv_id": "1807.03748",
+    "title": "Representation Learning with Contrastive Predictive Coding",
+    "authors": "Aaron van den Oord, Yazhe Li, Oriol Vinyals",
+    "year": 2018,
+    "track_id": "deep-learning",
+    "subtopics": [
+      "representation-learning"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1807.03748",
+    "pdf_url": "https://arxiv.org/pdf/1807.03748",
+    "summary": "Formalizes Contrastive Predictive Coding (CPC) maximizing mutual information across future latent sequence steps."
+  },
+  {
+    "paper_id": "arxiv-1312.5602",
+    "arxiv_id": "1312.5602",
+    "title": "Playing Atari with Deep Reinforcement Learning",
+    "authors": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, et al.",
+    "year": 2013,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "dqn",
+      "q-learning"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1312.5602",
+    "pdf_url": "https://arxiv.org/pdf/1312.5602",
+    "summary": "Combines convolutional Q-function approximators with experience replay to learn Atari control directly from raw pixel frames."
+  },
+  {
+    "paper_id": "arxiv-1506.02438",
+    "arxiv_id": "1506.02438",
+    "title": "High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+    "authors": "John Schulman, Philipp Moritz, Sergey Levine, Michael Jordan, et al.",
+    "year": 2015,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "actor-critic",
+      "policy-gradients"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1506.02438",
+    "pdf_url": "https://arxiv.org/pdf/1506.02438",
+    "summary": "Introduces Generalized Advantage Estimation (GAE) balancing bias and variance in policy-gradient value baselines."
+  },
+  {
+    "paper_id": "arxiv-1509.02971",
+    "arxiv_id": "1509.02971",
+    "title": "Continuous control with deep reinforcement learning",
+    "authors": "Timothy P. Lillicrap, Jonathan J. Hunt, Alexander Pritzel, Nicolas Heess, et al.",
+    "year": 2015,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "actor-critic",
+      "policy-gradients"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1509.02971",
+    "pdf_url": "https://arxiv.org/pdf/1509.02971",
+    "summary": "Extends deep Q-learning to continuous action spaces via deterministic policy gradients (DDPG) and soft target updates."
+  },
+  {
+    "paper_id": "arxiv-1602.01783",
+    "arxiv_id": "1602.01783",
+    "title": "Asynchronous Methods for Deep Reinforcement Learning",
+    "authors": "Volodymyr Mnih, Adrià Puigdomènech Badia, Mehdi Mirza, Alex Graves, et al.",
+    "year": 2016,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "actor-critic"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1602.01783",
+    "pdf_url": "https://arxiv.org/pdf/1602.01783",
+    "summary": "Proposes Asynchronous Advantage Actor-Critic (A3C), decorrelating online RL updates via parallel worker environments."
+  },
+  {
+    "paper_id": "arxiv-1707.06347",
+    "arxiv_id": "1707.06347",
+    "title": "Proximal Policy Optimization Algorithms",
+    "authors": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, et al.",
+    "year": 2017,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "ppo",
+      "policy-gradients"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1707.06347",
+    "pdf_url": "https://arxiv.org/pdf/1707.06347",
+    "summary": "Introduces Proximal Policy Optimization (PPO) using a clipped surrogate ratio to keep policy updates stable with simple SGD."
+  },
+  {
+    "paper_id": "arxiv-1801.01290",
+    "arxiv_id": "1801.01290",
+    "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+    "authors": "Tuomas Haarnoja, Aurick Zhou, Pieter Abbeel, Sergey Levine",
+    "year": 2018,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "actor-critic"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1801.01290",
+    "pdf_url": "https://arxiv.org/pdf/1801.01290",
+    "summary": "Develops Soft Actor-Critic (SAC), an off-policy maximum-entropy RL algorithm delivering strong sample efficiency in continuous control."
+  },
+  {
+    "paper_id": "arxiv-1911.08265",
+    "arxiv_id": "1911.08265",
+    "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+    "authors": "Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert, Karen Simonyan, et al.",
+    "year": 2019,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "model-based-rl",
+      "multi-agent-rl"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1911.08265",
+    "pdf_url": "https://arxiv.org/pdf/1911.08265",
+    "summary": "Demonstrates planning with a learned latent dynamics model (MuZero) achieving mastery across Go, chess, shogi, and Atari without known rules."
+  },
+  {
+    "paper_id": "arxiv-2203.02155",
+    "arxiv_id": "2203.02155",
+    "title": "Training language models to follow instructions with human feedback",
+    "authors": "Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, et al.",
+    "year": 2022,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "rlhf-grpo",
+      "sft",
+      "ppo"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "pdf_url": "https://arxiv.org/pdf/2203.02155",
+    "summary": "Establishes the InstructGPT three-stage alignment recipe: supervised fine-tuning, pairwise reward modeling, and KL-penalized PPO (RLHF)."
+  },
+  {
+    "paper_id": "arxiv-2402.03300",
+    "arxiv_id": "2402.03300",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "authors": "Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, et al.",
+    "year": 2024,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "rlhf-grpo",
+      "ppo"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2402.03300",
+    "pdf_url": "https://arxiv.org/pdf/2402.03300",
+    "summary": "Introduces Group Relative Policy Optimization (GRPO) in DeepSeekMath, replacing the critic model with group-normalized verifiable rewards."
+  },
+  {
+    "paper_id": "arxiv-2501.12948",
+    "arxiv_id": "2501.12948",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "authors": " DeepSeek-AI, Daya Guo, Dejian Yang, Haowei Zhang, et al.",
+    "year": 2025,
+    "track_id": "reinforcement-learning",
+    "subtopics": [
+      "rlhf-grpo",
+      "llm-evaluation"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2501.12948",
+    "pdf_url": "https://arxiv.org/pdf/2501.12948",
+    "summary": "Shows large-scale RL with verifiable outcomes (DeepSeek-R1) incentivizes emergent chain-of-thought reasoning, self-verification, and reflection."
+  },
+  {
+    "paper_id": "arxiv-1706.03762",
+    "arxiv_id": "1706.03762",
+    "title": "Attention Is All You Need",
+    "authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, et al.",
+    "year": 2017,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "attention-mechanism",
+      "transformer-architecture"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1706.03762",
+    "pdf_url": "https://arxiv.org/pdf/1706.03762",
+    "summary": "Replaces recurrence and convolutions entirely with scaled dot-product multi-head self-attention, launching modern LLM architecture."
+  },
+  {
+    "paper_id": "arxiv-1810.04805",
+    "arxiv_id": "1810.04805",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova",
+    "year": 2018,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "transformer-architecture",
+      "pretraining"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/1810.04805",
+    "pdf_url": "https://arxiv.org/pdf/1810.04805",
+    "summary": "Demonstrates deep bidirectional masked-language-model pretraining (BERT) for strong transfer across understanding benchmarks."
+  },
+  {
+    "paper_id": "arxiv-2001.08361",
+    "arxiv_id": "2001.08361",
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, et al.",
+    "year": 2020,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "scaling-laws",
+      "pretraining"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2001.08361",
+    "pdf_url": "https://arxiv.org/pdf/2001.08361",
+    "summary": "Establishes power-law relationships between cross-entropy loss, parameter count, dataset size, and training compute."
+  },
+  {
+    "paper_id": "arxiv-2005.14165",
+    "arxiv_id": "2005.14165",
+    "title": "Language Models are Few-Shot Learners",
+    "authors": "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, et al.",
+    "year": 2020,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "pretraining",
+      "scaling-laws"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "pdf_url": "https://arxiv.org/pdf/2005.14165",
+    "summary": "Demonstrates that scaling autoregressive Transformers (GPT-3, 175B) unlocks strong in-context few-shot learning without gradient updates."
+  },
+  {
+    "paper_id": "arxiv-2203.15556",
+    "arxiv_id": "2203.15556",
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, et al.",
+    "year": 2022,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "scaling-laws",
+      "pretraining"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2203.15556",
+    "pdf_url": "https://arxiv.org/pdf/2203.15556",
+    "summary": "Corrects earlier scaling assumptions with Chinchilla compute-optimal frontiers (~20 training tokens per parameter)."
+  },
+  {
+    "paper_id": "arxiv-2106.09685",
+    "arxiv_id": "2106.09685",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": "Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, et al.",
+    "year": 2021,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "lora-qlora",
+      "sft"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2106.09685",
+    "pdf_url": "https://arxiv.org/pdf/2106.09685",
+    "summary": "Freezes pretrained weights and injects trainable low-rank adapter matrices (LoRA), cutting fine-tuning memory by orders of magnitude."
+  },
+  {
+    "paper_id": "arxiv-2305.14314",
+    "arxiv_id": "2305.14314",
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "authors": "Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer",
+    "year": 2023,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "lora-qlora",
+      "quantization",
+      "sft"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2305.14314",
+    "pdf_url": "https://arxiv.org/pdf/2305.14314",
+    "summary": "Combines 4-bit NormalFloat quantization, double quantization, and paged optimizers (QLoRA) to fine-tune 65B models on a single 48GB GPU."
+  },
+  {
+    "paper_id": "arxiv-2305.18290",
+    "arxiv_id": "2305.18290",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "authors": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, et al.",
+    "year": 2023,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "dpo",
+      "sft",
+      "rlhf-grpo"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2305.18290",
+    "pdf_url": "https://arxiv.org/pdf/2305.18290",
+    "summary": "Reparameterizes KL-constrained RLHF into a closed-form binary preference loss (DPO), removing separate reward and PPO critic models."
+  },
+  {
+    "paper_id": "arxiv-2205.14135",
+    "arxiv_id": "2205.14135",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "authors": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, et al.",
+    "year": 2022,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "attention-mechanism",
+      "inference-optimization"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2205.14135",
+    "pdf_url": "https://arxiv.org/pdf/2205.14135",
+    "summary": "Introduces IO-aware tiled GPU attention with online softmax (FlashAttention), avoiding HBM materialization of N×N attention matrices."
+  },
+  {
+    "paper_id": "arxiv-2307.08691",
+    "arxiv_id": "2307.08691",
+    "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+    "authors": "Tri Dao",
+    "year": 2023,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "attention-mechanism",
+      "inference-optimization"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2307.08691",
+    "pdf_url": "https://arxiv.org/pdf/2307.08691",
+    "summary": "Improves FlashAttention parallelism across sequence length and warp work partitioning to approach hardware GEMM utilization."
+  },
+  {
+    "paper_id": "arxiv-2309.06180",
+    "arxiv_id": "2309.06180",
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, et al.",
+    "year": 2023,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "kv-caching",
+      "inference-optimization"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2309.06180",
+    "pdf_url": "https://arxiv.org/pdf/2309.06180",
+    "summary": "Adapts OS virtual-memory paging (PagedAttention) inside vLLM to eliminate KV-cache fragmentation and multiply serving throughput."
+  },
+  {
+    "paper_id": "arxiv-2302.13971",
+    "arxiv_id": "2302.13971",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "authors": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, et al.",
+    "year": 2023,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "transformer-architecture",
+      "pretraining"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2302.13971",
+    "pdf_url": "https://arxiv.org/pdf/2302.13971",
+    "summary": "Introduces the open LLaMA family combining RMSNorm, SwiGLU, RoPE, and extended training beyond Chinchilla optimality."
+  },
+  {
+    "paper_id": "arxiv-2210.17323",
+    "arxiv_id": "2210.17323",
+    "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+    "authors": "Elias Frantar, Saleh Ashkboos, Torsten Hoefler, Dan Alistarh",
+    "year": 2022,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "quantization",
+      "inference-optimization"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2210.17323",
+    "pdf_url": "https://arxiv.org/pdf/2210.17323",
+    "summary": "Applies approximate second-order Hessian updates (GPTQ) to compress massive LLMs down to 3–4 bits with minimal perplexity loss."
+  },
+  {
+    "paper_id": "arxiv-2306.00978",
+    "arxiv_id": "2306.00978",
+    "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+    "authors": "Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, et al.",
+    "year": 2023,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "quantization",
+      "inference-optimization"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2306.00978",
+    "pdf_url": "https://arxiv.org/pdf/2306.00978",
+    "summary": "Protects the ~1% salient weights identified via activation magnitudes (AWQ) for hardware-friendly INT4 quantization."
+  },
+  {
+    "paper_id": "arxiv-2211.17192",
+    "arxiv_id": "2211.17192",
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "authors": "Yaniv Leviathan, Matan Kalman, Yossi Matias",
+    "year": 2022,
+    "track_id": "llms-transformers",
+    "subtopics": [
+      "inference-optimization",
+      "kv-caching"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2211.17192",
+    "pdf_url": "https://arxiv.org/pdf/2211.17192",
+    "summary": "Speeds up exact autoregressive decoding using a small draft model verified in parallel by the target LLM via rejection sampling."
+  },
+  {
+    "paper_id": "arxiv-2005.11401",
+    "arxiv_id": "2005.11401",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": "Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, et al.",
+    "year": 2020,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "rag-retrieval"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "pdf_url": "https://arxiv.org/pdf/2005.11401",
+    "summary": "Formalizes Retrieval-Augmented Generation (RAG), coupling parametric seq2seq generators with dense nonparametric Wikipedia indices."
+  },
+  {
+    "paper_id": "arxiv-2210.03629",
+    "arxiv_id": "2210.03629",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "authors": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, et al.",
+    "year": 2022,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "react-planning-loops",
+      "tool-use-function-calling"
+    ],
+    "difficulty": "intermediate",
+    "url": "https://arxiv.org/abs/2210.03629",
+    "pdf_url": "https://arxiv.org/pdf/2210.03629",
+    "summary": "Interleaves reasoning traces and grounded environment actions (ReAct), reducing error propagation and hallucination in multi-step tasks."
+  },
+  {
+    "paper_id": "arxiv-2302.04761",
+    "arxiv_id": "2302.04761",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "authors": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "tool-use-function-calling"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2302.04761",
+    "pdf_url": "https://arxiv.org/pdf/2302.04761",
+    "summary": "Trains LLMs in a self-supervised loop (Toolformer) to decide when, which, and how to invoke external APIs like calculators and search."
+  },
+  {
+    "paper_id": "arxiv-2303.11366",
+    "arxiv_id": "2303.11366",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "authors": "Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "react-planning-loops",
+      "memory-architectures"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "pdf_url": "https://arxiv.org/pdf/2303.11366",
+    "summary": "Stores linguistic self-critique feedback in episodic memory (Reflexion) to improve agent trajectories across trials without weight updates."
+  },
+  {
+    "paper_id": "arxiv-2304.03442",
+    "arxiv_id": "2304.03442",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "authors": "Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, Meredith Ringel Morris, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "memory-architectures",
+      "multi-agent-orchestration"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "pdf_url": "https://arxiv.org/pdf/2304.03442",
+    "summary": "Combines memory streams, reflection trees, and hierarchical planning to simulate coherent multi-agent social behaviors."
+  },
+  {
+    "paper_id": "arxiv-2310.08560",
+    "arxiv_id": "2310.08560",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "authors": "Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "memory-architectures"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2310.08560",
+    "pdf_url": "https://arxiv.org/pdf/2310.08560",
+    "summary": "Adapts OS virtual-memory paging (MemGPT) so LLMs actively page facts between limited context windows and external archival storage."
+  },
+  {
+    "paper_id": "arxiv-2305.10601",
+    "arxiv_id": "2305.10601",
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "authors": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "react-planning-loops"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2305.10601",
+    "pdf_url": "https://arxiv.org/pdf/2305.10601",
+    "summary": "Generalizes chain-of-thought into deliberate BFS/DFS lookahead tree search with self-evaluated intermediate states."
+  },
+  {
+    "paper_id": "arxiv-2308.08155",
+    "arxiv_id": "2308.08155",
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "authors": "Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "multi-agent-orchestration"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2308.08155",
+    "pdf_url": "https://arxiv.org/pdf/2308.08155",
+    "summary": "Introduces conversable multi-agent orchestration (AutoGen) coordinating LLMs, humans, and code-execution tools via customizable patterns."
+  },
+  {
+    "paper_id": "arxiv-2304.09842",
+    "arxiv_id": "2304.09842",
+    "title": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+    "authors": "Pan Lu, Baolin Peng, Hao Cheng, Michel Galley, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "tool-use-function-calling",
+      "react-planning-loops"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2304.09842",
+    "pdf_url": "https://arxiv.org/pdf/2304.09842",
+    "summary": "Demonstrates plug-and-play compositional tool planning (Chameleon) coordinating vision, search, and Python modules."
+  },
+  {
+    "paper_id": "arxiv-1910.02054",
+    "arxiv_id": "1910.02054",
+    "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+    "authors": "Samyam Rajbhandari, Jeff Rasley, Olatunji Ruwase, Yuxiong He",
+    "year": 2019,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "distributed-training"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/1910.02054",
+    "pdf_url": "https://arxiv.org/pdf/1910.02054",
+    "summary": "Introduces ZeRO optimizer, gradient, and parameter sharding to eliminate redundant memory across data-parallel GPUs."
+  },
+  {
+    "paper_id": "arxiv-2304.11277",
+    "arxiv_id": "2304.11277",
+    "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+    "authors": "Yanli Zhao, Andrew Gu, Rohan Varma, Liang Luo, et al.",
+    "year": 2023,
+    "track_id": "agentic-ai-systems",
+    "subtopics": [
+      "distributed-training",
+      "mlops-deployment"
+    ],
+    "difficulty": "research",
+    "url": "https://arxiv.org/abs/2304.11277",
+    "pdf_url": "https://arxiv.org/pdf/2304.11277",
+    "summary": "Documents PyTorch FSDP engineering design, communication overlap, and scaling results for trillion-scale training."
+  }
+]

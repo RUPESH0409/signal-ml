@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import {
+  BookOpen,
   Database,
   Download,
   Keyboard,
@@ -65,6 +66,7 @@ export function TopNav() {
 
   const isHome = pathname === "/";
   const isRoadmap = pathname.startsWith("/roadmap");
+  const isLibrary = pathname.startsWith("/library");
   const isData = pathname.startsWith("/data");
 
   return (
@@ -134,6 +136,18 @@ export function TopNav() {
             >
               <Map className="h-3.5 w-3.5" />
               Roadmap
+            </Link>
+            <Link
+              href="/library/"
+              prefetch={false}
+              className="inline-flex items-center gap-1.5 rounded px-2.5 py-1.5 transition-colors whitespace-nowrap"
+              style={{
+                backgroundColor: isLibrary ? "var(--surface-2)" : "transparent",
+                color: isLibrary ? "var(--fg)" : "var(--fg-muted)",
+              }}
+            >
+              <BookOpen className="h-3.5 w-3.5" />
+              Library
             </Link>
             <Link
               href="/data/"

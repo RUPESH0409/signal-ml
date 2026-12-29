@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { CatalogVideo, Course, DatasetStats, Track } from "./types";
+import type { NotebookCell } from "./jupyter-parser";
+import type { CatalogVideo, Course, DatasetStats, OpenBook, ResearchPaper, Track } from "./types";
 
 const DATA_DIR = path.join(process.cwd(), "public", "data");
 
@@ -19,6 +20,25 @@ export function getCourses(): Course[] {
 
 export function getTracks(): Track[] {
   return readJson<Track[]>("tracks.json");
+}
+
+export function getBooks(): OpenBook[] {
+  return readJson<OpenBook[]>("books.json");
+}
+
+export function getPapers(): ResearchPaper[] {
+  return readJson<ResearchPaper[]>("papers.json");
+}
+
+export interface StarterNotebook {
+  video_id: string;
+  title: string;
+  cells: NotebookCell[];
+}
+
+export function getStarterNotebook(videoId: string): StarterNotebook {
+  const map = readJson<Record<string, StarterNotebook>>("notebooks.json");
+  return map[videoId] ?? map.default;
 }
 
 export function getStats(): DatasetStats {

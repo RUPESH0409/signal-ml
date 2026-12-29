@@ -41,6 +41,76 @@
     "playlist_url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"
   },
   {
+    "course_id": "campusx-deep-learning",
+    "title": "CampusX: Deep Learning Foundations",
+    "institution_or_creator": "CampusX (Nitish Singh)",
+    "track_id": "deep-learning",
+    "difficulty": "intermediate",
+    "year": 2022,
+    "description": "Practical intuition and Keras/PyTorch diagnostics covering optimizers, BatchNorm, vanishing gradients, CNN convolutions, and LSTM gating.",
+    "prerequisites": [
+      "backpropagation"
+    ],
+    "video_ids": [
+      "iCTTnQJn50E",
+      "2AscwXePInA",
+      "uCrevbBh0zM",
+      "hDVFXf74P-U",
+      "z7IPBg6MyrU"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "campusx-ds-ml",
+    "title": "CampusX: Data Science & 100 Days of ML",
+    "institution_or_creator": "CampusX (Nitish Singh)",
+    "track_id": "supervised-unsupervised-ml",
+    "difficulty": "foundations",
+    "year": 2023,
+    "description": "Intuition-first Hindi/English DSMP and 100 Days of ML sequence spanning descriptive stats, CLT, EDA, regression, trees, ensembles, XGBoost, and scikit-learn pipelines.",
+    "prerequisites": [],
+    "video_ids": [
+      "Uv3Blie7F3g",
+      "-WmJDYBor7c",
+      "PPEHpg2RixQ",
+      "ZftI2fEz0Fw",
+      "3xXInc1Bf0w",
+      "XNXzVfItWGY",
+      "74DU02Fyrhk",
+      "5TVj6iEBR4I",
+      "c09drtuCS3c",
+      "gwgmSSTdiXs",
+      "bHK1fE_BUms",
+      "fbKz7N92mhQ",
+      "C6aDw4y8qJ0"
+    ],
+    "playlist_url": null
+  },
+  {
+    "course_id": "campusx-genai-agents",
+    "title": "CampusX: Transformers, RAG, LangGraph & MCP",
+    "institution_or_creator": "CampusX (Nitish Singh)",
+    "track_id": "agentic-ai-systems",
+    "difficulty": "intermediate",
+    "year": 2025,
+    "description": "End-to-end modern AI sequence moving from seq2seq and multi-head attention through G-Eval, RAG loaders, tool calling, LangGraph agents, and Model Context Protocol.",
+    "prerequisites": [
+      "transformer-architecture"
+    ],
+    "video_ids": [
+      "KiL74WsgxoA",
+      "GeoQBNNqIbM",
+      "bX2QwpjsmuA",
+      "nlyxlKD5cvU",
+      "pSVk-5WemQ0",
+      "bL92ALSZ2Cg",
+      "EzYaFF7ahKw",
+      "yC36gN-rqjo",
+      "Zmy439spZB4"
+    ],
+    "playlist_url": null
+  },
+  {
     "course_id": "david-silver-rl",
     "title": "Introduction to Reinforcement Learning (Full 10 Lectures)",
     "institution_or_creator": "Google DeepMind / UCL · David Silver",

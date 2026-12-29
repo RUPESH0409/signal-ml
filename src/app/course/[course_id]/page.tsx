@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CoursePlayerClient } from "@/components/CoursePlayerClient";
-import { getCatalog, getCourseById, getCourses } from "@/lib/data";
+import { getCatalog, getCourseById, getCourses, getStarterNotebook } from "@/lib/data";
 
 export function generateStaticParams() {
   return getCourses().map((c) => ({ course_id: c.course_id }));
@@ -35,6 +35,15 @@ export default async function CoursePage({
   const lectures = course.video_ids
     .map((id) => byId.get(id))
     .filter((v): v is NonNullable<typeof v> => Boolean(v));
+  const starterNotebooks = Object.fromEntries(
+    lectures.map((lec) => [lec.video_id, getStarterNotebook(lec.video_id)]),
+  );
 
-  return <CoursePlayerClient course={course} lectures={lectures} />;
+  return (
+    <CoursePlayerClient
+      course={course}
+      lectures={lectures}
+      starterNotebooks={starterNotebooks}
+    />
+  );
 }

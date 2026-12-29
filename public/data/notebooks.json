@@ -1,0 +1,196 @@
+{
+  "kCc8FmEb1nY": {
+    "video_id": "kCc8FmEb1nY",
+    "title": "Self-Attention & Causal Masking (Pyodide-Ready)",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# Let's Build GPT — Causal Self-Attention Lab\nImplement scaled dot-product causal self-attention in pure **NumPy** right here (runs instantly in Pyodide!).",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import numpy as np\n\nnp.random.seed(42)\nT, d_k = 5, 4  # sequence length, head dim\nQ = np.random.randn(T, d_k)\nK = np.random.randn(T, d_k)\nV = np.random.randn(T, d_k)\n\n# 1. Scaled dot-product scores\nscores = (Q @ K.T) / np.sqrt(d_k)\n# 2. Causal lower-triangular mask\nmask = np.tril(np.ones((T, T))) == 0\nscores[mask] = -1e9\n\n# 3. Softmax rows\nexp_s = np.exp(scores - scores.max(axis=-1, keepdims=True))\nweights = exp_s / exp_s.sum(axis=-1, keepdims=True)\nout = weights @ V\n\nprint('Attention weights (each row sums to 1):')\nprint(np.round(weights, 3))\nprint('Output shape:', out.shape)",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-3",
+        "cell_type": "code",
+        "source": "import matplotlib.pyplot as plt\n\nplt.figure(figsize=(4.5, 3.5))\nplt.imshow(weights, cmap='viridis')\nplt.colorbar(label='weight')\nplt.xlabel('Key token')\nplt.ylabel('Query token')\nplt.title('Causal Self-Attention Weights')\nplt.tight_layout()\nplt.show()",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-4",
+        "cell_type": "markdown",
+        "source": "Try changing `torch` below to trigger the GPU/Colab upgrade banner when you want to train full nanoGPT on a T4/A100!",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "VMj-3S1tku0": {
+    "video_id": "VMj-3S1tku0",
+    "title": "Micrograd Scalar Autograd Scratchpad",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# Building micrograd — Reverse-Mode Autograd\nTrace a tiny scalar `Value` node with manual `.backward()`.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "class Value:\n    def __init__(self, data, _children=(), _op=''):\n        self.data = float(data)\n        self.grad = 0.0\n        self._backward = lambda: None\n        self._prev = set(_children)\n        self._op = _op\n\n    def __add__(self, other):\n        other = other if isinstance(other, Value) else Value(other)\n        out = Value(self.data + other.data, (self, other), '+')\n        def _backward():\n            self.grad += out.grad\n            other.grad += out.grad\n        out._backward = _backward\n        return out\n\n    def __mul__(self, other):\n        other = other if isinstance(other, Value) else Value(other)\n        out = Value(self.data * other.data, (self, other), '*')\n        def _backward():\n            self.grad += other.data * out.grad\n            other.grad += self.data * out.grad\n        out._backward = _backward\n        return out\n\n    def backward(self):\n        topo, visited = [], set()\n        def build(v):\n            if v not in visited:\n                visited.add(v)\n                for c in v._prev: build(c)\n                topo.append(v)\n        build(self)\n        self.grad = 1.0\n        for v in reversed(topo): v._backward()\n\nx = Value(2.0); w = Value(-3.0); b = Value(10.0)\ny = x * w + b\ny.backward()\nprint(f'y={y.data}, dy/dx={x.grad}, dy/dw={w.grad}, dy/db={b.grad}')",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "OtD8wVaFm6E": {
+    "video_id": "OtD8wVaFm6E",
+    "title": "Gradient Boosting Residuals Lab",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# XGBoost / Gradient Boosting — Residual Fitting\nExplore a scikit-learn `GradientBoostingRegressor` and visualize stage-by-stage improvement.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import numpy as np\nimport matplotlib.pyplot as plt\nfrom sklearn.ensemble import GradientBoostingRegressor\n\nnp.random.seed(7)\nX = np.linspace(0, 6, 80).reshape(-1, 1)\ny = np.sin(X).ravel() + np.random.normal(0, 0.15, size=80)\n\nmodel = GradientBoostingRegressor(n_estimators=25, learning_rate=0.2, max_depth=2)\nmodel.fit(X, y)\npreds = model.predict(X)\n\nplt.figure(figsize=(5, 3))\nplt.scatter(X, y, s=16, alpha=0.6, label='data')\nplt.plot(X, preds, color='#22c55e', lw=2, label='GBDT fit')\nplt.legend(); plt.title('Gradient Boosting Fit'); plt.tight_layout()\nplt.show()\nprint('Train R^2:', round(model.score(X, y), 4))",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "C6aDw4y8qJ0": {
+    "video_id": "C6aDw4y8qJ0",
+    "title": "CampusX XGBoost & Tabular Metrics Lab",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# XGBoost Intuition — Residuals & Regularization\nInspect `GradientBoostingClassifier` ROC-AUC on synthetic tabular data.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import pandas as pd\nfrom sklearn.datasets import make_classification\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.ensemble import GradientBoostingClassifier\nfrom sklearn.metrics import roc_auc_score\n\nX, y = make_classification(n_samples=400, n_features=6, random_state=42)\nX_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.25, random_state=42)\nclf = GradientBoostingClassifier(learning_rate=0.1, n_estimators=60, max_depth=3)\nclf.fit(X_tr, y_tr)\nprobs = clf.predict_proba(X_te)[:, 1]\nprint('ROC-AUC:', round(roc_auc_score(y_te, probs), 4))\npd.DataFrame(clf.feature_importances_, columns=['importance']).head()",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "fNk_zzaMoSs": {
+    "video_id": "fNk_zzaMoSs",
+    "title": "Vectors & Linear Transformations Lab",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# Essence of Linear Algebra — Vector Geometry\nPlot basis vectors and a 2D linear transformation matrix in Matplotlib.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import numpy as np\nimport matplotlib.pyplot as plt\n\nA = np.array([[2, 1], [0, 1.5]])\ne1, e2 = np.array([1, 0]), np.array([0, 1])\nt1, t2 = A @ e1, A @ e2\n\nplt.figure(figsize=(4, 4))\nplt.quiver([0,0], [0,0], [e1[0],e2[0]], [e1[1],e2[1]], angles='xy', scale_units='xy', scale=1, color='#71717a', label='basis')\nplt.quiver([0,0], [0,0], [t1[0],t2[0]], [t1[1],t2[1]], angles='xy', scale_units='xy', scale=1, color='#22c55e', label='transformed')\nplt.xlim(-1, 3.5); plt.ylim(-1, 3.5); plt.grid(True, alpha=0.3)\nplt.legend(); plt.title('Linear Transformation A'); plt.show()\nprint('det(A) =', round(np.linalg.det(A), 3))",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "2pWv7GOvuf0": {
+    "video_id": "2pWv7GOvuf0",
+    "title": "MDP & Value Iteration Sandbox",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# Reinforcement Learning — Tiny 4-State Grid Value Iteration\nCompute optimal Bellman state values in pure NumPy.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import numpy as np\n\ngamma = 0.9\nrewards = np.array([0.0, 0.0, 0.0, 1.0])\nV = np.zeros(4)\nfor step in range(25):\n    V_new = rewards.copy()\n    for s in range(3):\n        V_new[s] = rewards[s] + gamma * V[s + 1]\n    V = V_new\nprint('Optimal V*:', np.round(V, 4))",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "bX2QwpjsmuA": {
+    "video_id": "bX2QwpjsmuA",
+    "title": "Multi-Head Attention Shape Lab",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# Multi-Head Self-Attention — Tensor Shape Verification\nVerify splitting and concatenating heads in NumPy.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import numpy as np\nB, T, d_model, n_heads = 2, 6, 16, 4\nd_head = d_model // n_heads\nx = np.random.randn(B, T, d_model)\nheads = x.reshape(B, T, n_heads, d_head).transpose(0, 2, 1, 3)\nmerged = heads.transpose(0, 2, 1, 3).reshape(B, T, d_model)\nprint('heads shape:', heads.shape, '| max round-trip err:', np.max(np.abs(x - merged)))",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "sVcwVQRHIc8": {
+    "video_id": "sVcwVQRHIc8",
+    "title": "Hybrid Retrieval (TF-IDF Cosine) Lab",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# RAG Retrieval — Cosine Similarity Prototype\nTest document chunk ranking locally with scikit-learn TF-IDF.",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "from sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\n\ndocs = [\n    'PagedAttention eliminates KV cache fragmentation in vLLM.',\n    'LoRA adapts frozen LLM weights with low-rank matrices.',\n    'RAG retrieves external chunks to ground generated answers.',\n]\nquery = 'How does RAG reduce hallucinations?'\nvec = TfidfVectorizer().fit(docs + [query])\nscores = cosine_similarity(vec.transform([query]), vec.transform(docs))[0]\nfor d, s in sorted(zip(docs, scores), key=lambda x: -x[1]):\n    print(f'{s:.3f} | {d}')",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  },
+  "default": {
+    "video_id": "default",
+    "title": "SignalML ML Scratchpad",
+    "cells": [
+      {
+        "id": "cell-1",
+        "cell_type": "markdown",
+        "source": "# SignalML Practice Scratchpad\nRun Python right alongside the lecture (**Shift+Enter**). Pre-loaded with `numpy`, `pandas`, `matplotlib`, and `scikit-learn` in Pyodide — or connect Google Colab for GPU libraries (`torch`, `transformers`, `jax`).",
+        "execution_count": null,
+        "outputs": []
+      },
+      {
+        "id": "cell-2",
+        "cell_type": "code",
+        "source": "import numpy as np\nimport pandas as pd\n\ndf = pd.DataFrame({\n    'x': np.arange(1, 6),\n    'y': np.arange(1, 6) ** 2,\n})\nprint('Ready! Shape:', df.shape)\ndf",
+        "execution_count": null,
+        "outputs": []
+      }
+    ]
+  }
+}
