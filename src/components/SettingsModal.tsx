@@ -58,7 +58,7 @@ export function SettingsModal() {
           <div>
             <div className="text-xs font-medium">Compare original creator thumbnails</div>
             <p className="mt-1 text-[11px]" style={{ color: "var(--fg-muted)" }}>
-              Off by default. SignalML renders YouTube&apos;s auto-generated 50%-mark middle
+              Off by default. NYAxML renders YouTube&apos;s auto-generated 50%-mark middle
               frame (<code className="font-mono">2.jpg</code>) to strip clickbait overlays.
             </p>
           </div>

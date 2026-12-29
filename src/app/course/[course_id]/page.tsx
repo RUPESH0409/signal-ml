@@ -14,9 +14,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { course_id } = await params;
   const course = getCourseById(course_id);
-  if (!course) return { title: "Course Not Found — SignalML" };
+  if (!course) return { title: "Course Not Found — NYAxML" };
   return {
-    title: `${course.title} — SignalML`,
+    title: `${course.title} — NYAxML`,
     description: course.description,
   };
 }

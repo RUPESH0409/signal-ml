@@ -1,4 +1,4 @@
-# SignalML Open Signal Dataset (`DATA.md`)
+# NYAxML Open Signal Dataset (`DATA.md`)
 
 A high-signal, ToS-compliant community recommendation index for Data Science and AI videos, lectures, and structured university courses.
 
@@ -6,7 +6,7 @@ Designed so developers, researchers, and AI agents can inspect, query, fork, or 
 
 ## Dataset Snapshot
 
-- **Generated:** `2026-12-29T18:56:49Z` (`mode: demo_seed`)
+- **Generated:** `2026-12-29T19:12:28Z` (`mode: demo_seed`)
 - **Verified Videos:** `494`
 - **Structured Courses:** `13`
 - **Curriculum Tracks:** `6`
@@ -73,7 +73,7 @@ It **never** redistributes raw YouTube descriptions, exact view counts, like cou
 
 ## Longevity Scoring Methodology
 
-SignalML ranks resources by **multi-year community persistence** rather than YouTube's engagement algorithm:
+NYAxML ranks resources by **multi-year community persistence** rather than YouTube's engagement algorithm:
 
 - **Volume (20 pts):** Log-scaled positive recommendation count
 - **Unique Recommenders (20 pts):** Log-scaled distinct anonymized authors
@@ -101,4 +101,4 @@ python -m pipeline.run_pipeline --stages ingest,filter,classify,export
 
 ## License
 
-SignalML curation taxonomy, scoring metadata, and helper scripts are released under MIT. Referenced videos remain the property of their respective creators and universities on YouTube.
+NYAxML curation taxonomy, scoring metadata, and helper scripts are released under MIT. Referenced videos remain the property of their respective creators and universities on YouTube.

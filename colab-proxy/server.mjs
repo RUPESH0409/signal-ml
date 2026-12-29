@@ -1,5 +1,5 @@
 /**
- * Stateless Google Colab API + Jupyter Kernel WebSocket Bridge for SignalML.
+ * Stateless Google Colab API + Jupyter Kernel WebSocket Bridge for NYAxML.
  *
  * Security guarantees:
  * - Zero database, zero disk storage, zero logging of OAuth or Colab proxy tokens.
@@ -304,5 +304,5 @@ server.on("upgrade", async (req, socket, head) => {
 });
 
 server.listen(PORT, () => {
-  process.stdout.write(`SignalML stateless Colab proxy listening on :${PORT}\n`);
+  process.stdout.write(`NYAxML stateless Colab proxy listening on :${PORT}\n`);
 });

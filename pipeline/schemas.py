@@ -1,4 +1,4 @@
-"""Pydantic v2 data contracts for SignalML pipeline and exported bundles."""
+"""Pydantic v2 data contracts for NYAxML pipeline and exported bundles."""
 
 from __future__ import annotations
 

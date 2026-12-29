@@ -156,7 +156,7 @@ def fetch_reddit_mentions(
     timeout_sec: float = 20.0,
 ) -> list[RawMention]:
     """Pull public Reddit search listings for high-signal YouTube links."""
-    headers = {"User-Agent": "SignalML-Curator/1.0 (educational dataset builder)"}
+    headers = {"User-Agent": "NYAxML-Curator/1.0 (educational dataset builder)"}
     mentions: list[RawMention] = []
 
     with httpx.Client(timeout=timeout_sec, headers=headers) as client:

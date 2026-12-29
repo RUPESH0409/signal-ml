@@ -1,6 +1,6 @@
-# SignalML — Project & Workspace Guide
+# NYAxML — Project & Workspace Guide
 
-SignalML is a fast, web-only, account-free video and course discovery platform for Data Science and Artificial Intelligence, inspired by Andrej Karpathy's HackerTube and upgraded with structured curriculum tracks.
+NYAxML is a fast, web-only, account-free video and course discovery platform for Data Science and Artificial Intelligence, inspired by Andrej Karpathy's HackerTube and upgraded with structured curriculum tracks.
 
 ## Architecture
 

@@ -61,7 +61,7 @@ function normalizeText(value: unknown): string {
 }
 
 /**
- * Parse a raw Jupyter kernel WebSocket message into a SignalML CellOutput.
+ * Parse a raw Jupyter kernel WebSocket message into a NYAxML CellOutput.
  * Handles `stream`, `execute_result`, `display_data` (plain, html, png), and `error`.
  * Returns `null` for non-output lifecycle messages (e.g. `status`, `execute_input`).
  */
@@ -152,7 +152,7 @@ export function detectGpuLibraryImport(code: string): string | null {
 }
 
 /**
- * Export SignalML cells as a valid Jupyter nbformat v4.5 `.ipynb` JSON string.
+ * Export NYAxML cells as a valid Jupyter nbformat v4.5 `.ipynb` JSON string.
  */
 export function serializeToIpynb(doc: NotebookDocument): string {
   const nb = {

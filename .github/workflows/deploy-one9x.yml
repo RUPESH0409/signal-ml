@@ -1,4 +1,4 @@
-name: Deploy SignalML to One9x Pages
+name: Deploy NYAxML to One9x Pages
 
 on:
   push:

@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SignalML — High-Signal DS & AI Video Curriculum",
+  title: "NYAxML — High-Signal DS & AI Video Curriculum",
   description:
     "Account-free video and course discovery for Data Science, ML, Deep Learning, RL, LLMs, and Agentic AI ranked by multi-year community persistence.",
 };

@@ -69,7 +69,7 @@ export function LibraryClient({ books, papers, tracks }: LibraryClientProps) {
           <h1 className="text-xl font-semibold tracking-tight">Open Books &amp; Research Papers</h1>
           <p className="mt-1 text-xs max-w-2xl" style={{ color: "var(--fg-muted)" }}>
             Legally free open-source textbooks and arXiv API-verified seminal papers spanning all 6
-            SignalML tracks. Reading progress and bookmarks stay local in your browser.
+            NYAxML tracks. Reading progress and bookmarks stay local in your browser.
           </p>
         </div>
         <div className="font-mono text-[11px] tabular" style={{ color: "var(--fg-subtle)" }}>

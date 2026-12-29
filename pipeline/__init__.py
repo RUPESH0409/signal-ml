@@ -1,1 +1,1 @@
-"""SignalML high-signal video and course curation pipeline."""
+"""NYAxML high-signal video and course curation pipeline."""

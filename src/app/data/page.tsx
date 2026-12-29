@@ -3,9 +3,9 @@ import { DataPageClient } from "@/components/DataPageClient";
 import { getDataMarkdown, getStats, getTracks } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Open Dataset & Methodology — SignalML",
+  title: "Open Dataset & Methodology — NYAxML",
   description:
-    "Download SignalML's ToS-compliant open signal bundle, inspect live statistics, and read DATA.md.",
+    "Download NYAxML's ToS-compliant open signal bundle, inspect live statistics, and read DATA.md.",
 };
 
 export default function DataPage() {
