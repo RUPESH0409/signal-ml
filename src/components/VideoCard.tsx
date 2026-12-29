@@ -45,7 +45,7 @@ export function VideoCard({
       }}
     >
       <Link
-        href={`/watch/${video.video_id}/`}
+        href={`/watch/?v=${video.video_id}`}
         prefetch={false}
         className="relative aspect-video w-full overflow-hidden border-b block"
         style={{
@@ -127,7 +127,7 @@ export function VideoCard({
       <div className="flex flex-1 flex-col p-3 gap-2">
         <div className="flex items-start justify-between gap-2">
           <Link
-            href={`/watch/${video.video_id}/`}
+            href={`/watch/?v=${video.video_id}`}
             prefetch={false}
             className="line-clamp-2 text-[13px] font-medium leading-snug hover:underline underline-offset-2"
           >

@@ -186,7 +186,7 @@ export function CoursePlayerClient({
               </button>
 
               <Link
-                href={`/watch/${activeVideo.video_id}/`}
+                href={`/watch/?v=${activeVideo.video_id}`}
                 prefetch={false}
                 className="font-mono text-[11px] hover:underline"
                 style={{ color: "var(--fg-muted)" }}

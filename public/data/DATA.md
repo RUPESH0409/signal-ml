@@ -6,23 +6,23 @@ Designed so developers, researchers, and AI agents can inspect, query, fork, or 
 
 ## Dataset Snapshot
 
-- **Generated:** `2026-12-29T18:36:09Z` (`mode: demo_seed`)
-- **Verified Videos:** `161`
-- **Structured Courses:** `14`
+- **Generated:** `2026-12-29T18:56:49Z` (`mode: demo_seed`)
+- **Verified Videos:** `494`
+- **Structured Courses:** `13`
 - **Curriculum Tracks:** `6`
 - **Canonical Subtopics:** `67`
-- **Community Mentions Analyzed:** `4702`
-- **Positive Recommendations Counted:** `4580`
+- **Community Mentions Analyzed:** `12394`
+- **Positive Recommendations Counted:** `12394`
 - **Mention Year Span:** `2020–2026`
 
 | Track ID | Videos |
 |---|---:|
-| `agentic-ai-systems` | 20 |
-| `deep-learning` | 24 |
-| `ds-foundations` | 34 |
-| `llms-transformers` | 31 |
-| `reinforcement-learning` | 17 |
-| `supervised-unsupervised-ml` | 35 |
+| `agentic-ai-systems` | 49 |
+| `deep-learning` | 130 |
+| `ds-foundations` | 56 |
+| `llms-transformers` | 10 |
+| `reinforcement-learning` | 108 |
+| `supervised-unsupervised-ml` | 141 |
 
 ## YouTube API ToS Compliance
 

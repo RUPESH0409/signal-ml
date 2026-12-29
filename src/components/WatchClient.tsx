@@ -335,7 +335,7 @@ export function WatchClient({
                   {prereqVideos.map((pv) => (
                     <Link
                       key={pv.video_id}
-                      href={`/watch/${pv.video_id}/`}
+                      href={`/watch/?v=${pv.video_id}`}
                       prefetch={false}
                       className="flex gap-2.5 rounded border p-2 transition-colors hover:opacity-90"
                       style={{
@@ -385,7 +385,7 @@ export function WatchClient({
               {nextUpVideos.map((nv) => (
                 <Link
                   key={nv.video_id}
-                  href={`/watch/${nv.video_id}/`}
+                  href={`/watch/?v=${nv.video_id}`}
                   prefetch={false}
                   className="flex gap-2.5 rounded border p-2 transition-colors hover:opacity-90"
                   style={{

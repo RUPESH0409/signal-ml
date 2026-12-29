@@ -263,7 +263,7 @@ export function DiscoverClient({ catalog, tracks, courses }: DiscoverClientProps
         const video = filteredVideos[safeFocusedIndex];
         if (video) {
           e.preventDefault();
-          router.push(`/watch/${video.video_id}/`);
+          router.push(`/watch/?v=${video.video_id}`);
         }
       } else if (e.key === "b" && safeFocusedIndex >= 0) {
         const video = filteredVideos[safeFocusedIndex];

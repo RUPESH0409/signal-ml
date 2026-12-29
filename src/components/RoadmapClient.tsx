@@ -151,7 +151,7 @@ export function RoadmapClient({ tracks, courses, catalog }: RoadmapClientProps) 
                   </div>
                   {nextVideo && (
                     <Link
-                      href={`/watch/${nextVideo.video_id}/`}
+                      href={`/watch/?v=${nextVideo.video_id}`}
                       prefetch={false}
                       className="inline-flex items-center justify-center gap-1.5 rounded border px-2.5 py-1.5 font-mono text-[11px] hover:opacity-90"
                       style={{
@@ -276,7 +276,7 @@ export function RoadmapClient({ tracks, courses, catalog }: RoadmapClientProps) 
                               )}
                             </button>
                             <Link
-                              href={`/watch/${video.video_id}/`}
+                              href={`/watch/?v=${video.video_id}`}
                               prefetch={false}
                               className={`truncate font-medium hover:underline underline-offset-2 ${
                                 done ? "opacity-60 line-through" : ""

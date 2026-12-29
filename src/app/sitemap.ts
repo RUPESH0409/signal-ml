@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getCatalog, getCourses } from "@/lib/data";
+import { getCourses } from "@/lib/data";
 
 export const dynamic = "force-static";
 
@@ -22,11 +22,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const videoRoutes: MetadataRoute.Sitemap = getCatalog().map((v) => ({
-    url: `${SITE_URL}/watch/${v.video_id}/`,
-    changeFrequency: "monthly",
-    priority: 0.6,
-  }));
+  const videoRoutes: MetadataRoute.Sitemap = [
+    { url: `${SITE_URL}/watch/`, changeFrequency: "weekly", priority: 0.7 },
+  ];
 
   return [...staticRoutes, ...courseRoutes, ...videoRoutes];
 }
