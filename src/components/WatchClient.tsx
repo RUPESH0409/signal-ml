@@ -87,10 +87,10 @@ export function WatchClient({
         videoId={video.video_id}
         notebookTitle={starterNotebook.title}
         starterCells={starterNotebook.cells}
-        leftContent={
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
+        leftContent={(wbOpen) => (
+      <div className={wbOpen ? "flex flex-col gap-4" : "grid grid-cols-1 gap-5 lg:grid-cols-12"}>
         {/* Main distraction-free player + endorsements + notes */}
-        <div className="lg:col-span-8 space-y-4">
+        <div className={wbOpen ? "space-y-4" : "lg:col-span-8 space-y-4"}>
           <div
             className="relative aspect-video w-full overflow-hidden rounded-md border bg-black"
             style={{ borderColor: "var(--border)" }}
@@ -304,7 +304,7 @@ export function WatchClient({
         </div>
 
         {/* Right rail: Prerequisites & Graph-based Next-Up (zero engagement bait) */}
-        <aside className="lg:col-span-4 space-y-4">
+        <aside className={wbOpen ? "space-y-4" : "lg:col-span-4 space-y-4"}>
           {video.prerequisites.length > 0 && (
             <section
               className="rounded-md border p-4 space-y-3"
@@ -423,7 +423,7 @@ export function WatchClient({
           </section>
         </aside>
       </div>
-        }
+        )}
       />
     </div>
   );

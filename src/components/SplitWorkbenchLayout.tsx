@@ -10,7 +10,7 @@ interface SplitWorkbenchLayoutProps {
   videoId: string;
   notebookTitle: string;
   starterCells: NotebookCell[];
-  leftContent: React.ReactNode;
+  leftContent: (isOpen: boolean) => React.ReactNode;
 }
 
 /**
@@ -108,7 +108,7 @@ export function SplitWorkbenchLayout({
       </div>
 
       {!open ? (
-        leftContent
+        leftContent(false)
       ) : (
         <div
           ref={containerRef}
@@ -118,7 +118,7 @@ export function SplitWorkbenchLayout({
             className="min-w-0 lg:pr-2"
             style={{ flexBasis: `${splitPct}%`, flexShrink: 0 }}
           >
-            {leftContent}
+            {leftContent(true)}
           </div>
 
           {/* Drag handle on desktop */}

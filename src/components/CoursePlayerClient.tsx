@@ -84,10 +84,10 @@ export function CoursePlayerClient({
         videoId={activeVideo.video_id}
         notebookTitle={starterNotebooks[activeVideo.video_id]?.title ?? "SignalML Scratchpad"}
         starterCells={starterNotebooks[activeVideo.video_id]?.cells ?? []}
-        leftContent={
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+        leftContent={(wbOpen) => (
+      <div className={wbOpen ? "flex flex-col gap-4" : "grid grid-cols-1 gap-4 lg:grid-cols-12"}>
         {/* Main Player */}
-        <div className="lg:col-span-8 space-y-4">
+        <div className={wbOpen ? "space-y-4" : "lg:col-span-8 space-y-4"}>
           <div
             className="relative aspect-video w-full overflow-hidden rounded-md border bg-black"
             style={{ borderColor: "var(--border)" }}
@@ -243,7 +243,7 @@ export function CoursePlayerClient({
         </div>
 
         {/* Playlist Sidebar */}
-        <aside className="lg:col-span-4 space-y-3">
+        <aside className={wbOpen ? "space-y-3" : "lg:col-span-4 space-y-3"}>
           <div
             className="sticky top-16 rounded-md border overflow-hidden"
             style={{
@@ -326,7 +326,7 @@ export function CoursePlayerClient({
           </div>
         </aside>
       </div>
-        }
+        )}
       />
     </div>
   );
