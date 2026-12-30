@@ -48,3 +48,7 @@ pipeline/*.sqlite3-journal
 __pycache__/
 *.py[cod]
 .ruff_cache/
+
+# local-only deployment config
+one9x.yaml
+DEPLOY.md
